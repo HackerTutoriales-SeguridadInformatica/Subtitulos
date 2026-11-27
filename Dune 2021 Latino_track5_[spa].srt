@@ -1,0 +1,5287 @@
+﻿1
+00:00:05,296 --> 00:00:10,093
+Los sueños son mensajes de lo profundo.
+
+2
+00:00:55,680 --> 00:00:59,267
+<i>Arrakis, mi planeta,</i>
+<i>es bellísimo cuando el sol está bajo.</i>
+
+3
+00:01:02,812 --> 00:01:05,398
+<i>Sobre la arena,</i>
+
+4
+00:01:05,482 --> 00:01:08,234
+<i>se ve volar la especia.</i>
+
+5
+00:01:20,789 --> 00:01:24,542
+<i>Cuando cae la noche,</i>
+<i>los recolectores de especia aterrizan.</i>
+
+6
+00:01:26,127 --> 00:01:30,590
+<i>Los forasteros se apuran</i>
+<i>para evitar el calor del día.</i>
+
+7
+00:01:39,808 --> 00:01:42,894
+<i>Devastan nuestras tierras</i>
+<i>frente a nuestros ojos.</i>
+
+8
+00:01:43,770 --> 00:01:47,398
+<i>Solo han mostrado crueldad con mi pueblo.</i>
+
+9
+00:01:52,320 --> 00:01:56,866
+<i>Estos forasteros, los Harkonnen,</i>
+<i>llegaron mucho antes de que yo naciera.</i>
+
+10
+00:01:56,950 --> 00:02:00,620
+<i>El control de la producción de especia</i>
+<i>los hizo obscenamente ricos.</i>
+
+11
+00:02:01,037 --> 00:02:03,331
+<i>Más ricos que el mismísimo Emperador.</i>
+
+12
+00:02:45,415 --> 00:02:48,668
+<i>Nuestros guerreros no pudieron</i>
+<i>liberar Arrakis de los Harkonnen,</i>
+
+13
+00:02:48,751 --> 00:02:53,131
+<i>pero un día,</i>
+<i>por decreto imperial, se fueron.</i>
+
+14
+00:03:00,221 --> 00:03:02,515
+<i>¿Por qué el Emperador tomó esa decisión?</i>
+
+15
+00:03:04,058 --> 00:03:06,311
+<i>¿Y quiénes serán</i>
+<i>nuestros próximos opresores?</i>
+
+16
+00:03:08,271 --> 00:03:12,191
+DUNA
+PARTE UNO
+
+17
+00:03:41,596 --> 00:03:44,057
+AÑO 10191
+
+18
+00:03:46,059 --> 00:03:52,357
+CALADAN
+PLANETA NATAL DE LA CASA ATREIDES
+
+19
+00:03:57,904 --> 00:03:59,405
+Me alegra verte despierto temprano.
+
+20
+00:04:01,032 --> 00:04:03,910
+Tu padre te quiere de punta en blanco
+para el Heraldo del Emperador.
+
+21
+00:04:04,702 --> 00:04:06,079
+¿De punta en blanco?
+
+22
+00:04:07,080 --> 00:04:08,164
+¿Uniforme militar?
+
+23
+00:04:08,957 --> 00:04:10,083
+De gala.
+
+24
+00:04:11,626 --> 00:04:14,003
+¿Para qué hacemos todo esto
+si ya está decidido?
+
+25
+00:04:15,380 --> 00:04:16,673
+Es la ceremonia.
+
+26
+00:04:19,342 --> 00:04:20,093
+Gracias.
+
+27
+00:04:22,053 --> 00:04:24,138
+Si la quieres, oblígame a dártela.
+
+28
+00:04:25,348 --> 00:04:26,265
+Usa la Voz.
+
+29
+00:04:26,975 --> 00:04:28,142
+Mamá, acabo de despertar.
+
+30
+00:04:36,442 --> 00:04:37,735
+Dame el agua.
+
+31
+00:04:38,653 --> 00:04:41,030
+El vaso no te oye. Ordéname.
+
+32
+00:05:08,474 --> 00:05:10,226
+Dame el agua.
+
+33
+00:05:22,739 --> 00:05:23,781
+Casi.
+
+34
+00:05:24,449 --> 00:05:25,533
+¿Casi?
+
+35
+00:05:25,616 --> 00:05:28,453
+Lleva años dominar las habilidades
+de Bene Gesserit, Paul.
+
+36
+00:05:29,328 --> 00:05:30,913
+Te ves cansado.
+
+37
+00:05:31,831 --> 00:05:32,790
+¿Tuviste más sueños?
+
+38
+00:05:38,796 --> 00:05:39,797
+No.
+
+39
+00:05:42,842 --> 00:05:46,471
+<i>Las temperaturas extremas</i>
+<i>y el clima traicionero</i>
+
+40
+00:05:46,554 --> 00:05:50,224
+<i>no favorecen en nada la vida fuera</i>
+<i>de las ciudades de Arrakis,</i>
+
+41
+00:05:50,308 --> 00:05:53,352
+<i>con tormentas de arena</i>
+<i>tan poderosas que atraviesan el metal.</i>
+
+42
+00:05:54,020 --> 00:05:56,689
+<i>Solo las tribus nativas, los Fremen,</i>
+
+43
+00:05:56,773 --> 00:05:59,150
+<i>se han adaptado para sobrevivir.</i>
+
+44
+00:06:00,568 --> 00:06:03,738
+<i>Habitan preferentemente</i>
+<i>la regiones más remotas de Arrakis,</i>
+
+45
+00:06:05,031 --> 00:06:08,618
+<i>en medio del desierto profundo,</i>
+<i>junto a los gusanos de arena gigantes,</i>
+
+46
+00:06:08,701 --> 00:06:11,079
+<i>conocidos por los Fremen como </i>Shai-Hulud.
+
+47
+00:06:11,871 --> 00:06:16,501
+<i>Los Fremen tienen sus típicos ojos azules</i>
+<i>por exposición prolongada a la especia,</i>
+
+48
+00:06:17,543 --> 00:06:19,587
+<i>los Ojos de Ibad.</i>
+
+49
+00:06:19,670 --> 00:06:21,255
+<i>No se sabe mucho más de los Fremen,</i>
+
+50
+00:06:22,340 --> 00:06:25,551
+<i>excepto que son peligrosos y poco fiables.</i>
+
+51
+00:06:26,886 --> 00:06:31,641
+<i>Debido a los ataques de los Fremen,</i>
+<i>la recolección de especia es muy riesgosa.</i>
+
+52
+00:06:31,724 --> 00:06:35,228
+<i>Para los Fremen,</i>
+<i>la especia es un alucinógeno sagrado</i>
+
+53
+00:06:35,311 --> 00:06:39,107
+<i>que preserva la vida</i>
+<i>y aporta muchos beneficios a la salud.</i>
+
+54
+00:06:40,024 --> 00:06:45,404
+<i>En el Imperio, los navegantes</i>
+<i>de la Cofradía Espacial la usan</i>
+
+55
+00:06:45,488 --> 00:06:48,199
+<i>para hallar caminos seguros</i>
+<i>entre las estrellas.</i>
+
+56
+00:06:48,282 --> 00:06:52,620
+<i>Sin la especia, los viajes interestelares</i>
+<i>serían imposibles,</i>
+
+57
+00:06:52,703 --> 00:06:57,041
+<i>lo que la convierte</i>
+<i>en la sustancia más valiosa del universo.</i>
+
+58
+00:07:46,340 --> 00:07:47,383
+Sonríe, Gurney.
+
+59
+00:07:48,593 --> 00:07:50,511
+Estoy sonriendo.
+
+60
+00:07:51,637 --> 00:07:55,850
+¿Cuánto les habrá costado
+venir hasta aquí para esta formalidad?
+
+61
+00:07:55,933 --> 00:07:57,226
+Tres Navegantes de la Cofradía.
+
+62
+00:07:57,310 --> 00:08:00,855
+Un total de 1,46 millones y 62 solaris,
+de ida y vuelta.
+
+63
+00:08:16,913 --> 00:08:20,124
+Por la gracia de Shaddam IV
+de la Casa Corrino,
+
+64
+00:08:20,208 --> 00:08:22,376
+con preeminencia al Trono del León Dorado
+
+65
+00:08:22,460 --> 00:08:25,087
+del Emperador Padishah
+del Universo Conocido,
+
+66
+00:08:25,171 --> 00:08:28,382
+me presento ante ustedes
+como Heraldo del Cambio.
+
+67
+00:08:29,508 --> 00:08:32,386
+Son testigos miembros
+de la Corte Imperial,
+
+68
+00:08:32,470 --> 00:08:38,100
+representantes de la Cofradía Espacial
+y una hermana de la Bene Gesserit.
+
+69
+00:08:39,727 --> 00:08:41,854
+Son palabras del Emperador.
+
+70
+00:08:43,522 --> 00:08:48,152
+"La Casa Atreides tomará
+inmediato control de Arrakis
+
+71
+00:08:48,236 --> 00:08:51,239
+en calidad de administradora".
+
+72
+00:08:53,074 --> 00:08:54,325
+¿Aceptan?
+
+73
+00:09:04,252 --> 00:09:06,212
+Somos la Casa Atreides.
+
+74
+00:09:07,213 --> 00:09:11,050
+No hay llamada que no contestemos,
+ni fe que traicionemos.
+
+75
+00:09:11,717 --> 00:09:16,055
+El Emperador nos solicita
+que restauremos la paz en Arrakis.
+
+76
+00:09:16,681 --> 00:09:19,267
+La Casa Atreides acepta.
+
+77
+00:09:19,350 --> 00:09:23,562
+¡Atreides!
+
+78
+00:09:23,646 --> 00:09:27,942
+¡Atreides!
+
+79
+00:09:35,157 --> 00:09:36,617
+Su sello.
+
+80
+00:10:12,528 --> 00:10:13,696
+Así que, ¿está hecho?
+
+81
+00:10:15,448 --> 00:10:16,782
+Está hecho.
+
+82
+00:10:43,601 --> 00:10:46,562
+-¿Qué tal el viaje?
+-Los estabilizadores están flojos.
+
+83
+00:10:46,645 --> 00:10:48,647
+-Lo arreglaremos.
+-Gracias, amigo mío.
+
+84
+00:10:48,731 --> 00:10:49,690
+Perfecto.
+
+85
+00:10:50,483 --> 00:10:51,567
+Duncan.
+
+86
+00:10:51,650 --> 00:10:52,735
+Muchacho.
+
+87
+00:10:52,818 --> 00:10:54,320
+Hola.
+
+88
+00:10:54,403 --> 00:10:55,738
+Paul, muchacho.
+
+89
+00:10:57,698 --> 00:10:59,116
+Así que mañana irás a Arrakis.
+
+90
+00:11:00,159 --> 00:11:01,660
+Con el equipo de reconocimiento.
+
+91
+00:11:01,744 --> 00:11:04,330
+Sí, mañana iré a Arrakis
+con el equipo de reconocimiento.
+
+92
+00:11:05,706 --> 00:11:07,291
+Me gustaría ir contigo.
+
+93
+00:11:08,084 --> 00:11:08,918
+¿Ah, sí?
+
+94
+00:11:10,378 --> 00:11:11,712
+Es una lástima. Porque no te llevaré.
+
+95
+00:11:13,255 --> 00:11:14,382
+Duncan.
+
+96
+00:11:14,465 --> 00:11:16,675
+¿Quieres que me enjuicien
+en el tribunal militar?
+
+97
+00:11:17,885 --> 00:11:19,053
+¿Qué pasa?
+
+98
+00:11:19,136 --> 00:11:20,513
+¿Puedo decirte algo?
+
+99
+00:11:20,596 --> 00:11:21,555
+Siempre. Lo sabes.
+
+100
+00:11:28,479 --> 00:11:30,064
+He estado soñando.
+
+101
+00:11:32,566 --> 00:11:34,652
+Con Arrakis y los Fremen.
+
+102
+00:11:43,577 --> 00:11:44,829
+Está bien.
+
+103
+00:11:45,371 --> 00:11:46,497
+¿Y?
+
+104
+00:11:48,040 --> 00:11:49,125
+Te vi.
+
+105
+00:11:52,628 --> 00:11:54,046
+<i>Con los Fremen.</i>
+
+106
+00:11:56,632 --> 00:11:57,925
+Entonces, sí los encontraré.
+
+107
+00:11:58,008 --> 00:12:00,302
+Muy bien. Es un buen presagio, ¿verdad?
+
+108
+00:12:02,972 --> 00:12:03,722
+¡Lanville!
+
+109
+00:12:10,479 --> 00:12:12,022
+Estabas muerto.
+
+110
+00:12:12,857 --> 00:12:14,900
+Caído en el campo de batalla.
+
+111
+00:12:16,485 --> 00:12:18,362
+<i>Sentí que si yo hubiera estado allí,</i>
+
+112
+00:12:18,779 --> 00:12:20,448
+<i>seguirías vivo.</i>
+
+113
+00:12:25,202 --> 00:12:26,829
+En primer lugar, no moriré.
+
+114
+00:12:27,246 --> 00:12:28,414
+No me tomas en serio.
+
+115
+00:12:28,497 --> 00:12:30,166
+Por eso quieres venir conmigo.
+
+116
+00:12:30,249 --> 00:12:31,208
+Escucha.
+
+117
+00:12:31,959 --> 00:12:33,711
+Las historias de los sueños son buenas,
+
+118
+00:12:33,794 --> 00:12:35,963
+pero lo importante sucede
+cuando estamos despiertos.
+
+119
+00:12:36,046 --> 00:12:37,673
+Porque ahí hacemos que las cosas sucedan.
+
+120
+00:12:38,424 --> 00:12:40,342
+Mírate. ¿Estás más musculoso?
+
+121
+00:12:40,801 --> 00:12:41,802
+¿En serio?
+
+122
+00:12:41,886 --> 00:12:42,970
+No.
+
+123
+00:12:45,556 --> 00:12:46,640
+Oye.
+
+124
+00:12:47,641 --> 00:12:49,143
+Nos vemos en Arrakis, muchacho.
+
+125
+00:13:24,845 --> 00:13:29,141
+Padre, me gustaría unirme a Duncan Idaho
+en su misión exploradora a Arrakis.
+
+126
+00:13:29,850 --> 00:13:31,602
+Conozco el idioma Fremen,
+podría ayudarlos.
+
+127
+00:13:31,685 --> 00:13:32,895
+De ninguna manera.
+
+128
+00:13:32,978 --> 00:13:35,523
+Viajarás a Arrakis después,
+como todos nosotros.
+
+129
+00:13:35,606 --> 00:13:36,899
+Me he entrenado toda mi vida.
+
+130
+00:13:36,982 --> 00:13:38,067
+¿De qué me sirve
+
+131
+00:13:38,150 --> 00:13:41,070
+-si no me dejas hacerlo?
+-Ya sabes por qué, Paul.
+
+132
+00:13:41,153 --> 00:13:43,280
+Eres el futuro de la Casa Atreides.
+
+133
+00:13:43,364 --> 00:13:45,616
+¡Y el abuelo luchaba
+con toros como deporte!
+
+134
+00:13:45,699 --> 00:13:46,700
+Sí.
+
+135
+00:13:47,576 --> 00:13:49,036
+Y mira de qué le ha servido.
+
+136
+00:13:53,499 --> 00:13:55,417
+Te necesito a mi lado.
+
+137
+00:13:56,126 --> 00:13:58,963
+En Arrakis, nos enfrentaremos
+a un peligro inimaginable.
+
+138
+00:13:59,046 --> 00:14:00,631
+¿Qué peligro?
+
+139
+00:14:00,714 --> 00:14:02,550
+¿Los Fremen? ¿El desierto?
+
+140
+00:14:02,633 --> 00:14:04,468
+Peligro político.
+
+141
+00:14:06,762 --> 00:14:09,807
+Las Grandes Casas buscan
+que las lideremos,
+
+142
+00:14:09,890 --> 00:14:12,059
+y eso amenaza al Emperador.
+
+143
+00:14:12,142 --> 00:14:15,229
+Al quitarles Arrakis a los Harkonnen
+y hacerlo nuestro,
+
+144
+00:14:15,312 --> 00:14:17,439
+él prepara el escenario para una guerra,
+
+145
+00:14:17,523 --> 00:14:19,441
+lo que debilitaría a ambas casas.
+
+146
+00:14:21,193 --> 00:14:25,197
+Pero si nos mantenemos firmes
+y aprovechamos el poder de Arrakis,
+
+147
+00:14:25,281 --> 00:14:26,991
+podríamos ser más fuertes que nunca.
+
+148
+00:14:27,575 --> 00:14:29,243
+¿Cómo?
+
+149
+00:14:29,326 --> 00:14:32,037
+¿Explotando su especia
+y manteniendo a los Fremen en su lugar?
+
+150
+00:14:32,121 --> 00:14:33,581
+-No seríamos mejores que los Harkonnen.
+-No.
+
+151
+00:14:34,957 --> 00:14:37,418
+Formando una alianza con los Fremen.
+
+152
+00:14:38,210 --> 00:14:40,629
+Para eso envié a Duncan Idaho.
+
+153
+00:14:42,214 --> 00:14:46,093
+Aquí en Caladan, hemos gobernado
+gracias al poder aéreo y marino.
+
+154
+00:14:46,176 --> 00:14:49,722
+En Arrakis, tenemos que cultivar
+el poder del desierto.
+
+155
+00:14:53,225 --> 00:14:54,893
+Quiero que me acompañes en el Consejo.
+
+156
+00:14:54,977 --> 00:14:56,395
+Que aprendas lo que hago.
+
+157
+00:14:56,478 --> 00:14:58,063
+¿Qué pasa si no soy yo, papá?
+
+158
+00:14:59,773 --> 00:15:01,108
+¿Si no eres quién?
+
+159
+00:15:02,776 --> 00:15:05,195
+El futuro de la Casa Atreides.
+
+160
+00:15:17,708 --> 00:15:20,002
+Yo también le dije
+a mi padre que no quería esto.
+
+161
+00:15:23,964 --> 00:15:25,799
+Quería ser piloto.
+
+162
+00:15:27,301 --> 00:15:28,427
+Nunca me lo dijiste.
+
+163
+00:15:31,639 --> 00:15:35,976
+Tu abuelo me dijo:
+"Un gran hombre no busca liderar.
+
+164
+00:15:36,727 --> 00:15:40,105
+Es su llamado y lo responde".
+
+165
+00:15:41,940 --> 00:15:43,734
+Pero si te rehúsas...
+
+166
+00:15:47,154 --> 00:15:50,032
+seguirás siendo lo único
+que siempre necesité que fueras...
+
+167
+00:15:51,950 --> 00:15:53,118
+mi hijo.
+
+168
+00:16:03,545 --> 00:16:07,216
+Yo encontré mi propia forma de hacerlo.
+Quizá encuentres la tuya.
+
+169
+00:16:10,844 --> 00:16:12,554
+En su honor...
+
+170
+00:16:15,224 --> 00:16:16,892
+inténtalo.
+
+171
+00:16:25,901 --> 00:16:27,820
+No le des la espalda a la puerta.
+
+172
+00:16:29,279 --> 00:16:31,657
+¿Cuántas veces tenemos que decírtelo?
+
+173
+00:16:31,740 --> 00:16:34,159
+Reconozco tus pasos, Gurney Halleck.
+
+174
+00:16:34,243 --> 00:16:36,954
+Alguien podría imitar mis pasos.
+
+175
+00:16:37,037 --> 00:16:38,414
+Conozco la diferencia.
+
+176
+00:16:38,497 --> 00:16:40,082
+¿Eres mi nuevo Maestro de Armas?
+
+177
+00:16:40,165 --> 00:16:43,585
+Sin Duncan Idaho,
+debo arreglármelas lo mejor que pueda.
+
+178
+00:16:44,878 --> 00:16:45,796
+Elige un arma de filo.
+
+179
+00:16:46,338 --> 00:16:48,090
+No he tenido un buen día, Gurney.
+
+180
+00:16:48,173 --> 00:16:50,050
+Mejor cantemos una canción.
+
+181
+00:16:55,013 --> 00:16:55,764
+Qué grosero.
+
+182
+00:17:13,407 --> 00:17:14,491
+Vamos.
+
+183
+00:17:14,992 --> 00:17:16,160
+Vamos.
+
+184
+00:17:16,243 --> 00:17:16,994
+Viejo.
+
+185
+00:17:29,423 --> 00:17:31,425
+La hoja lenta atraviesa el escudo.
+
+186
+00:17:38,807 --> 00:17:39,850
+Supongo que hoy no tengo ánimo.
+
+187
+00:17:40,642 --> 00:17:41,852
+-¿Ánimo?
+-Sí.
+
+188
+00:17:41,935 --> 00:17:43,020
+¿Qué tiene que ver el ánimo con esto?
+
+189
+00:17:43,103 --> 00:17:45,939
+Luchas cuando surge la necesidad,
+sin importar el estado de ánimo.
+
+190
+00:17:46,023 --> 00:17:46,982
+¡A luchar!
+
+191
+00:17:52,696 --> 00:17:53,489
+¡Vamos!
+
+192
+00:18:06,251 --> 00:18:07,169
+Te tengo.
+
+193
+00:18:07,711 --> 00:18:08,754
+Sí.
+
+194
+00:18:09,588 --> 00:18:11,256
+Pero mira hacia abajo, milord.
+
+195
+00:18:11,340 --> 00:18:13,258
+Te habrías unido a mí en la muerte.
+
+196
+00:18:14,009 --> 00:18:15,719
+Veo que ya tienes ánimo.
+
+197
+00:18:28,148 --> 00:18:29,733
+¿Será tan terrible?
+
+198
+00:18:29,817 --> 00:18:31,026
+No lo entiendes, ¿verdad?
+
+199
+00:18:32,402 --> 00:18:36,240
+No entiendes la gravedad
+de lo que nos está sucediendo.
+
+200
+00:18:38,784 --> 00:18:42,621
+Durante 80 años,
+Arrakis perteneció a la Casa Harkonnen.
+
+201
+00:18:42,704 --> 00:18:45,124
+Ochenta años de ser dueños
+de los campos de especia.
+
+202
+00:18:45,207 --> 00:18:46,917
+¿Te imaginas la riqueza?
+
+203
+00:18:47,501 --> 00:18:49,419
+Tus ojos. Necesito verlo en tus ojos.
+
+204
+00:18:49,503 --> 00:18:52,005
+No conoces a los Harkonnen, yo sí.
+
+205
+00:18:52,089 --> 00:18:54,341
+¡No son humanos, son brutales!
+
+206
+00:18:55,134 --> 00:18:56,885
+Tienes que estar preparado.
+
+207
+00:19:09,731 --> 00:19:14,111
+GIEDI PRIME
+PLANETA NATAL DE LA CASA HARKONNEN
+
+208
+00:19:38,969 --> 00:19:40,053
+Lord Barón.
+
+209
+00:19:42,222 --> 00:19:43,807
+Rabban.
+
+210
+00:19:44,641 --> 00:19:47,060
+Nuestra última nave ha abandonado Arrakis.
+
+211
+00:19:48,228 --> 00:19:48,979
+Está hecho.
+
+212
+00:19:49,688 --> 00:19:51,023
+Muy bien.
+
+213
+00:19:54,234 --> 00:19:56,236
+Tío, ¿cómo permitimos que pasara esto?
+
+214
+00:19:56,320 --> 00:19:57,404
+¿Cómo puede el Emperador
+
+215
+00:19:58,572 --> 00:20:01,033
+tomar todo lo que hemos construido
+
+216
+00:20:01,116 --> 00:20:03,452
+y dárselo al tal Duque?
+
+217
+00:20:03,535 --> 00:20:04,328
+¿Cómo?
+
+218
+00:20:04,953 --> 00:20:07,122
+No creas que es un acto de amor.
+
+219
+00:20:09,958 --> 00:20:11,501
+¿Qué quiere decir?
+
+220
+00:20:17,299 --> 00:20:19,927
+¿Cuándo un regalo no es regalo?
+
+221
+00:20:21,887 --> 00:20:24,765
+La voz de los Atreides
+está cobrando fuerza,
+
+222
+00:20:25,599 --> 00:20:28,644
+y el Emperador es un hombre celoso.
+
+223
+00:20:30,979 --> 00:20:33,899
+Es un hombre peligroso y celoso.
+
+224
+00:21:45,387 --> 00:21:46,179
+Paul.
+
+225
+00:21:48,098 --> 00:21:49,641
+Paul, despierta.
+
+226
+00:21:55,564 --> 00:21:56,648
+¿Qué pasa?
+
+227
+00:21:56,732 --> 00:21:58,859
+Vístete y ven conmigo.
+
+228
+00:22:19,421 --> 00:22:20,672
+¿Qué hacemos aquí?
+
+229
+00:22:20,756 --> 00:22:23,508
+La Reverenda Madre
+Gaius Helen Mohiam está aquí.
+
+230
+00:22:24,051 --> 00:22:26,178
+Fue mi maestra
+en la escuela Bene Gesserit.
+
+231
+00:22:26,261 --> 00:22:29,181
+Ahora es la Decidora de Verdad
+del Emperador.
+
+232
+00:22:29,806 --> 00:22:31,516
+Le gustaría conocerte.
+
+233
+00:22:32,184 --> 00:22:33,351
+¿Por qué?
+
+234
+00:22:34,019 --> 00:22:36,146
+Quiere hablar sobre tus sueños.
+
+235
+00:22:37,731 --> 00:22:39,357
+¿Cómo sabe de mis sueños?
+
+236
+00:22:42,194 --> 00:22:43,737
+¿Y por qué está aquí el Dr. Yueh?
+
+237
+00:22:43,820 --> 00:22:45,906
+Solo necesita un momento.
+
+238
+00:22:46,323 --> 00:22:47,741
+Hola, joven maestro.
+
+239
+00:22:48,492 --> 00:22:50,911
+Su madre me pidió
+que revisara sus signos vitales.
+
+240
+00:22:57,000 --> 00:22:58,210
+¿Qué pasa?
+
+241
+00:23:02,380 --> 00:23:06,218
+Las Bene Gesserit dicen
+servir al bien común.
+
+242
+00:23:06,676 --> 00:23:08,845
+Pero, sin faltarle el respeto
+a su señora madre,
+
+243
+00:23:10,347 --> 00:23:14,184
+también responden a sus propios intereses.
+
+244
+00:23:15,519 --> 00:23:16,895
+¿Qué quieres decir?
+
+245
+00:23:17,604 --> 00:23:19,064
+Que tenga cuidado.
+
+246
+00:23:20,065 --> 00:23:22,609
+Su corazón está tan fuerte
+como siempre, milady.
+
+247
+00:23:24,694 --> 00:23:26,696
+No hables de esto con nadie.
+
+248
+00:23:36,790 --> 00:23:37,833
+Paul...
+
+249
+00:23:42,546 --> 00:23:45,423
+Recuerda tu entrenamiento.
+
+250
+00:24:05,819 --> 00:24:11,116
+<i>¿Quién eres?</i>
+
+251
+00:24:15,662 --> 00:24:17,873
+Veo la rebeldía en sus ojos.
+
+252
+00:24:17,956 --> 00:24:19,749
+Como su padre.
+
+253
+00:24:19,833 --> 00:24:20,584
+Márchate.
+
+254
+00:24:21,459 --> 00:24:23,712
+Debes hacer todo
+lo que la Reverenda Madre te diga.
+
+255
+00:24:27,591 --> 00:24:29,092
+Echó a mi madre en su propia casa.
+
+256
+00:24:29,176 --> 00:24:29,926
+Acércate.
+
+257
+00:24:30,760 --> 00:24:31,595
+Arrodíllate.
+
+258
+00:24:35,974 --> 00:24:37,684
+¿Cómo se atreve a usar la Voz en mí?
+
+259
+00:24:45,317 --> 00:24:46,318
+La mano derecha en la caja.
+
+260
+00:24:48,653 --> 00:24:51,031
+Tu madre te ordenó que me obedecieras.
+
+261
+00:24:59,247 --> 00:25:01,458
+Tengo el Gom Jabbar en tu cuello.
+
+262
+00:25:02,626 --> 00:25:04,294
+Es una aguja venenosa.
+
+263
+00:25:04,377 --> 00:25:05,545
+Mueres instantáneamente.
+
+264
+00:25:06,755 --> 00:25:07,964
+La prueba es sencilla.
+
+265
+00:25:08,423 --> 00:25:10,258
+Si sacas la mano de la caja,
+
+266
+00:25:10,967 --> 00:25:12,427
+mueres.
+
+267
+00:25:13,511 --> 00:25:15,138
+¿Qué hay en la caja?
+
+268
+00:25:16,556 --> 00:25:17,515
+Dolor.
+
+269
+00:25:20,101 --> 00:25:21,353
+No hace falta llamar a los guardias.
+
+270
+00:25:22,687 --> 00:25:25,982
+Tu madre está detrás de esa puerta.
+Nadie podría pasar.
+
+271
+00:25:33,031 --> 00:25:34,282
+¿Por qué lo hace?
+
+272
+00:25:36,201 --> 00:25:40,247
+Un animal atrapado,
+roería su propia pierna para escapar.
+
+273
+00:25:41,081 --> 00:25:42,249
+¿Tú qué harás?
+
+274
+00:26:14,781 --> 00:26:15,782
+Silencio.
+
+275
+00:26:25,292 --> 00:26:27,002
+No debo temer.
+
+276
+00:26:28,878 --> 00:26:30,338
+No debo temer.
+
+277
+00:26:36,928 --> 00:26:38,638
+El miedo es el asesino de la mente.
+
+278
+00:26:40,849 --> 00:26:41,850
+El miedo
+
+279
+00:26:42,225 --> 00:26:44,394
+es la pequeña muerte
+que causa la destrucción.
+
+280
+00:26:47,522 --> 00:26:50,233
+Lo enfrentaré y permitiré
+que pase por encima y a través de mí.
+
+281
+00:27:05,790 --> 00:27:06,958
+Y cuando haya pasado...
+
+282
+00:27:15,925 --> 00:27:17,844
+buscaré en mi intuición y veré su camino.
+
+283
+00:27:22,599 --> 00:27:24,309
+Y cuando se vaya el miedo,
+
+284
+00:27:25,268 --> 00:27:26,186
+no habrá nada.
+
+285
+00:27:31,316 --> 00:27:32,692
+Solo estaré yo.
+
+286
+00:27:37,113 --> 00:27:38,031
+Suficiente.
+
+287
+00:27:55,048 --> 00:27:59,094
+Tamizamos a la gente
+como se tamiza la arena.
+
+288
+00:28:00,512 --> 00:28:04,432
+Si no hubieras controlado
+tus impulsos, como un animal,
+
+289
+00:28:05,058 --> 00:28:06,393
+no te dejaríamos vivir.
+
+290
+00:28:07,352 --> 00:28:09,145
+Heredaste demasiado poder.
+
+291
+00:28:10,146 --> 00:28:11,272
+¿Porque soy hijo de un duque?
+
+292
+00:28:11,356 --> 00:28:13,066
+Porque eres el hijo de Jessica.
+
+293
+00:28:14,275 --> 00:28:16,653
+Tienes más de un derecho de nacimiento.
+
+294
+00:28:18,363 --> 00:28:19,322
+¿Jessica?
+
+295
+00:28:26,621 --> 00:28:28,706
+Lo has entrenado en el Camino.
+
+296
+00:28:33,336 --> 00:28:35,255
+Háblame de tus sueños.
+
+297
+00:28:36,131 --> 00:28:38,007
+-Tuve uno esta noche.
+-¿Qué viste?
+
+298
+00:28:41,010 --> 00:28:41,928
+A una chica.
+
+299
+00:28:42,512 --> 00:28:43,721
+En Arrakis.
+
+300
+00:28:44,305 --> 00:28:45,557
+¿Habías soñado con ella antes?
+
+301
+00:28:49,811 --> 00:28:50,979
+Muchas veces.
+
+302
+00:28:53,940 --> 00:28:56,985
+¿Sueñas a menudo con cosas
+que suceden tal como las soñaste?
+
+303
+00:29:00,530 --> 00:29:01,698
+No precisamente.
+
+304
+00:29:05,493 --> 00:29:06,953
+Adiós, joven humano.
+
+305
+00:29:07,871 --> 00:29:09,372
+Espero que sobrevivas.
+
+306
+00:29:17,505 --> 00:29:19,549
+¿Tenía que llegar tan lejos?
+
+307
+00:29:19,632 --> 00:29:20,925
+Decidiste entrenarlo en el Camino,
+
+308
+00:29:21,384 --> 00:29:23,303
+desafiando nuestra regla.
+
+309
+00:29:23,386 --> 00:29:25,013
+Él porta nuestro poder.
+
+310
+00:29:25,096 --> 00:29:26,973
+Tenía que probarse hasta el límite.
+
+311
+00:29:28,016 --> 00:29:30,518
+Tanto potencial
+desperdiciado en un hombre...
+
+312
+00:29:31,352 --> 00:29:33,229
+Te dijeron que solamente tuvieras hijas.
+
+313
+00:29:33,313 --> 00:29:36,649
+Pero, por orgullo, creíste que podías
+crear al <i>Kwisatz Haderach.</i>
+
+314
+00:29:36,733 --> 00:29:37,984
+¿Me equivoqué?
+
+315
+00:29:38,359 --> 00:29:41,112
+Tuviste suerte
+de que no muriera en esa habitación.
+
+316
+00:29:41,196 --> 00:29:43,531
+Si es El Elegido,
+le queda mucho camino por recorrer.
+
+317
+00:29:43,615 --> 00:29:46,326
+Su Visión no está lista,
+y ahora se enfrentará al peligro.
+
+318
+00:29:47,744 --> 00:29:50,288
+Pero nuestros planes se miden en siglos.
+
+319
+00:29:50,371 --> 00:29:52,040
+Tenemos otras perspectivas
+
+320
+00:29:52,123 --> 00:29:54,334
+si él no cumpliera su promesa.
+
+321
+00:29:56,961 --> 00:29:58,338
+¿Le tiene tan poca fe?
+
+322
+00:29:59,631 --> 00:30:02,634
+En Arrakis, hemos hecho
+todo lo que hemos podido por ti.
+
+323
+00:30:02,717 --> 00:30:04,636
+Se le ha trazado un camino.
+
+324
+00:30:04,719 --> 00:30:06,721
+Esperemos que no lo desperdicie.
+
+325
+00:30:54,227 --> 00:30:55,395
+Paul.
+
+326
+00:30:56,437 --> 00:30:57,855
+¿Qué significa?
+
+327
+00:30:59,399 --> 00:31:01,067
+¿Que yo podría ser El Elegido?
+
+328
+00:31:01,150 --> 00:31:02,318
+La escuchaste.
+
+329
+00:31:05,863 --> 00:31:09,534
+Las Bene Gesserit son
+poderosas socias de las Grandes Casas,
+
+330
+00:31:10,743 --> 00:31:11,953
+pero hay más.
+
+331
+00:31:12,036 --> 00:31:15,957
+Ustedes dirigen la política del Imperio
+desde las sombras.
+
+332
+00:31:16,833 --> 00:31:17,834
+Lo sé.
+
+333
+00:31:17,917 --> 00:31:20,378
+No lo sabes todo.
+
+334
+00:31:20,461 --> 00:31:22,880
+Durante miles de años,
+
+335
+00:31:22,964 --> 00:31:24,924
+hemos mezclado linajes cuidadosamente
+
+336
+00:31:25,592 --> 00:31:27,510
+-para dar a luz...
+-¿Al Elegido?
+
+337
+00:31:28,761 --> 00:31:30,138
+A una mente...
+
+338
+00:31:32,181 --> 00:31:36,269
+tan poderosa
+como para cruzar el tiempo y el espacio.
+
+339
+00:31:37,186 --> 00:31:38,896
+El pasado y el futuro.
+
+340
+00:31:41,190 --> 00:31:43,192
+Que pueda ayudarnos
+a construir un futuro mejor.
+
+341
+00:31:44,611 --> 00:31:47,071
+Creemos que está muy cerca.
+
+342
+00:31:49,198 --> 00:31:51,200
+Algunos creen que está aquí.
+
+343
+00:31:55,330 --> 00:31:57,206
+Todo es parte de un plan.
+
+344
+00:34:15,219 --> 00:34:16,137
+Escuden.
+
+345
+00:34:58,846 --> 00:35:02,642
+"Mis pulmones respiran el aire del Tiempo,
+que sopla entre las flotantes arenas..."
+
+346
+00:35:47,436 --> 00:35:48,437
+Thufir Hawat.
+
+347
+00:35:53,067 --> 00:35:54,652
+¡Joven maestro!
+
+348
+00:35:54,735 --> 00:35:56,946
+¿Qué se siente caminar por un nuevo mundo?
+
+349
+00:35:57,029 --> 00:35:58,781
+Muy emocionante.
+
+350
+00:35:59,574 --> 00:36:00,867
+Milord.
+
+351
+00:36:01,576 --> 00:36:02,493
+¿Cómo estás, viejo amigo?
+
+352
+00:36:03,369 --> 00:36:05,705
+Mi equipo de reconocimiento
+aseguró la ciudad.
+
+353
+00:36:05,788 --> 00:36:08,541
+Aún estamos suavizando algunas asperezas.
+
+354
+00:36:10,251 --> 00:36:11,502
+Milady.
+
+355
+00:36:16,173 --> 00:36:17,967
+<i>¡Lisan al-Gaib!</i>
+
+356
+00:36:33,983 --> 00:36:36,736
+<i>¡Lisan al-Gaib!</i>
+
+357
+00:36:37,987 --> 00:36:40,114
+<i>¡Lisan al-Gaib!</i>
+
+358
+00:36:40,197 --> 00:36:42,366
+<i>¡Lisan al-Gaib!</i>
+
+359
+00:36:42,450 --> 00:36:45,328
+<i>¡Lisan al-Gaib!</i>
+
+360
+00:36:53,252 --> 00:36:55,046
+No se dejen engañar por la bienvenida.
+
+361
+00:36:55,129 --> 00:36:58,090
+Siguen las reglas de sus viejos amos.
+Están aquí por obligación.
+
+362
+00:36:58,174 --> 00:37:00,343
+Así demuestran el amor los Harkonnen.
+
+363
+00:37:06,974 --> 00:37:08,059
+¡Atreides!
+
+364
+00:37:08,142 --> 00:37:12,104
+¡Atreides!
+
+365
+00:37:20,780 --> 00:37:22,907
+Salgamos de aquí.
+
+366
+00:37:23,574 --> 00:37:25,868
+El calor puede matar en este lugar.
+
+367
+00:37:42,301 --> 00:37:43,886
+Nos señalaban a nosotros.
+
+368
+00:37:45,054 --> 00:37:45,972
+¿Qué gritaban?
+
+369
+00:37:46,472 --> 00:37:50,393
+<i>Lisan al-Gaib. </i>"Voz del Mundo Exterior".
+
+370
+00:37:50,476 --> 00:37:52,186
+Así llaman al "mesías".
+
+371
+00:37:53,396 --> 00:37:55,940
+Significa que las Bene Gesserit
+han intervenido aquí.
+
+372
+00:37:56,649 --> 00:37:58,776
+Sembrando supersticiones.
+
+373
+00:37:59,193 --> 00:38:01,362
+Preparando el camino, Paul.
+
+374
+00:38:02,154 --> 00:38:06,075
+Esta gente ha esperado
+al <i>Lisan al-Gaib </i>durante siglos.
+
+375
+00:38:06,909 --> 00:38:07,868
+Te miran
+
+376
+00:38:08,869 --> 00:38:10,621
+y reconocen las señales.
+
+377
+00:38:13,457 --> 00:38:15,668
+Ven lo que se les ha dicho que vean.
+
+378
+00:38:20,923 --> 00:38:21,841
+Estamos listos.
+
+379
+00:39:05,426 --> 00:39:08,679
+Muralla Escudo.
+Protege a la ciudad del clima
+
+380
+00:39:08,763 --> 00:39:09,972
+y de los gusanos.
+
+381
+00:39:57,311 --> 00:39:59,855
+Los lugareños llaman a la grande
+la Mano de Dios.
+
+382
+00:40:01,899 --> 00:40:05,861
+Pues la Mano de Dios está destruyendo
+nuestro sistema de comunicaciones.
+
+383
+00:40:09,198 --> 00:40:10,533
+Cuánta tranquilidad.
+
+384
+00:40:11,700 --> 00:40:12,910
+Sí.
+
+385
+00:40:13,911 --> 00:40:15,579
+Eso también me preocupa.
+
+386
+00:40:22,586 --> 00:40:24,463
+Ese es el puerto espacial,
+
+387
+00:40:24,547 --> 00:40:27,091
+y esa nube de polvo
+es la refinería de especia.
+
+388
+00:40:27,174 --> 00:40:29,176
+Nuestros dos puntos más vulnerables.
+
+389
+00:40:29,260 --> 00:40:30,594
+Quiero que los protejas.
+
+390
+00:40:30,678 --> 00:40:33,347
+Si no podemos refinar la especia
+y enviarla a otros planetas,
+
+391
+00:40:33,431 --> 00:40:34,723
+-no servirá de nada.
+-Milord.
+
+392
+00:40:35,641 --> 00:40:37,935
+El sol se está elevando.
+Debemos cerrar las puertas.
+
+393
+00:40:42,148 --> 00:40:44,316
+¿Qué es lo que dicen de esta pocilga?
+
+394
+00:40:45,234 --> 00:40:47,528
+"Que se limpian
+el trasero con arena", milord.
+
+395
+00:40:47,611 --> 00:40:49,155
+Eso es lo que dicen.
+
+396
+00:40:49,238 --> 00:40:50,698
+Eso es lo que dicen.
+
+397
+00:40:55,536 --> 00:40:57,955
+Las candidatas para ama de llaves, milady.
+
+398
+00:41:13,888 --> 00:41:15,431
+¿Cómo te llamas?
+
+399
+00:41:15,514 --> 00:41:17,516
+Shadout Mapes, milady.
+
+400
+00:41:19,518 --> 00:41:22,563
+El resto puede irse. Gracias.
+
+401
+00:41:24,940 --> 00:41:26,066
+Shadout.
+
+402
+00:41:27,067 --> 00:41:28,694
+Es una antigua palabra Chakobsa.
+
+403
+00:41:29,570 --> 00:41:30,905
+"Excavapozos".
+
+404
+00:41:32,656 --> 00:41:33,741
+Eres Fremen.
+
+405
+00:41:33,824 --> 00:41:35,242
+¿Sabe los idiomas antiguos?
+
+406
+00:41:35,326 --> 00:41:36,619
+Sé muchas cosas.
+
+407
+00:41:37,036 --> 00:41:40,206
+Sé que tienes un arma oculta en el corsé.
+
+408
+00:41:41,123 --> 00:41:41,999
+Ahora no.
+
+409
+00:41:42,082 --> 00:41:43,167
+Si quieres hacerme daño,
+
+410
+00:41:43,959 --> 00:41:46,253
+debo advertirte
+que lo que sea que escondas
+
+411
+00:41:47,254 --> 00:41:48,839
+no será suficiente.
+
+412
+00:41:50,799 --> 00:41:53,093
+El arma es un regalo
+
+413
+00:41:54,178 --> 00:41:56,222
+si realmente usted es La Elegida.
+
+414
+00:42:12,154 --> 00:42:13,656
+¿Lo conoce?
+
+415
+00:42:15,115 --> 00:42:16,617
+Es un crys.
+
+416
+00:42:20,579 --> 00:42:21,705
+¿Sabe lo que significa?
+
+417
+00:42:22,581 --> 00:42:24,583
+Prepárate para atacar.
+
+418
+00:42:26,168 --> 00:42:27,544
+Es un hacedor...
+
+419
+00:42:32,967 --> 00:42:35,261
+Un hacedor del desierto profundo.
+
+420
+00:42:38,097 --> 00:42:40,432
+Cuando se ha vivido bajo una profecía
+durante tanto tiempo,
+
+421
+00:42:40,516 --> 00:42:42,768
+el momento de revelación es un shock.
+
+422
+00:42:43,185 --> 00:42:44,812
+<i>Lisan al-Gaib.</i>
+
+423
+00:42:44,895 --> 00:42:46,855
+La madre y el hijo.
+
+424
+00:42:52,903 --> 00:42:54,530
+Es suyo.
+
+425
+00:42:56,282 --> 00:42:59,743
+El Diente de <i>Shai-Hulud.</i>
+
+426
+00:43:47,082 --> 00:43:48,167
+Hola.
+
+427
+00:43:50,878 --> 00:43:53,297
+No deberías estar aquí afuera
+a esta hora del día.
+
+428
+00:43:55,591 --> 00:43:56,842
+Ellos están aquí afuera.
+
+429
+00:43:58,594 --> 00:44:00,095
+Son peregrinos Fremen.
+
+430
+00:44:00,763 --> 00:44:02,473
+No les importa la insolación.
+
+431
+00:44:04,516 --> 00:44:07,102
+No sabía que aquí
+había palmeras datileras.
+
+432
+00:44:08,896 --> 00:44:10,856
+No son originarias de aquí.
+
+433
+00:44:10,939 --> 00:44:12,816
+No pueden sobrevivir sin mí.
+
+434
+00:44:13,400 --> 00:44:17,154
+Cada una de ellas consume la misma
+cantidad de agua que cinco hombres.
+
+435
+00:44:19,406 --> 00:44:20,949
+Veinte palmeras.
+
+436
+00:44:22,368 --> 00:44:23,744
+Cien vidas.
+
+437
+00:44:25,162 --> 00:44:27,039
+¿Deberíamos sacarlas? ¿Ahorrar agua?
+
+438
+00:44:27,122 --> 00:44:28,540
+No.
+
+439
+00:44:28,624 --> 00:44:30,084
+Son sagradas.
+
+440
+00:44:34,630 --> 00:44:35,964
+Un sueño antiguo.
+
+441
+00:44:44,139 --> 00:44:49,395
+<i>El organismo más grande y peligroso</i>
+<i>de Arrakis es el gusano de arena,</i>
+
+442
+00:44:49,478 --> 00:44:53,107
+<i>capaz de alcanzar</i>
+<i>los 400 metros de longitud.</i>
+
+443
+00:44:53,607 --> 00:44:57,528
+<i>Para evitar hacer los ruidos rítmicos</i>
+<i>que atraen a los gusanos de arena,</i>
+
+444
+00:44:57,611 --> 00:45:01,657
+<i>los Fremen cruzan el desierto</i>
+<i>caminando suave sobre la arena,</i>
+
+445
+00:45:01,740 --> 00:45:04,785
+<i>es como un baile con ritmo irregular</i>
+
+446
+00:45:04,868 --> 00:45:07,538
+<i>que imita los sonidos</i>
+<i>naturales del desierto.</i>
+
+447
+00:45:08,956 --> 00:45:13,168
+<i>La escasa vida vegetal que existe</i>
+<i>en Arrakis es gracias a los Fremen,</i>
+
+448
+00:45:13,252 --> 00:45:16,171
+<i>que han cultivado</i>
+<i>plantas terráneas de raíces profundas,</i>
+
+449
+00:45:16,255 --> 00:45:19,299
+<i>tales como saguaro, arbusto burro,</i>
+
+450
+00:45:19,383 --> 00:45:22,928
+<i>verbena de arena y arbusto de incienso.</i>
+
+451
+00:45:23,679 --> 00:45:26,890
+<i>El árbol del pastor tiene</i>
+<i>las raíces más profundas,</i>
+
+452
+00:45:26,974 --> 00:45:30,394
+<i>las cuales se extienden</i>
+<i>a más de 137 metros de profundidad.</i>
+
+453
+00:45:31,478 --> 00:45:36,525
+<i>Estas plantas se aferran a la vida</i>
+<i>en un paisaje árido y pobre en nutrientes.</i>
+
+454
+00:46:46,929 --> 00:46:48,430
+Es un cazador-buscador.
+
+455
+00:46:48,764 --> 00:46:50,724
+El operador debe estar cerca.
+
+456
+00:46:55,938 --> 00:46:59,066
+<i>Al agente Harkonnen</i>
+<i>lo emparedaron allí hace seis semanas.</i>
+
+457
+00:46:59,441 --> 00:47:02,027
+<i>Colocó al cazador-buscador en</i>
+<i>una tubería de agua dentro de las paredes.</i>
+
+458
+00:47:03,570 --> 00:47:05,822
+Señor, hoy le he fallado. No hay excusa.
+
+459
+00:47:06,615 --> 00:47:07,699
+Le entregaré mi renuncia.
+
+460
+00:47:07,783 --> 00:47:09,409
+¿Nos privarás de tu talento
+en estos momentos?
+
+461
+00:47:09,493 --> 00:47:12,371
+-Señor, mi honor exige...
+-¡Intentaron matar a mi hijo!
+
+462
+00:47:13,747 --> 00:47:15,290
+No me importa tu honor.
+
+463
+00:47:15,374 --> 00:47:17,501
+¿Quieres redimirte? Atrapa a los espías.
+
+464
+00:47:17,876 --> 00:47:18,835
+Su Excelencia.
+
+465
+00:47:26,510 --> 00:47:28,178
+Esa cosa debe irse.
+
+466
+00:47:28,887 --> 00:47:30,347
+Puede hablar sin miedo.
+
+467
+00:47:31,473 --> 00:47:33,725
+Nuestra mascota no entiende su idioma.
+
+468
+00:47:33,809 --> 00:47:35,060
+Vete.
+
+469
+00:47:39,606 --> 00:47:40,857
+Sí lo entiende.
+
+470
+00:47:41,441 --> 00:47:42,859
+Activar silencio.
+
+471
+00:47:47,698 --> 00:47:50,409
+¿Cuál es el mensaje del Emperador?
+
+472
+00:47:50,867 --> 00:47:53,579
+Los fortalecerá.
+
+473
+00:47:55,956 --> 00:47:58,292
+Con su ejército Sardaukar.
+
+474
+00:47:58,375 --> 00:48:00,043
+No debe saberse nunca.
+
+475
+00:48:00,877 --> 00:48:03,755
+No hay satélites sobre Arrakis.
+
+476
+00:48:03,839 --> 00:48:06,633
+Los Atreides morirán en la oscuridad.
+
+477
+00:48:07,467 --> 00:48:09,261
+Sobre eso...
+
+478
+00:48:09,344 --> 00:48:12,639
+El Duque Leto Atreides
+no significa nada para nuestra orden.
+
+479
+00:48:12,723 --> 00:48:14,433
+Pero su esposa está bajo nuestro cuidado,
+
+480
+00:48:14,516 --> 00:48:16,685
+y por ende, su hijo.
+
+481
+00:48:17,311 --> 00:48:19,605
+Permítales la dignidad del exilio.
+
+482
+00:48:23,984 --> 00:48:28,697
+La Casa Harkonnen
+jamás violaría la santidad de su orden.
+
+483
+00:48:29,906 --> 00:48:31,575
+Le doy mi palabra.
+
+484
+00:48:31,658 --> 00:48:33,160
+No les haremos daño.
+
+485
+00:48:53,597 --> 00:48:55,140
+Si el hijo del Duque vive...
+
+486
+00:48:55,223 --> 00:48:57,851
+Ningún Atreides sobrevivirá.
+
+487
+00:48:57,934 --> 00:49:00,187
+Milord, le dio su palabra a la bruja.
+
+488
+00:49:00,270 --> 00:49:01,438
+Ella ve demasiado.
+
+489
+00:49:01,521 --> 00:49:03,190
+Dije que no les haría daño.
+
+490
+00:49:03,273 --> 00:49:04,566
+Y no lo haré.
+
+491
+00:49:04,650 --> 00:49:06,777
+Pero Arrakis es Arrakis.
+
+492
+00:49:08,153 --> 00:49:10,572
+Y el desierto elimina a los débiles.
+
+493
+00:49:12,741 --> 00:49:13,992
+Mi desierto.
+
+494
+00:49:16,870 --> 00:49:18,705
+Mi Arrakis.
+
+495
+00:49:20,707 --> 00:49:22,292
+Mi Duna.
+
+496
+00:49:25,754 --> 00:49:28,090
+Tu primera reunión de estrategia.
+
+497
+00:49:28,173 --> 00:49:31,343
+Paul Atreides, quien atrapa
+cazadores-buscadores con sus manos,
+
+498
+00:49:31,426 --> 00:49:32,469
+es como un héroe de antaño.
+
+499
+00:49:35,097 --> 00:49:37,140
+Gracias por la humillación, viejo.
+
+500
+00:49:37,224 --> 00:49:38,350
+Tengo que vigilarte.
+
+501
+00:49:39,351 --> 00:49:40,519
+¡Atención!
+
+502
+00:49:48,652 --> 00:49:49,903
+Comencemos.
+
+503
+00:49:52,489 --> 00:49:54,157
+Thufir. Operaciones.
+
+504
+00:49:54,574 --> 00:49:56,910
+Tengo una copia de los libros
+contables de los Harkonnen.
+
+505
+00:49:59,538 --> 00:50:04,501
+Los Harkonnen tienen una ganancia
+de diez mil millones de solaris al año.
+
+506
+00:50:04,584 --> 00:50:07,212
+"Puesto que chuparán
+la abundancia de los mares
+
+507
+00:50:07,295 --> 00:50:08,880
+y los tesoros escondidos en la arena".
+
+508
+00:50:08,964 --> 00:50:11,299
+No tendremos ganancias así
+durante un tiempo.
+
+509
+00:50:11,383 --> 00:50:13,301
+No con el equipo que nos dejaron.
+
+510
+00:50:14,386 --> 00:50:15,887
+¿Qué tan mal está?
+
+511
+00:50:21,810 --> 00:50:23,603
+Son silos de especia.
+
+512
+00:50:25,188 --> 00:50:27,733
+Debemos llenar todos los contenedores.
+
+513
+00:50:28,275 --> 00:50:29,526
+¿Todos?
+
+514
+00:50:30,318 --> 00:50:32,654
+Cada 25 días estándar.
+
+515
+00:50:33,321 --> 00:50:35,615
+El sabotaje de los Harkonnen nos retrasa.
+
+516
+00:50:35,699 --> 00:50:37,451
+¿Quién actuará como árbitro?
+
+517
+00:50:37,534 --> 00:50:40,036
+¿No hay algún Juez del Cambio
+para supervisar la transición?
+
+518
+00:50:40,120 --> 00:50:41,246
+¿A quién nombró el Emperador?
+
+519
+00:50:41,705 --> 00:50:44,374
+A Liet Kynes. Ecologista Imperial.
+
+520
+00:50:44,458 --> 00:50:46,042
+Ha estado aquí durante 20 años.
+
+521
+00:50:46,126 --> 00:50:47,669
+Se dice que tiene su excentricidad.
+
+522
+00:50:48,128 --> 00:50:50,255
+Quiero ver los campos de cosecha.
+
+523
+00:50:51,214 --> 00:50:52,132
+No se lo recomiendo, milord.
+
+524
+00:50:52,591 --> 00:50:55,093
+Que nos acompañe esa persona.
+
+525
+00:50:55,177 --> 00:50:56,762
+Tenemos una reunión pendiente.
+
+526
+00:50:56,845 --> 00:50:58,930
+Y tendremos protección imperial.
+
+527
+00:50:59,014 --> 00:51:00,098
+Un rehén.
+
+528
+00:51:00,724 --> 00:51:01,475
+Me encanta.
+
+529
+00:51:03,769 --> 00:51:05,228
+Ya está aquí, milord.
+
+530
+00:51:29,503 --> 00:51:31,296
+Cuídalos. Son amigos.
+
+531
+00:51:31,379 --> 00:51:32,297
+¡Duncan!
+
+532
+00:51:32,923 --> 00:51:33,673
+¡Muchacho!
+
+533
+00:51:39,638 --> 00:51:40,764
+Juraría que creciste.
+
+534
+00:51:40,847 --> 00:51:42,390
+Pues tú hueles horrible.
+
+535
+00:51:46,353 --> 00:51:48,313
+Viví con los Fremen
+durante cuatro semanas.
+
+536
+00:51:48,396 --> 00:51:50,857
+Escondido en el desierto,
+en una comunidad llamada <i>sietch.</i>
+
+537
+00:51:51,358 --> 00:51:54,027
+Stilgar, el líder de ese <i>sietch,</i>
+vino conmigo a conocerlo, señor.
+
+538
+00:51:54,611 --> 00:51:56,822
+El tal <i>sietch, </i>¿dónde está escondido?
+
+539
+00:51:56,905 --> 00:51:58,073
+Bajo tierra.
+
+540
+00:51:58,156 --> 00:51:59,866
+Arrakis está lleno de cavernas.
+
+541
+00:51:59,950 --> 00:52:01,117
+¿Qué tan grande era el lugar?
+
+542
+00:52:01,743 --> 00:52:03,411
+Alrededor de 10 000 personas.
+
+543
+00:52:04,371 --> 00:52:05,664
+Y hay cientos de <i>sietches.</i>
+
+544
+00:52:07,040 --> 00:52:08,291
+Millones de Fremen.
+
+545
+00:52:09,334 --> 00:52:10,293
+Tenías razón.
+
+546
+00:52:10,377 --> 00:52:14,297
+La estimación de los Harkonnen
+fue de 50 000 en todo el planeta.
+
+547
+00:52:14,381 --> 00:52:16,424
+Los Fremen me observaron
+buscarlos durante días.
+
+548
+00:52:16,508 --> 00:52:17,759
+Yo nunca los vi.
+
+549
+00:52:18,218 --> 00:52:20,804
+Enviaron a un guerrero para matarme.
+
+550
+00:52:20,887 --> 00:52:22,138
+He de decir
+
+551
+00:52:22,639 --> 00:52:24,516
+que nunca he estado
+más cerca de la muerte.
+
+552
+00:52:25,141 --> 00:52:27,269
+Es el mejor luchador del Imperio.
+
+553
+00:52:27,936 --> 00:52:29,479
+Luchan sin piedad.
+
+554
+00:52:29,563 --> 00:52:31,314
+Es el poder del desierto.
+
+555
+00:52:33,817 --> 00:52:35,026
+Duncan.
+
+556
+00:52:35,777 --> 00:52:37,320
+-Bien hecho.
+-Gracias, milord.
+
+557
+00:52:37,404 --> 00:52:38,154
+Señor.
+
+558
+00:52:38,864 --> 00:52:41,408
+Su líder tiene un cuchillo
+al que no renunciará, señor.
+
+559
+00:52:41,491 --> 00:52:44,119
+Es un crys. Es sagrado para su gente.
+
+560
+00:52:44,536 --> 00:52:45,620
+Que entre.
+
+561
+00:53:02,178 --> 00:53:02,929
+Detente ahí.
+
+562
+00:53:03,763 --> 00:53:05,348
+¡Oye!
+
+563
+00:53:10,896 --> 00:53:11,938
+Stilgar.
+
+564
+00:53:12,981 --> 00:53:14,065
+Bienvenido.
+
+565
+00:53:15,525 --> 00:53:19,529
+Señor, respeto la dignidad
+de cualquier hombre que respete la mía.
+
+566
+00:53:27,787 --> 00:53:28,622
+Esperen.
+
+567
+00:53:30,415 --> 00:53:31,625
+Gracias, Stilgar,
+
+568
+00:53:32,083 --> 00:53:34,628
+por el regalo de la humedad de tu cuerpo.
+
+569
+00:53:35,670 --> 00:53:37,714
+La aceptamos con la intención
+que fue otorgada.
+
+570
+00:53:45,889 --> 00:53:46,806
+Me alegra que hayas venido.
+
+571
+00:53:47,933 --> 00:53:51,269
+Creo que tu gente y la mía
+tienen mucho que ofrecerse.
+
+572
+00:53:51,353 --> 00:53:52,729
+No, ustedes son forasteros.
+
+573
+00:53:52,812 --> 00:53:56,816
+Vienen por la especia
+y no dan nada a cambio.
+
+574
+00:53:58,693 --> 00:53:59,611
+Es verdad.
+
+575
+00:54:01,863 --> 00:54:04,491
+Sé que han sufrido
+en manos de los Harkonnen.
+
+576
+00:54:05,825 --> 00:54:07,035
+Pídeme lo que quieras.
+
+577
+00:54:07,410 --> 00:54:09,913
+Si puedo concedértelo,
+lo haré sin pedir nada a cambio.
+
+578
+00:54:10,664 --> 00:54:13,124
+Esto es lo que pido.
+No busquen nuestros <i>sietches.</i>
+
+579
+00:54:13,208 --> 00:54:15,502
+No invadan nuestras tierras.
+
+580
+00:54:16,211 --> 00:54:19,547
+El desierto era nuestro
+mucho antes de que vinieran.
+
+581
+00:54:19,631 --> 00:54:21,383
+Así que, busquen su especia,
+
+582
+00:54:21,466 --> 00:54:25,011
+pero cuando la tengan, regresen
+a este lado de la Muralla Escudo
+
+583
+00:54:25,095 --> 00:54:26,930
+y dejen el desierto a los Fremen.
+
+584
+00:54:27,013 --> 00:54:29,724
+Te dirigirás al Duque
+como "milord" o"señor".
+
+585
+00:54:29,808 --> 00:54:31,810
+Gurney, solo... Un momento.
+
+586
+00:54:32,352 --> 00:54:33,770
+El Emperador
+
+587
+00:54:33,853 --> 00:54:36,523
+me ha otorgado Arrakis como feudo
+
+588
+00:54:36,606 --> 00:54:38,149
+para gobernar y proteger.
+
+589
+00:54:38,608 --> 00:54:40,986
+No puedo prometer no entrar en el desierto
+
+590
+00:54:41,069 --> 00:54:42,988
+si el deber me obliga.
+
+591
+00:54:44,072 --> 00:54:46,324
+Pero los <i>sietches</i>
+serán suyos para siempre.
+
+592
+00:54:47,158 --> 00:54:49,452
+Y nunca serán perseguidos
+mientras yo gobierne aquí.
+
+593
+00:54:54,124 --> 00:54:55,667
+Se lo agradezco.
+
+594
+00:54:56,167 --> 00:54:58,712
+Debo irme. No tengo más que decir.
+
+595
+00:54:58,795 --> 00:55:00,130
+¿No te quedas?
+
+596
+00:55:01,006 --> 00:55:01,965
+Te honraríamos.
+
+597
+00:55:02,590 --> 00:55:05,427
+El honor me llama en otro lugar.
+
+598
+00:55:07,512 --> 00:55:09,848
+Te reconozco.
+
+599
+00:55:17,230 --> 00:55:18,523
+No me cae bien.
+
+600
+00:55:18,606 --> 00:55:20,859
+Nuestro plan dará sus frutos.
+
+601
+00:55:20,942 --> 00:55:22,277
+¿Pero tomará tiempo?
+
+602
+00:55:22,360 --> 00:55:23,528
+Sí.
+
+603
+00:55:24,612 --> 00:55:26,781
+Tomará tiempo.
+
+604
+00:55:29,743 --> 00:55:30,952
+Toma, esto es para ti.
+
+605
+00:55:34,873 --> 00:55:35,999
+Es un paracompás.
+
+606
+00:55:37,042 --> 00:55:39,586
+Las lunas de aquí
+tienen un campo magnético,
+
+607
+00:55:39,669 --> 00:55:41,463
+y no cualquier aguja apunta al norte.
+
+608
+00:55:42,380 --> 00:55:44,632
+Se necesita una pieza especial
+para hacerlo.
+
+609
+00:55:44,716 --> 00:55:46,009
+¿Los Fremen las fabrican?
+
+610
+00:55:46,551 --> 00:55:49,804
+También los destiltrajes, compactadores
+de arena y todo tipo de cosas.
+
+611
+00:55:49,888 --> 00:55:51,681
+¿Qué diablos es un compactador de arena?
+
+612
+00:55:54,059 --> 00:55:55,018
+Eso es un compactador de arena.
+
+613
+00:55:56,478 --> 00:55:58,563
+Mírate, ya eres todo un nativo.
+
+614
+00:55:59,189 --> 00:56:00,356
+Los admiras.
+
+615
+00:56:01,733 --> 00:56:02,942
+Así es.
+
+616
+00:56:03,401 --> 00:56:05,695
+Son temibles, pero leales.
+
+617
+00:56:06,196 --> 00:56:07,906
+Están en sintonía con el desierto.
+
+618
+00:56:07,989 --> 00:56:09,240
+Son parte de él.
+
+619
+00:56:09,324 --> 00:56:10,700
+Y el desierto es parte de ellos.
+
+620
+00:56:11,618 --> 00:56:12,619
+Espera a que lo veas.
+
+621
+00:56:13,578 --> 00:56:14,871
+Es hermoso.
+
+622
+00:56:18,416 --> 00:56:20,460
+<i>Advertencia de amanecer,</i>
+<i>a todos los trabajadores.</i>
+
+623
+00:56:20,543 --> 00:56:23,421
+<i>La temperatura de hoy</i>
+<i>alcanzará los 60 grados.</i>
+
+624
+00:56:23,505 --> 00:56:28,510
+<i>Actualmente estamos a 32 grados</i>
+<i>y en diez minutos llegaremos a 49 grados.</i>
+
+625
+00:56:29,761 --> 00:56:30,929
+<i>Último aviso.</i>
+
+626
+00:57:04,420 --> 00:57:06,506
+La Jueza del Cambio, señor.
+
+627
+00:57:06,589 --> 00:57:08,007
+La doctora Liet Kynes.
+
+628
+00:57:08,633 --> 00:57:09,926
+Milord Duque.
+
+629
+00:57:10,885 --> 00:57:12,178
+Bienvenido a Arrakis.
+
+630
+00:57:12,637 --> 00:57:14,389
+Usted es la Ecologista Imperial.
+
+631
+00:57:14,722 --> 00:57:16,599
+Gracias por los destiltrajes.
+
+632
+00:57:16,683 --> 00:57:18,309
+Son obra de los Fremen.
+
+633
+00:57:18,852 --> 00:57:19,978
+Son los mejores.
+
+634
+00:57:20,061 --> 00:57:22,730
+Disculpe, señor. Debo comprobar
+el estado de su traje...
+
+635
+00:57:24,691 --> 00:57:25,775
+Tranquilos.
+
+636
+00:57:27,569 --> 00:57:29,028
+Está bien.
+
+637
+00:57:30,446 --> 00:57:33,324
+Doctora Kynes, estamos en sus manos.
+
+638
+00:57:37,871 --> 00:57:42,417
+Un destiltraje es un sistema
+de filtración de alta eficacia.
+
+639
+00:57:43,293 --> 00:57:44,961
+Incluso a esta hora,
+
+640
+00:57:45,044 --> 00:57:47,505
+no sobreviviría ni dos horas
+sin uno de estos.
+
+641
+00:57:48,548 --> 00:57:49,924
+Enfrían el cuerpo
+
+642
+00:57:51,009 --> 00:57:53,595
+y reciclan el agua perdida por el sudor.
+
+643
+00:57:54,971 --> 00:57:57,182
+El movimiento del cuerpo
+proporciona la energía.
+
+644
+00:57:58,308 --> 00:58:02,103
+Dentro de la máscara, hay un tubo
+que le permitirá beber el agua reciclada.
+
+645
+00:58:03,188 --> 00:58:06,900
+En buen estado, el traje no perderá
+más de una gota de agua al día.
+
+646
+00:58:07,317 --> 00:58:08,484
+Muy impresionante.
+
+647
+00:58:10,403 --> 00:58:11,529
+Vamos a ver el tuyo, jovencito.
+
+648
+00:58:13,990 --> 00:58:14,991
+¿Habías
+
+649
+00:58:15,575 --> 00:58:16,784
+usado un destiltraje antes?
+
+650
+00:58:16,868 --> 00:58:18,328
+No, es la primera vez.
+
+651
+00:58:20,872 --> 00:58:23,333
+Tus botas están ajustadas
+de cierta forma en los tobillos.
+
+652
+00:58:23,416 --> 00:58:24,500
+¿Quién te enseñó a hacerlo?
+
+653
+00:58:25,335 --> 00:58:27,212
+Pensé que así se hacía.
+
+654
+00:58:30,256 --> 00:58:33,259
+Conocerá sus costumbres
+como si hubiera nacido entre ustedes.
+
+655
+00:58:35,094 --> 00:58:36,012
+¿Usted es Fremen?
+
+656
+00:58:38,056 --> 00:58:41,309
+Me aceptan tanto en el <i>sietch</i>
+como en el pueblo.
+
+657
+00:58:41,976 --> 00:58:44,646
+Vayamos a ver las arenas de especia
+
+658
+00:58:44,729 --> 00:58:47,565
+de las que depende su sustento.
+
+659
+00:59:25,770 --> 00:59:28,564
+¿Qué haría si su ornitóptero cayera aquí?
+
+660
+00:59:28,648 --> 00:59:30,733
+No les recomiendo caer ahí.
+
+661
+00:59:30,817 --> 00:59:32,277
+Es territorio de gusanos.
+
+662
+00:59:35,029 --> 00:59:35,947
+Una nube de polvo.
+
+663
+00:59:37,198 --> 00:59:38,574
+La veo.
+
+664
+00:59:39,617 --> 00:59:41,536
+Es uno de sus recolectores.
+
+665
+01:00:07,729 --> 01:00:10,606
+Hay especia por toda la superficie.
+
+666
+01:00:12,233 --> 01:00:14,235
+Un valioso lecho de especia,
+
+667
+01:00:14,319 --> 01:00:15,653
+por el color.
+
+668
+01:00:15,737 --> 01:00:18,239
+Si ascendemos un poco más,
+tendrán una mejor vista.
+
+669
+01:00:33,296 --> 01:00:35,506
+Las aeronaves rastreadoras
+buscan señales de gusano.
+
+670
+01:00:37,633 --> 01:00:39,093
+¿Señales de gusano?
+
+671
+01:00:39,177 --> 01:00:41,429
+Una onda en la arena
+que se dirige al tractor.
+
+672
+01:00:41,512 --> 01:00:44,974
+Los gusanos se mueven en lo profundo,
+pero suben a la superficie para atacar.
+
+673
+01:00:45,892 --> 01:00:47,268
+Con paciencia,
+
+674
+01:00:48,269 --> 01:00:49,729
+verán alguno.
+
+675
+01:00:50,438 --> 01:00:51,731
+¿Siempre aparecen?
+
+676
+01:00:52,148 --> 01:00:54,484
+Siempre. Los ruidos rítmicos los atraen.
+
+677
+01:00:54,984 --> 01:00:57,111
+¿Por qué no escudamos los tractores?
+
+678
+01:00:57,195 --> 01:00:59,572
+En el desierto,
+sería una sentencia de muerte.
+
+679
+01:00:59,655 --> 01:01:03,534
+Atraería a los gusanos
+y les provocaría un furor asesino.
+
+680
+01:01:06,245 --> 01:01:07,163
+¿Eso es un gusano?
+
+681
+01:01:19,550 --> 01:01:20,676
+Uno grande.
+
+682
+01:01:21,427 --> 01:01:22,637
+Tiene buena vista.
+
+683
+01:01:23,888 --> 01:01:26,099
+Llamando al tractor Delta Ajax nueve.
+
+684
+01:01:26,182 --> 01:01:28,601
+Alerta de señal de gusano. Respondan.
+
+685
+01:01:28,935 --> 01:01:30,937
+<i>¿Quién llama a Delta Ajax nueve?</i>
+
+686
+01:01:31,604 --> 01:01:32,522
+<i>Cambio.</i>
+
+687
+01:01:32,605 --> 01:01:34,148
+No parecen muy preocupados.
+
+688
+01:01:34,232 --> 01:01:36,734
+Vuelo no registrado. Asuntos del Imperio.
+
+689
+01:01:36,818 --> 01:01:38,903
+Señal de gusano al noreste de ustedes.
+
+690
+01:01:38,986 --> 01:01:41,155
+A 3,7 kilómetros.
+
+691
+01:01:41,239 --> 01:01:44,409
+<i>Delta Ajax nueve, aquí Rastreador.</i>
+<i>Señal de gusano confirmada.</i>
+
+692
+01:01:45,993 --> 01:01:48,079
+<i>Permanezca en línea</i>
+<i>para confirmar el contacto.</i>
+
+693
+01:01:51,958 --> 01:01:54,377
+<i>El gusano va en curso a su posición.</i>
+
+694
+01:01:54,460 --> 01:01:56,045
+<i>Contacto en cinco minutos.</i>
+
+695
+01:01:56,129 --> 01:01:58,047
+¿Qué pasará ahora?
+
+696
+01:01:58,131 --> 01:02:00,633
+Llamarán a un transportador
+para que retire el tractor.
+
+697
+01:02:00,716 --> 01:02:02,885
+Recolectarán hasta el último momento.
+
+698
+01:02:02,969 --> 01:02:04,512
+<i>Llamando al transportador Alfa Cero.</i>
+
+699
+01:02:04,595 --> 01:02:06,431
+<i>Listos para secuencia de acoplamiento.</i>
+
+700
+01:02:06,514 --> 01:02:08,766
+<i>Contacto en cinco minutos. Cambio.</i>
+
+701
+01:02:13,479 --> 01:02:15,273
+<i>¿Alguien ve al transportador?</i>
+
+702
+01:02:19,652 --> 01:02:21,028
+Ahí está.
+
+703
+01:02:21,112 --> 01:02:24,699
+<i>Aquí transportador Alfa Cero</i>
+<i>a Delta Ajax nueve.</i>
+
+704
+01:02:25,158 --> 01:02:26,993
+<i>Nos aproximamos por el este.</i>
+
+705
+01:02:27,410 --> 01:02:30,329
+<i>Corrigiendo altitud,</i>
+<i>preparando equipo de acoplamiento.</i>
+
+706
+01:02:30,413 --> 01:02:33,541
+<i>Entendido, Alfa Cero.</i>
+<i>Iniciando secuencia de acoplamiento.</i>
+
+707
+01:02:35,751 --> 01:02:37,211
+<i>Cinco minutos.</i>
+
+708
+01:02:37,295 --> 01:02:38,379
+<i>Entendido.</i>
+
+709
+01:02:38,463 --> 01:02:40,006
+<i>Los aerotransportaremos en 30 segundos.</i>
+
+710
+01:02:40,089 --> 01:02:42,842
+<i>Secuencia de acoplamiento iniciada.</i>
+<i>Prepárense.</i>
+
+711
+01:02:46,012 --> 01:02:48,473
+<i>Alfa Cero, falta un punto de contacto.</i>
+
+712
+01:02:48,556 --> 01:02:49,891
+<i>¿Qué pasa?</i>
+
+713
+01:02:49,974 --> 01:02:51,893
+<i>Es uno de los anclajes. No responde.</i>
+
+714
+01:02:53,019 --> 01:02:54,145
+Maldición.
+
+715
+01:02:54,645 --> 01:02:58,566
+<i>Transportador abandona la misión.</i>
+<i>No puede levantar vuelo sin ese anclaje.</i>
+
+716
+01:02:58,649 --> 01:03:00,443
+<i>¡A toda el área!</i>
+
+717
+01:03:00,526 --> 01:03:03,488
+<i>¡Si hay un transportador cerca, responda!</i>
+
+718
+01:03:03,571 --> 01:03:05,531
+<i>Rastreador Uno, informe estado. Cambio.</i>
+
+719
+01:03:05,615 --> 01:03:07,783
+<i>La hidráulica no funciona.</i>
+<i>No lo lograremos. Evacúen.</i>
+
+720
+01:03:07,867 --> 01:03:09,285
+<i>-Contacto en cuatro minutos.</i>
+<i>-¡Prueba otra vez!</i>
+
+721
+01:03:09,660 --> 01:03:11,120
+¿Cuántos hombres hay en ese tractor?
+
+722
+01:03:11,204 --> 01:03:12,497
+La tripulación es de 21.
+
+723
+01:03:12,580 --> 01:03:13,915
+NUESTRAS NAVES LLEVARÁN SEIS CADA UNA.
+
+724
+01:03:13,998 --> 01:03:14,999
+Aún nos faltarían tres.
+
+725
+01:03:15,833 --> 01:03:16,751
+Encontraremos la forma.
+
+726
+01:03:29,347 --> 01:03:31,098
+<i>Habla el Duque Leto Atreides.</i>
+
+727
+01:03:31,766 --> 01:03:35,228
+<i>Rescataremos a la tripulación</i>
+<i>del Delta Ajax nueve.</i>
+
+728
+01:03:35,311 --> 01:03:37,104
+<i>Aterrizaremos en el oeste.</i>
+
+729
+01:03:47,532 --> 01:03:49,325
+Los generadores de escudo
+pesan 100 kilos cada uno.
+
+730
+01:03:50,201 --> 01:03:52,995
+Sí, Gurney,
+que las otras naves se deshagan de ellos.
+
+731
+01:03:53,079 --> 01:03:54,080
+Sí, señor.
+
+732
+01:03:54,163 --> 01:03:56,249
+Paul, te quiero atrás del tóptero.
+
+733
+01:03:56,332 --> 01:03:57,416
+Guíalos.
+
+734
+01:03:57,500 --> 01:04:01,337
+Delta Ajax nueve, quiero siete hombres
+en cada nave, ahora.
+
+735
+01:04:59,812 --> 01:05:01,647
+<i>Contacto en dos minutos.</i>
+
+736
+01:05:04,025 --> 01:05:06,569
+<i>Se acerca. Abandonemos la nave.</i>
+
+737
+01:05:09,155 --> 01:05:10,072
+¿Dónde están?
+
+738
+01:05:10,156 --> 01:05:12,617
+<i>Señor, existe un protocolo por una razón.</i>
+
+739
+01:05:12,700 --> 01:05:14,827
+<i>Si salimos, podemos darnos por muertos.</i>
+
+740
+01:05:15,494 --> 01:05:17,872
+<i>Y tenemos una carga completa de especia.</i>
+<i>No podemos dejarla.</i>
+
+741
+01:05:17,955 --> 01:05:18,706
+¡Al diablo la especia!
+
+742
+01:05:19,290 --> 01:05:21,667
+¡Que todos abandonen el tractor!
+
+743
+01:05:35,598 --> 01:05:36,682
+¡Oigan!
+
+744
+01:05:36,766 --> 01:05:37,975
+¡Oigan!
+
+745
+01:05:38,059 --> 01:05:40,394
+Siete en cada una.
+
+746
+01:05:42,438 --> 01:05:44,815
+¡Deprisa!
+
+747
+01:05:59,955 --> 01:06:02,667
+Kwisatz Haderach.
+
+748
+01:06:16,013 --> 01:06:19,433
+Kwisatz Haderach <i>despierta.</i>
+
+749
+01:06:28,943 --> 01:06:30,236
+¡Date prisa! ¡Sube!
+
+750
+01:06:39,203 --> 01:06:39,954
+¡Está aquí!
+
+751
+01:06:43,207 --> 01:06:43,958
+¡Paul!
+
+752
+01:06:46,502 --> 01:06:47,670
+¡Paul!
+
+753
+01:06:51,799 --> 01:06:54,927
+Reconozco tus pasos, viejo.
+
+754
+01:06:55,678 --> 01:06:56,804
+¡Levántate!
+
+755
+01:06:57,346 --> 01:06:58,639
+¡Vamos!
+
+756
+01:07:00,182 --> 01:07:02,351
+¿Qué te pasa? ¡Deprisa! ¡Vamos!
+
+757
+01:07:02,685 --> 01:07:03,853
+¡Corre!
+
+758
+01:07:29,879 --> 01:07:30,629
+¡Esperen!
+
+759
+01:07:49,356 --> 01:07:50,733
+Bienaventurado el Hacedor y su Agua.
+
+760
+01:07:51,859 --> 01:07:54,111
+Bienaventurada Su llegada y Su partida.
+
+761
+01:07:54,195 --> 01:07:57,114
+Pueda Su paso purificar el mundo
+
+762
+01:07:57,198 --> 01:07:59,492
+y pueda Él conservar
+el mundo para Su pueblo.
+
+763
+01:08:23,265 --> 01:08:24,183
+¡Escúchame!
+
+764
+01:08:24,642 --> 01:08:26,727
+-No debes correr esos riesgos.
+-Sí, señor.
+
+765
+01:08:26,811 --> 01:08:29,230
+-Tienes responsabilidades.
+-Lo siento. No volverá a suceder.
+
+766
+01:08:29,313 --> 01:08:30,356
+Vete.
+
+767
+01:08:31,190 --> 01:08:32,358
+Doctora Kynes.
+
+768
+01:08:34,318 --> 01:08:35,736
+Usted lo vio.
+
+769
+01:08:36,362 --> 01:08:38,405
+Con sus propios ojos. Está claro.
+
+770
+01:08:38,489 --> 01:08:40,699
+Todo lo que nos dejaron está en ruinas.
+
+771
+01:08:40,783 --> 01:08:41,784
+Nos tendieron una trampa.
+
+772
+01:08:42,743 --> 01:08:45,079
+El transportador era viejo.
+
+773
+01:08:45,579 --> 01:08:47,540
+El desierto no es amable con el equipo.
+
+774
+01:08:49,458 --> 01:08:51,126
+Usted sabe lo que pasará
+
+775
+01:08:51,210 --> 01:08:53,212
+si no consigo poner en marcha
+la producción de especia.
+
+776
+01:08:55,589 --> 01:08:59,009
+No estoy aquí para apoyarlo.
+
+777
+01:08:59,593 --> 01:09:03,639
+Arrakis ha visto ir y venir
+hombres como usted.
+
+778
+01:09:06,183 --> 01:09:09,687
+Cuide bien a su familia.
+
+779
+01:09:13,190 --> 01:09:16,068
+El desierto tampoco
+es amable con los humanos.
+
+780
+01:09:32,751 --> 01:09:35,588
+La especia es un químico psicoactivo.
+
+781
+01:09:36,922 --> 01:09:38,716
+Parece que es sensible a ella.
+
+782
+01:09:43,220 --> 01:09:44,138
+Estará bien.
+
+783
+01:09:45,973 --> 01:09:47,892
+Gracias, doctor Yueh.
+
+784
+01:09:57,526 --> 01:09:59,778
+No fue una reacción alérgica.
+
+785
+01:10:01,864 --> 01:10:03,365
+Tuve una visión.
+
+786
+01:10:06,076 --> 01:10:07,661
+Tenía los ojos abiertos.
+
+787
+01:10:09,747 --> 01:10:10,664
+¿Qué fue lo que viste?
+
+788
+01:10:48,369 --> 01:10:52,039
+Kwisatz Haderach.
+
+789
+01:10:52,122 --> 01:10:55,042
+<i>Puedes ver.</i>
+
+790
+01:11:36,667 --> 01:11:38,335
+<i>Es confuso.</i>
+
+791
+01:11:38,419 --> 01:11:39,920
+<i>Creí haber visto mi muerte,</i>
+
+792
+01:11:40,004 --> 01:11:41,463
+<i>pero no fue así.</i>
+
+793
+01:11:42,423 --> 01:11:46,010
+<i>De alguna manera sé</i>
+<i>que un cuchillo es importante.</i>
+
+794
+01:11:48,137 --> 01:11:50,597
+<i>Alguien me dará un cuchillo,</i>
+
+795
+01:11:50,681 --> 01:11:54,101
+<i>pero no sé quién, cuándo, ni dónde.</i>
+
+796
+01:11:56,478 --> 01:12:00,607
+<i>Algunas cosas son tan claras</i>
+<i>como el cristal. Puedo sentirlo.</i>
+
+797
+01:12:05,487 --> 01:12:06,864
+<i>Sé que estás embarazada.</i>
+
+798
+01:12:13,120 --> 01:12:14,788
+No puedes saberlo.
+
+799
+01:12:16,498 --> 01:12:17,708
+Ni yo estoy segura.
+
+800
+01:12:17,791 --> 01:12:19,626
+Solo han pasado unas semanas.
+
+801
+01:12:26,341 --> 01:12:29,803
+SALUSA SECUNDUS
+PLANETA DEL EJÉRCITO IMPERIAL
+
+802
+01:13:03,879 --> 01:13:05,839
+¿Para qué nos necesita el Barón?
+
+803
+01:13:06,340 --> 01:13:09,259
+Los Harkonnen superan
+a los Atreides en número.
+
+804
+01:13:10,719 --> 01:13:13,889
+Las legiones de Atreides
+son las mejores del Imperio.
+
+805
+01:13:14,473 --> 01:13:16,809
+Fueron entrenados
+por Gurney Halleck y Duncan Idaho.
+
+806
+01:13:17,935 --> 01:13:19,645
+Somos los Sardaukar.
+
+807
+01:13:20,104 --> 01:13:21,396
+Las armas del Emperador.
+
+808
+01:13:22,022 --> 01:13:24,274
+Los que se oponen a nosotros, mueren.
+
+809
+01:13:25,275 --> 01:13:26,568
+Así es.
+
+810
+01:13:27,653 --> 01:13:29,321
+Tres batallones.
+
+811
+01:13:29,404 --> 01:13:30,447
+Según lo acordado.
+
+812
+01:13:35,994 --> 01:13:38,747
+El Emperador lo ordena. Está hecho.
+
+813
+01:14:11,113 --> 01:14:13,157
+Hay algo que debes saber sobre Paul.
+
+814
+01:14:13,240 --> 01:14:14,283
+No.
+
+815
+01:14:15,325 --> 01:14:17,202
+No creo que quiera saberlo.
+
+816
+01:14:17,995 --> 01:14:19,830
+Desde que lo llevaste
+ante tu Reverenda Madre,
+
+817
+01:14:19,913 --> 01:14:21,582
+no es el mismo.
+
+818
+01:14:23,375 --> 01:14:24,543
+Está distraído.
+
+819
+01:14:26,628 --> 01:14:29,798
+Jessica, me diste un hijo.
+
+820
+01:14:29,882 --> 01:14:33,177
+Y desde el momento en que nació,
+jamás te he cuestionado.
+
+821
+01:14:33,260 --> 01:14:35,304
+Confié totalmente en ti.
+
+822
+01:14:35,846 --> 01:14:37,806
+Incluso cuando caminabas en las sombras.
+
+823
+01:14:39,183 --> 01:14:40,934
+Solo quiero preguntarte algo.
+
+824
+01:14:43,729 --> 01:14:45,772
+Si algo pasa,
+
+825
+01:14:47,024 --> 01:14:48,233
+¿protegerás a nuestro hijo?
+
+826
+01:14:50,110 --> 01:14:51,487
+Con mi vida.
+
+827
+01:14:51,570 --> 01:14:53,989
+No se lo pregunto a su madre.
+Le pregunto a la Bene Gesserit.
+
+828
+01:14:58,368 --> 01:15:00,245
+¿Protegerás a Paul?
+
+829
+01:15:06,084 --> 01:15:07,836
+¿Por qué tienes esos pensamientos?
+
+830
+01:15:14,468 --> 01:15:16,845
+Leto, tú no eres así.
+
+831
+01:15:22,643 --> 01:15:24,853
+Pensé que tendríamos más tiempo.
+
+832
+01:15:44,081 --> 01:15:46,083
+Buenas noches, Amo Paul.
+
+833
+01:15:46,750 --> 01:15:48,460
+Buenas noches, doctor Yueh.
+
+834
+01:15:58,011 --> 01:15:59,179
+<i>Necesitas dormir.</i>
+
+835
+01:16:01,098 --> 01:16:02,516
+No.
+
+836
+01:16:02,599 --> 01:16:03,767
+Así no.
+
+837
+01:16:19,283 --> 01:16:21,326
+Debí haberme casado contigo.
+
+838
+01:17:39,821 --> 01:17:41,406
+Hawat. Seguridad.
+
+839
+01:17:43,909 --> 01:17:45,160
+Seguridad.
+
+840
+01:18:48,265 --> 01:18:49,766
+Señor.
+
+841
+01:18:50,809 --> 01:18:52,644
+El escudo ha caído.
+
+842
+01:19:01,528 --> 01:19:02,904
+Santo cielo.
+
+843
+01:19:03,655 --> 01:19:05,782
+¡Que despeguen todas las naves
+con armas! ¡Ahora!
+
+844
+01:19:50,535 --> 01:19:52,204
+¡Vamos!
+
+845
+01:20:54,266 --> 01:20:56,142
+¡Síganme!
+
+846
+01:21:25,297 --> 01:21:26,381
+¡Atreides!
+
+847
+01:21:26,464 --> 01:21:27,507
+¡Atreides!
+
+848
+01:21:56,745 --> 01:21:58,788
+-¡Sardaukar!
+-¡Sardaukar!
+
+849
+01:22:21,936 --> 01:22:23,480
+Lo siento, milord.
+
+850
+01:22:26,566 --> 01:22:29,361
+Pero hice un trato con el Barón.
+
+851
+01:22:31,905 --> 01:22:32,822
+¿Por qué?
+
+852
+01:22:33,823 --> 01:22:35,450
+No tuve alternativa.
+
+853
+01:22:36,076 --> 01:22:38,662
+Los Harkonnen tienen a mi esposa, Wanna.
+
+854
+01:22:39,996 --> 01:22:42,290
+La despedazarán como a una muñeca.
+
+855
+01:22:43,458 --> 01:22:45,543
+Compraré su libertad.
+
+856
+01:22:45,627 --> 01:22:47,087
+Y usted es el precio.
+
+857
+01:22:50,632 --> 01:22:53,468
+Es para Paul. Haré lo que pueda.
+
+858
+01:22:54,260 --> 01:22:55,553
+Y usted
+
+859
+01:22:56,137 --> 01:22:57,847
+matará a un hombre por mí.
+
+860
+01:23:02,477 --> 01:23:06,106
+Sustituiré su diente de clavija.
+
+861
+01:23:06,189 --> 01:23:10,151
+Si muerde con fuerza,
+el diente se aplastará.
+
+862
+01:23:11,194 --> 01:23:15,323
+Cuando exhale, llenará el aire de veneno.
+
+863
+01:23:15,407 --> 01:23:17,325
+Será su último aliento.
+
+864
+01:23:18,243 --> 01:23:20,370
+Pero si elige bien el momento,
+
+865
+01:23:21,830 --> 01:23:23,957
+también será el último aliento del Barón.
+
+866
+01:24:57,842 --> 01:24:58,843
+Paul.
+
+867
+01:25:12,899 --> 01:25:14,901
+Los dejaremos en el desierto.
+
+868
+01:25:16,027 --> 01:25:18,822
+Para los gusanos.
+
+869
+01:25:20,448 --> 01:25:22,659
+¿Por qué no solo les cortamos la garganta?
+
+870
+01:25:23,785 --> 01:25:27,038
+Nos enfrentaríamos
+a la Decidora de Verdad.
+
+871
+01:25:28,248 --> 01:25:30,834
+Podríamos decir que no fuimos nosotros.
+
+872
+01:25:38,049 --> 01:25:40,635
+El de la cicatriz es sordo.
+
+873
+01:26:21,885 --> 01:26:23,136
+¡Váyanse al diablo, perros!
+
+874
+01:27:58,982 --> 01:28:01,484
+Nunca he estado con alguien de la nobleza.
+
+875
+01:28:04,112 --> 01:28:04,862
+¿Tú?
+
+876
+01:28:05,530 --> 01:28:07,281
+Las Bene Gesserit no son todas nobles.
+
+877
+01:28:07,740 --> 01:28:10,493
+Esta es lo suficientemente noble para mí.
+
+878
+01:28:11,577 --> 01:28:13,788
+Vamos a alimentar
+a los gusanos con el chico.
+
+879
+01:28:13,871 --> 01:28:16,082
+Y a ella, despedirla como se debe.
+
+880
+01:28:16,165 --> 01:28:17,750
+No se atrevan a tocar a mi madre.
+
+881
+01:28:19,168 --> 01:28:20,044
+No hables.
+
+882
+01:28:26,634 --> 01:28:28,928
+¡No lo hagas! No estás listo.
+
+883
+01:28:31,764 --> 01:28:33,099
+Quítale la mordaza.
+
+884
+01:28:42,400 --> 01:28:44,235
+Cállate.
+
+885
+01:28:45,278 --> 01:28:47,321
+Encuentra el tono correcto.
+
+886
+01:28:54,495 --> 01:28:55,872
+Ya estamos lo suficientemente lejos.
+
+887
+01:28:56,456 --> 01:28:58,374
+Tiremos al chico.
+
+888
+01:29:12,930 --> 01:29:14,182
+Quítale la mordaza.
+
+889
+01:29:20,730 --> 01:29:21,481
+Mátalo.
+
+890
+01:29:30,573 --> 01:29:31,616
+Libéranos.
+
+891
+01:29:45,338 --> 01:29:46,339
+¡Detente!
+
+892
+01:29:46,714 --> 01:29:48,132
+Corta la soga.
+
+893
+01:29:51,010 --> 01:29:52,303
+Dame el cuchillo.
+
+894
+01:30:01,312 --> 01:30:04,148
+Tu tono fue muy forzado.
+
+895
+01:30:12,198 --> 01:30:13,616
+Es una fremochila.
+
+896
+01:30:26,754 --> 01:30:27,713
+Dañaron la nave.
+
+897
+01:32:03,351 --> 01:32:06,187
+Deliciosa comida, primo.
+
+898
+01:32:24,538 --> 01:32:26,958
+Es la letra del doctor Yueh.
+
+899
+01:32:27,541 --> 01:32:30,086
+"Si alguien sale vivo de Arrakeen,
+
+900
+01:32:30,169 --> 01:32:32,338
+hay un faro Atreides en la fremochila.
+
+901
+01:32:32,421 --> 01:32:34,882
+Si Dios quiere, los encontrarán".
+
+902
+01:32:42,390 --> 01:32:43,307
+Milord Barón.
+
+903
+01:32:44,809 --> 01:32:46,060
+Doctor Yueh.
+
+904
+01:32:46,143 --> 01:32:47,645
+Es el traidor.
+
+905
+01:32:48,980 --> 01:32:49,981
+¿Qué quieres?
+
+906
+01:32:51,315 --> 01:32:52,942
+Interferí sus comunicaciones
+
+907
+01:32:53,693 --> 01:32:55,111
+y desactivé sus escudos.
+
+908
+01:32:56,821 --> 01:32:59,407
+Entregué al Duque y a su familia.
+
+909
+01:32:59,490 --> 01:33:01,325
+Cumpliste al pie de la letra.
+
+910
+01:33:02,034 --> 01:33:03,911
+¿Y qué iba a hacer yo por ti?
+
+911
+01:33:04,662 --> 01:33:06,580
+Liberar a mi mujer de su sufrimiento.
+
+912
+01:33:08,666 --> 01:33:09,583
+Sí.
+
+913
+01:33:43,200 --> 01:33:45,161
+Dije que la liberaría.
+
+914
+01:33:45,953 --> 01:33:47,621
+Que podrías acompañarla.
+
+915
+01:33:51,876 --> 01:33:53,210
+Así que, acompáñala.
+
+916
+01:34:02,762 --> 01:34:04,847
+¿Qué crees que sigue?
+
+917
+01:34:08,684 --> 01:34:10,227
+Es un martilleador.
+
+918
+01:34:11,020 --> 01:34:12,688
+No hay destiltrajes.
+
+919
+01:34:12,772 --> 01:34:14,482
+Lo único que en verdad necesitamos.
+
+920
+01:34:19,528 --> 01:34:22,782
+Durante cientos de años,
+hemos vertido mucha sangre.
+
+921
+01:34:24,116 --> 01:34:25,659
+Pero se acabó.
+
+922
+01:34:27,370 --> 01:34:30,790
+Tu hijo está muerto.
+Tu concubina está muerta.
+
+923
+01:34:31,707 --> 01:34:34,335
+Esta noche caerá la Casa Atreides.
+
+924
+01:34:37,380 --> 01:34:40,216
+Y tu linaje terminará para siempre.
+
+925
+01:34:53,562 --> 01:34:54,480
+¿Qué dijiste?
+
+926
+01:35:04,698 --> 01:35:05,991
+Aquí estoy,
+
+927
+01:35:07,410 --> 01:35:09,328
+<i>aquí me quedo.</i>
+
+928
+01:36:52,932 --> 01:36:54,016
+¡Kynes!
+
+929
+01:36:55,059 --> 01:36:57,019
+Aquí no es seguro para ustedes.
+
+930
+01:36:57,102 --> 01:36:59,897
+¿Les dirás a las Grandes Casas
+del Landsraad cómo nos traicionaron?
+
+931
+01:36:59,980 --> 01:37:01,815
+¿Cómo asesinaron
+a los mejores de los nuestros?
+
+932
+01:37:02,608 --> 01:37:05,069
+Me ordenaron no decir nada.
+
+933
+01:37:06,153 --> 01:37:07,738
+No ver nada.
+
+934
+01:37:09,823 --> 01:37:12,117
+El Emperador nos envió aquí para matarnos.
+
+935
+01:38:00,457 --> 01:38:02,585
+Hay especia en la tienda.
+
+936
+01:39:28,504 --> 01:39:31,215
+Es el futuro. Ya viene.
+
+937
+01:39:45,938 --> 01:39:49,274
+La guerra santa se extiende
+por el universo como fuego insaciable.
+
+938
+01:40:02,454 --> 01:40:04,581
+Paul, tienes miedo. Puedo verlo.
+
+939
+01:40:05,416 --> 01:40:07,835
+Dime, por favor, ¿a qué le temes?
+
+940
+01:40:17,469 --> 01:40:19,805
+Que alguien me ayude, por favor.
+
+941
+01:40:20,597 --> 01:40:21,682
+Paul.
+
+942
+01:40:24,268 --> 01:40:25,018
+Ya viene.
+
+943
+01:40:25,936 --> 01:40:29,106
+<i>Veo una guerra santa que se extiende</i>
+<i>por el universo como fuego insaciable.</i>
+
+944
+01:40:29,565 --> 01:40:33,736
+Una religión guerrera que ondea
+nuestro estandarte en nombre de mi padre.
+
+945
+01:40:33,819 --> 01:40:34,737
+Paul.
+
+946
+01:40:34,820 --> 01:40:38,532
+Legiones fanáticas adorando
+el santuario del cráneo de mi padre.
+
+947
+01:40:39,533 --> 01:40:41,994
+<i>¡Una guerra a mi nombre!</i>
+
+948
+01:40:42,077 --> 01:40:43,954
+¡Todos gritan mi nombre!
+
+949
+01:40:44,037 --> 01:40:44,830
+Paul.
+
+950
+01:40:48,625 --> 01:40:50,878
+Paul Atreides.
+
+951
+01:40:50,961 --> 01:40:53,881
+Eres el hijo de tu padre. Eres mi hijo.
+
+952
+01:40:53,964 --> 01:40:56,884
+Eres el Duque Paul Atreides.
+
+953
+01:40:57,634 --> 01:41:00,554
+Tú sabes quién eres.
+
+954
+01:41:00,637 --> 01:41:01,388
+¡No me toques!
+
+955
+01:41:03,557 --> 01:41:05,184
+¡Tú eres la causante!
+
+956
+01:41:05,267 --> 01:41:07,770
+¡La Bene Gesserit
+me convirtió en un fenómeno!
+
+957
+01:41:33,003 --> 01:41:35,214
+Mi padre está muerto.
+
+958
+01:42:11,917 --> 01:42:13,210
+Hay alguien cerca.
+
+959
+01:42:14,294 --> 01:42:15,629
+Tienes que beber.
+
+960
+01:42:17,464 --> 01:42:19,508
+Es agua reciclada de la tienda.
+
+961
+01:42:27,474 --> 01:42:29,142
+Sudor y lágrimas.
+
+962
+01:42:33,021 --> 01:42:34,523
+Salgamos de aquí.
+
+963
+01:43:47,971 --> 01:43:49,598
+Es Duncan.
+
+964
+01:43:59,650 --> 01:44:00,901
+Milady.
+
+965
+01:44:00,984 --> 01:44:01,902
+Paul.
+
+966
+01:44:02,527 --> 01:44:04,821
+Lo siento mucho. Su padre...
+
+967
+01:44:04,905 --> 01:44:06,031
+Lo sabemos.
+
+968
+01:44:08,075 --> 01:44:09,284
+Milord Duque.
+
+969
+01:44:22,965 --> 01:44:23,757
+Tomen.
+
+970
+01:44:26,009 --> 01:44:27,386
+Bébanlo.
+
+971
+01:44:34,977 --> 01:44:38,438
+Los Harkonnen están atacando
+a todos los poblados del planeta a la vez.
+
+972
+01:44:38,522 --> 01:44:41,024
+Por lo menos diez legiones
+y cientos de naves.
+
+973
+01:44:41,108 --> 01:44:42,734
+Había soldados Sardaukar con ellos.
+
+974
+01:44:43,235 --> 01:44:45,070
+-Al menos dos batallones.
+-¿Qué? ¿Estás seguro?
+
+975
+01:44:45,821 --> 01:44:48,407
+Si te enfrentas con un Sardaukar,
+
+976
+01:44:48,490 --> 01:44:49,408
+estás seguro.
+
+977
+01:44:50,784 --> 01:44:53,870
+Entonces, el Emperador eligió su bando.
+
+978
+01:44:54,871 --> 01:44:56,456
+¿Qué opina la Jueza del Cambio?
+
+979
+01:44:58,208 --> 01:45:00,210
+El Emperador me prohíbe hablar.
+
+980
+01:45:00,293 --> 01:45:02,004
+Pero está arriesgando
+su vida para ayudarnos.
+
+981
+01:45:22,649 --> 01:45:24,192
+La tormenta se acerca.
+
+982
+01:45:38,415 --> 01:45:40,459
+La tormenta llegará en unas horas.
+
+983
+01:45:40,542 --> 01:45:41,543
+Estaremos a salvo aquí.
+
+984
+01:45:43,336 --> 01:45:44,838
+¿Saben qué es este lugar?
+
+985
+01:45:45,672 --> 01:45:47,841
+Una antigua estación
+de pruebas ecológicas.
+
+986
+01:45:51,511 --> 01:45:53,346
+Querían que el planeta fuera habitable.
+
+987
+01:45:53,430 --> 01:45:55,599
+Liberar el agua bajo las arenas.
+
+988
+01:45:58,852 --> 01:46:01,354
+Arrakis pudo haber sido un paraíso.
+
+989
+01:46:01,438 --> 01:46:04,483
+El trabajo había comenzado,
+pero descubrieron la especia.
+
+990
+01:46:04,566 --> 01:46:07,360
+Y de pronto, todos quisieron
+conservar el desierto.
+
+991
+01:46:07,444 --> 01:46:10,363
+Tanat, ¿puedes traer destiltrajes
+para nuestros visitantes?
+
+992
+01:46:10,447 --> 01:46:11,656
+Sí, Liet.
+
+993
+01:46:11,740 --> 01:46:13,200
+Shamir, trae café, por favor.
+
+994
+01:46:13,283 --> 01:46:14,618
+Por supuesto, Liet.
+
+995
+01:46:17,120 --> 01:46:18,872
+¿Quién es usted para los Fremen?
+
+996
+01:47:09,089 --> 01:47:12,217
+¿Sabe qué es lo que más temen
+las Grandes Casas, Dra. Kynes?
+
+997
+01:47:13,760 --> 01:47:15,762
+Lo que nos pasó aquí.
+
+998
+01:47:16,930 --> 01:47:19,724
+Que envíen a los Sardaukar
+a matarlos uno por uno.
+
+999
+01:47:22,978 --> 01:47:25,897
+Solamente juntas pueden vencer al Imperio.
+
+1000
+01:47:28,108 --> 01:47:29,734
+¿Usted daría testimonio?
+
+1001
+01:47:30,485 --> 01:47:33,488
+¿Declararía que el Emperador
+está en contra nuestra?
+
+1002
+01:47:33,572 --> 01:47:35,740
+Si me creyeran,
+
+1003
+01:47:36,616 --> 01:47:40,495
+habría una guerra generalizada
+entre las Grandes Casas y el Emperador.
+
+1004
+01:47:40,579 --> 01:47:42,205
+Caos
+
+1005
+01:47:42,289 --> 01:47:43,540
+en todo el Imperio.
+
+1006
+01:47:43,915 --> 01:47:47,085
+¿Y si buscamos otra alternativa?
+
+1007
+01:47:47,919 --> 01:47:49,379
+El Emperador no tiene hijos.
+
+1008
+01:47:50,005 --> 01:47:51,590
+Y sus hijas aún no se han casado.
+
+1009
+01:47:52,048 --> 01:47:54,467
+¿Intentarías tomar el trono?
+
+1010
+01:47:55,010 --> 01:47:58,430
+El Emperador temía a los Atreides.
+Los trajo aquí para matarlos.
+
+1011
+01:47:58,513 --> 01:48:00,432
+¿No lo entiendes?
+
+1012
+01:48:01,099 --> 01:48:04,019
+Eres un niño perdido
+escondido en un agujero en el suelo.
+
+1013
+01:48:08,481 --> 01:48:10,984
+Los Fremen hablan del <i>Lisan al-Gaib.</i>
+
+1014
+01:48:12,068 --> 01:48:13,570
+Ten cuidado.
+
+1015
+01:48:14,112 --> 01:48:17,324
+La Voz del Mundo Exterior
+que los llevará al paraíso.
+
+1016
+01:48:18,783 --> 01:48:19,868
+Es una superstición.
+
+1017
+01:48:24,873 --> 01:48:27,792
+Sé que usted amaba a un guerrero Fremen
+que murió en batalla.
+
+1018
+01:48:31,338 --> 01:48:34,716
+Sé que camina en dos mundos
+y tiene muchos nombres.
+
+1019
+01:48:40,180 --> 01:48:41,890
+He visto su sueño.
+
+1020
+01:48:46,186 --> 01:48:47,479
+Como emperador, Dra. Kynes,
+
+1021
+01:48:47,562 --> 01:48:50,857
+podría hacer de Arrakis un paraíso
+con un gesto de mi mano.
+
+1022
+01:48:53,568 --> 01:48:56,363
+¿De verdad crees que es el <i>Mahdi?</i>
+
+1023
+01:48:57,489 --> 01:48:59,241
+A mí me parece joven.
+
+1024
+01:50:46,848 --> 01:50:47,724
+¡Sardaukar!
+
+1025
+01:50:51,019 --> 01:50:52,270
+¡No! ¡Duncan!
+
+1026
+01:50:52,354 --> 01:50:53,563
+Paul, ¡no!
+
+1027
+01:50:53,646 --> 01:50:54,814
+-Duncan, ¡no!
+-¡No!
+
+1028
+01:50:56,191 --> 01:50:57,275
+-¡No!
+-Paul, ¡no!
+
+1029
+01:50:58,610 --> 01:50:59,694
+Duncan, ¡no!
+
+1030
+01:51:00,153 --> 01:51:01,488
+-Cerró la puerta.
+-¡Duncan!
+
+1031
+01:51:01,571 --> 01:51:02,322
+¡No!
+
+1032
+01:51:51,663 --> 01:51:52,705
+Está muerto.
+
+1033
+01:51:53,581 --> 01:51:54,499
+¡Duncan!
+
+1034
+01:51:54,582 --> 01:51:56,167
+Tenemos que irnos. No tenemos alternativa.
+
+1035
+01:52:03,842 --> 01:52:04,592
+Paul, ¡vamos!
+
+1036
+01:52:05,301 --> 01:52:06,052
+Paul.
+
+1037
+01:52:25,155 --> 01:52:26,573
+Vamos. ¡Deprisa!
+
+1038
+01:52:58,730 --> 01:52:59,898
+Sigan la luz.
+
+1039
+01:52:59,981 --> 01:53:02,192
+Encontrarán un tóptero listo para volar.
+
+1040
+01:53:02,275 --> 01:53:04,152
+La tormenta es su única oportunidad.
+
+1041
+01:53:04,235 --> 01:53:06,905
+A más de 5000 metros de altura,
+es básicamente polvo.
+
+1042
+01:53:06,988 --> 01:53:10,992
+Manténganse por encima de ella.
+Diríjanse al sur. Encuentren a los Fremen.
+
+1043
+01:53:11,075 --> 01:53:12,285
+¿No vendrá con nosotros?
+
+1044
+01:53:12,368 --> 01:53:13,578
+Solo tiene capacidad para dos personas.
+
+1045
+01:53:13,661 --> 01:53:15,455
+Iré a la próxima estación
+
+1046
+01:53:15,538 --> 01:53:17,207
+e informaré del ataque al Landsraad.
+
+1047
+01:53:17,290 --> 01:53:18,416
+¿Cómo?
+
+1048
+01:53:19,292 --> 01:53:20,585
+Soy Fremen.
+
+1049
+01:53:21,336 --> 01:53:22,921
+El desierto es mi hogar.
+
+1050
+01:53:23,588 --> 01:53:24,672
+Buena suerte.
+
+1051
+01:53:24,756 --> 01:53:25,840
+Buena suerte.
+
+1052
+01:56:04,123 --> 01:56:07,126
+Kynes. Traicionaste al Emperador.
+
+1053
+01:56:07,210 --> 01:56:09,545
+Solo sirvo a un amo.
+
+1054
+01:56:09,629 --> 01:56:12,799
+Su nombre es <i>Shai-Hulud.</i>
+
+1055
+01:56:57,969 --> 01:56:59,345
+Se aproximan naves con bengalas.
+
+1056
+01:57:33,421 --> 01:57:35,131
+Paul. ¡Debemos subir más!
+
+1057
+01:58:07,914 --> 01:58:09,332
+No debo temer.
+
+1058
+01:58:09,415 --> 01:58:11,209
+El miedo es el asesino de la mente.
+
+1059
+01:58:11,292 --> 01:58:14,879
+El miedo es la pequeña muerte
+que causa la destrucción.
+
+1060
+01:58:20,593 --> 01:58:23,304
+<i>Mira al amigo.</i>
+
+1061
+01:58:27,225 --> 01:58:29,977
+<i>Mira al amigo.</i>
+
+1062
+01:58:33,064 --> 01:58:35,483
+<i>El misterio de la vida</i>
+<i>no es un problema que resolver...</i>
+
+1063
+01:58:38,903 --> 01:58:41,072
+<i>sino una realidad que experimentar.</i>
+
+1064
+01:58:44,617 --> 01:58:47,954
+Un proceso que no se puede
+entender al detenerlo.
+
+1065
+01:58:49,288 --> 01:58:51,499
+Debemos avanzar con el flujo del proceso.
+
+1066
+01:58:52,625 --> 01:58:54,418
+<i>Debemos unirnos a él.</i>
+
+1067
+01:58:55,211 --> 01:58:56,462
+<i>Debemos fluir con él.</i>
+
+1068
+01:58:56,879 --> 01:58:58,589
+<i>Suéltalo.</i>
+
+1069
+01:58:58,673 --> 01:59:00,550
+<i>Suéltalo.</i>
+
+1070
+01:59:34,584 --> 01:59:37,003
+No se ha curado por completo.
+
+1071
+01:59:47,722 --> 01:59:51,517
+Los perseguimos
+a través de una tormenta de coriolis.
+
+1072
+01:59:53,227 --> 01:59:55,605
+Con vientos de 800 kilómetros por hora.
+
+1073
+02:00:00,484 --> 02:00:02,695
+Nadie sobrevive a una tormenta así.
+
+1074
+02:00:02,778 --> 02:00:04,071
+Están muertos.
+
+1075
+02:00:05,615 --> 02:00:07,325
+Estoy seguro.
+
+1076
+02:00:14,540 --> 02:00:16,667
+Así que está hecho. Al fin.
+
+1077
+02:00:18,920 --> 02:00:20,880
+Envía un mensaje a Giedi Prime
+
+1078
+02:00:20,963 --> 02:00:23,549
+para empezar a vender
+nuestras reservas de especia.
+
+1079
+02:00:24,508 --> 02:00:25,968
+Pero despacio.
+
+1080
+02:00:26,802 --> 02:00:28,471
+No queremos que baje el precio.
+
+1081
+02:00:29,555 --> 02:00:33,601
+No sabes cuánto me costó
+traer a esas fuerzas.
+
+1082
+02:00:33,684 --> 02:00:35,895
+Ahora solo tengo un requisito.
+
+1083
+02:00:36,520 --> 02:00:37,563
+Quiero mi ganancia.
+
+1084
+02:00:38,564 --> 02:00:40,191
+Exprime las reservas, Rabban.
+
+1085
+02:00:41,067 --> 02:00:42,526
+Exprímelas con fuerza.
+
+1086
+02:00:42,610 --> 02:00:43,861
+Sí, tío.
+
+1087
+02:00:45,571 --> 02:00:46,572
+¿Qué hago con los Fremen?
+
+1088
+02:00:47,823 --> 02:00:49,116
+Mátalos a todos.
+
+1089
+02:01:12,431 --> 02:01:14,183
+Estamos por encima de los 5000 metros.
+
+1090
+02:02:52,239 --> 02:02:53,991
+En cuanto aterricemos,
+corre hacia las rocas.
+
+1091
+02:04:47,146 --> 02:04:48,814
+Respira por aquí.
+
+1092
+02:05:19,386 --> 02:05:21,347
+Ahora debemos encontrar a los Fremen.
+
+1093
+02:05:23,015 --> 02:05:24,391
+¿Estás bien?
+
+1094
+02:05:24,475 --> 02:05:25,517
+Sí.
+
+1095
+02:06:32,793 --> 02:06:34,378
+<i>Paul...</i>
+
+1096
+02:06:41,093 --> 02:06:43,971
+<i>No temas.</i>
+
+1097
+02:06:45,180 --> 02:06:48,058
+<i>Hasta un ratoncito</i>
+<i>del desierto puede sobrevivir.</i>
+
+1098
+02:06:49,268 --> 02:06:52,563
+<i>No temas.</i>
+
+1099
+02:06:52,646 --> 02:06:54,356
+<i>Tendrás que enfrentar tus miedos.</i>
+
+1100
+02:06:54,440 --> 02:06:55,774
+<i>Un amigo...</i>
+
+1101
+02:06:56,108 --> 02:06:59,069
+<i>Un amigo te ayudará.</i>
+
+1102
+02:07:00,571 --> 02:07:02,281
+<i>Sigue al amigo.</i>
+
+1103
+02:07:05,367 --> 02:07:06,368
+<i>Tienes mucho que aprender.</i>
+
+1104
+02:07:08,787 --> 02:07:11,332
+Te mostraré cómo funciona el desierto.
+
+1105
+02:07:14,793 --> 02:07:16,253
+Ven conmigo.
+
+1106
+02:07:44,114 --> 02:07:47,117
+El <i>sietch </i>donde vivía Duncan
+
+1107
+02:07:47,868 --> 02:07:49,870
+está por ahí.
+
+1108
+02:07:52,373 --> 02:07:54,708
+Puedo ver vegetación.
+
+1109
+02:07:55,250 --> 02:07:56,377
+Ahí.
+
+1110
+02:07:56,460 --> 02:07:58,420
+Eso significa que hay Fremen viviendo ahí.
+
+1111
+02:08:02,925 --> 02:08:05,094
+Cruzaremos al anochecer.
+
+1112
+02:08:05,177 --> 02:08:06,970
+Así lo hacen los Fremen.
+
+1113
+02:08:10,182 --> 02:08:12,101
+Estamos a punto de entrar
+en territorio de gusanos.
+
+1114
+02:08:12,810 --> 02:08:14,561
+No podemos caminar como humanos normales.
+
+1115
+02:08:14,645 --> 02:08:15,896
+Si lo hacemos, moriremos.
+
+1116
+02:08:15,979 --> 02:08:18,107
+Tendremos que andar como los Fremen.
+
+1117
+02:08:18,190 --> 02:08:19,483
+Caminando suave sobre la arena.
+
+1118
+02:08:19,983 --> 02:08:21,777
+O eso decían los librofilms.
+
+1119
+02:08:22,694 --> 02:08:24,029
+Sí, está bien.
+
+1120
+02:08:24,113 --> 02:08:25,656
+Muy bien. Sígueme.
+
+1121
+02:08:25,739 --> 02:08:27,324
+Haz los mismos movimientos.
+
+1122
+02:08:40,754 --> 02:08:42,131
+Creo que es por aquí.
+
+1123
+02:10:04,963 --> 02:10:05,881
+Está cerca.
+
+1124
+02:10:06,924 --> 02:10:08,675
+Salgamos de aquí.
+
+1125
+02:10:10,719 --> 02:10:11,637
+Espera.
+
+1126
+02:10:13,514 --> 02:10:14,431
+Es un tambor de arena.
+
+1127
+02:10:19,770 --> 02:10:20,729
+Corre.
+
+1128
+02:10:27,027 --> 02:10:28,612
+¡Deprisa!
+
+1129
+02:11:40,684 --> 02:11:41,643
+Es un martilleador.
+
+1130
+02:11:47,107 --> 02:11:48,942
+Alguien lo activó.
+
+1131
+02:12:03,707 --> 02:12:05,792
+¡Paul! ¡Corre!
+
+1132
+02:12:20,599 --> 02:12:21,933
+¡Qué grandes son!
+
+1133
+02:12:22,017 --> 02:12:23,101
+Eso fue impresionante.
+
+1134
+02:12:27,939 --> 02:12:29,358
+Alguien lo atrajo.
+
+1135
+02:12:39,534 --> 02:12:41,662
+No estamos solos.
+
+1136
+02:13:01,598 --> 02:13:03,141
+No corran.
+
+1137
+02:13:04,267 --> 02:13:06,603
+Solo desperdiciarán el agua de su cuerpo.
+
+1138
+02:13:07,896 --> 02:13:08,647
+Esperen.
+
+1139
+02:13:16,530 --> 02:13:17,614
+Stilgar.
+
+1140
+02:13:17,698 --> 02:13:18,448
+¡Oye!
+
+1141
+02:13:19,157 --> 02:13:22,119
+Tú me conoces. Estaba ahí
+cuando acudiste al Consejo de mi padre.
+
+1142
+02:13:23,328 --> 02:13:25,455
+Es el hijo del Duque.
+
+1143
+02:13:25,539 --> 02:13:27,124
+¿Qué esperas?
+
+1144
+02:13:27,207 --> 02:13:28,208
+Necesitamos su agua.
+
+1145
+02:13:29,251 --> 02:13:31,420
+Él es el muchacho del que te hablé.
+
+1146
+02:13:31,503 --> 02:13:32,754
+No podemos tocarlo.
+
+1147
+02:13:33,839 --> 02:13:35,674
+¿Cómo puede ser el Lisan al-Gaib?
+
+1148
+02:13:36,007 --> 02:13:37,134
+No se ha probado a sí mismo.
+
+1149
+02:13:37,217 --> 02:13:38,468
+Son débiles.
+
+1150
+02:13:38,552 --> 02:13:39,678
+Jamis.
+
+1151
+02:13:40,470 --> 02:13:44,433
+Fueron muy valientes al cruzar
+el camino de <i>Shai-Hulud.</i>
+
+1152
+02:13:45,434 --> 02:13:48,311
+Él no habla ni actúa con debilidad.
+
+1153
+02:13:49,521 --> 02:13:51,314
+Tampoco lo hizo su padre.
+
+1154
+02:13:51,398 --> 02:13:53,275
+Mi martilleador le salvó la vida.
+
+1155
+02:13:54,067 --> 02:13:56,486
+Entra en razón, Stilgar.
+
+1156
+02:13:56,570 --> 02:13:58,155
+Él no es El Elegido.
+
+1157
+02:14:01,032 --> 02:14:02,826
+Tenemos amigos poderosos.
+
+1158
+02:14:02,909 --> 02:14:06,037
+Si nos ayudan a llegar a Caladan,
+
+1159
+02:14:06,121 --> 02:14:07,414
+serán bien recompensados.
+
+1160
+02:14:07,497 --> 02:14:10,167
+¿Qué riqueza, más allá
+del agua de su cuerpo,
+
+1161
+02:14:10,250 --> 02:14:11,668
+pueden ofrecer?
+
+1162
+02:14:16,715 --> 02:14:18,383
+El chico es joven.
+
+1163
+02:14:18,467 --> 02:14:20,677
+Puede aprender de nosotros.
+
+1164
+02:14:20,761 --> 02:14:22,763
+Podemos refugiarlo.
+
+1165
+02:14:23,513 --> 02:14:25,640
+Pero la mujer no está entrenada...
+
+1166
+02:14:28,477 --> 02:14:29,811
+y es muy vieja para aprender.
+
+1167
+02:15:02,302 --> 02:15:03,136
+Atrás, perros.
+
+1168
+02:15:04,930 --> 02:15:06,181
+Me cortará la garganta.
+
+1169
+02:15:12,229 --> 02:15:14,564
+¿Por qué no dijiste que eras una mística?
+
+1170
+02:15:14,648 --> 02:15:16,358
+¿Y una luchadora?
+
+1171
+02:15:16,441 --> 02:15:18,610
+Porque no me dio tiempo.
+
+1172
+02:15:18,693 --> 02:15:20,862
+Tranquila, mujer.
+
+1173
+02:15:20,946 --> 02:15:22,197
+Tranquila.
+
+1174
+02:15:23,114 --> 02:15:24,533
+Me apresuré a juzgarte.
+
+1175
+02:15:33,750 --> 02:15:35,335
+Está amaneciendo.
+
+1176
+02:15:36,336 --> 02:15:38,088
+Debemos llegar a Sietch Tabr.
+
+1177
+02:15:40,090 --> 02:15:42,175
+El destino de estos extraños
+se decidirá allí.
+
+1178
+02:15:48,056 --> 02:15:49,599
+Hasta entonces,
+
+1179
+02:15:50,058 --> 02:15:52,185
+tienen mi apoyo.
+
+1180
+02:15:54,104 --> 02:15:55,981
+Yo los protegeré.
+
+1181
+02:16:04,155 --> 02:16:06,199
+No habría dejado
+que lastimaras a mis amigos.
+
+1182
+02:16:31,683 --> 02:16:33,476
+Dicen que eres el <i>Mahdi.</i>
+
+1183
+02:16:34,352 --> 02:16:35,979
+Pero pareces un niño pequeño.
+
+1184
+02:16:37,689 --> 02:16:40,358
+Elegiste la forma más difícil
+de ascender. Sígueme.
+
+1185
+02:16:44,154 --> 02:16:45,697
+¡Tenemos que irnos!
+
+1186
+02:16:48,033 --> 02:16:49,451
+Dámela.
+
+1187
+02:16:56,625 --> 02:16:59,836
+Tendrás tu propia pistola maula
+cuando la merezcas.
+
+1188
+02:17:00,295 --> 02:17:01,212
+Dámela.
+
+1189
+02:17:07,218 --> 02:17:09,387
+Chani, encárgate de los recién llegados.
+
+1190
+02:17:09,471 --> 02:17:12,015
+Asegúrate de que estén a salvo
+durante el viaje. Vamos.
+
+1191
+02:17:12,098 --> 02:17:13,308
+No iré con ellos.
+
+1192
+02:17:20,357 --> 02:17:21,441
+Jamis...
+
+1193
+02:17:21,858 --> 02:17:24,319
+Ya lo decidí. Tranquilo.
+
+1194
+02:17:24,402 --> 02:17:25,779
+Hablas como un líder.
+
+1195
+02:17:26,947 --> 02:17:28,657
+Pero el más fuerte es quien debe liderar.
+
+1196
+02:17:30,075 --> 02:17:31,743
+Ella te derrotó.
+
+1197
+02:17:33,328 --> 02:17:34,579
+Invoco el amtal.
+
+1198
+02:17:35,830 --> 02:17:38,208
+No puedes desafiar
+a duelo a una <i>Sayyadina.</i>
+
+1199
+02:17:38,291 --> 02:17:39,334
+¿Quién peleará en su nombre?
+
+1200
+02:17:39,793 --> 02:17:42,045
+Jamis, no lo hagas.
+
+1201
+02:17:42,629 --> 02:17:44,798
+No. La noche está llegando a su fin.
+
+1202
+02:17:44,881 --> 02:17:47,717
+Pues el sol será testigo de esta muerte.
+
+1203
+02:17:47,801 --> 02:17:49,678
+¿Dónde está su defensor?
+
+1204
+02:18:00,689 --> 02:18:02,524
+Acepto a su defensor.
+
+1205
+02:18:34,973 --> 02:18:38,643
+<i>Paul Atreides debe morir</i>
+
+1206
+02:18:40,645 --> 02:18:45,108
+<i>para que </i>Kwisatz Haderach <i>ascienda.</i>
+
+1207
+02:18:47,986 --> 02:18:50,947
+<i>No temas.</i>
+
+1208
+02:18:51,740 --> 02:18:53,199
+<i>No te resistas.</i>
+
+1209
+02:18:59,414 --> 02:19:01,207
+<i>Cuando tomas una vida,</i>
+
+1210
+02:19:02,292 --> 02:19:04,252
+<i>tomas la tuya.</i>
+
+1211
+02:19:35,992 --> 02:19:38,161
+No creo que seas el <i>Lisan al-Gaib.</i>
+
+1212
+02:19:39,913 --> 02:19:41,706
+Pero quiero que mueras con honor.
+
+1213
+02:19:53,510 --> 02:19:56,054
+Este crys fue un regalo de mi tía abuela.
+
+1214
+02:19:59,557 --> 02:20:01,851
+Está hecho de diente de <i>Shai-Hulud.</i>
+
+1215
+02:20:01,935 --> 02:20:03,478
+El gran gusano de arena.
+
+1216
+02:20:05,438 --> 02:20:07,899
+Será un gran honor que mueras con él.
+
+1217
+02:20:12,487 --> 02:20:14,614
+¿Dónde está el Forastero?
+
+1218
+02:20:19,077 --> 02:20:20,870
+Jamis es un buen luchador.
+
+1219
+02:20:21,996 --> 02:20:23,498
+No te dejará sufrir.
+
+1220
+02:20:25,041 --> 02:20:26,584
+Chani...
+
+1221
+02:20:38,930 --> 02:20:40,014
+Olvídalo.
+
+1222
+02:21:35,653 --> 02:21:37,614
+Que tu cuchillo se amelle y rompa.
+
+1223
+02:21:45,580 --> 02:21:47,373
+Deberías darle las gracias a mi cuchillo.
+
+1224
+02:21:51,044 --> 02:21:52,629
+Este mundo te matará.
+
+1225
+02:21:56,132 --> 02:21:57,550
+Es más rápido así.
+
+1226
+02:22:37,382 --> 02:22:38,216
+¿Te rindes?
+
+1227
+02:22:41,344 --> 02:22:42,971
+El niño no conoce nuestra regla.
+
+1228
+02:22:43,805 --> 02:22:46,057
+Nadie se rinde bajo la regla del amtal.
+
+1229
+02:22:46,140 --> 02:22:47,684
+Solo la muerte es prueba de ello.
+
+1230
+02:22:56,234 --> 02:22:57,986
+-¿Está jugando con él?
+-No.
+
+1231
+02:22:59,487 --> 02:23:00,989
+Paul nunca ha matado a un hombre.
+
+1232
+02:23:11,916 --> 02:23:15,962
+Kwisatz Haderach.
+
+1233
+02:23:19,340 --> 02:23:22,051
+Kwisatz Haderach.
+
+1234
+02:23:22,510 --> 02:23:26,222
+<i>Sube. Asciende.</i>
+
+1235
+02:25:19,001 --> 02:25:20,545
+Ahora eres uno de nosotros.
+
+1236
+02:25:20,878 --> 02:25:22,797
+Una vida por otra.
+
+1237
+02:25:22,880 --> 02:25:24,841
+Ven con nosotros a Sietch Tabr.
+
+1238
+02:25:24,924 --> 02:25:25,883
+No.
+
+1239
+02:25:25,967 --> 02:25:27,552
+Paul necesita salir de este mundo.
+
+1240
+02:25:27,635 --> 02:25:29,595
+Debe haber alguna forma.
+Tienen contrabandistas,
+
+1241
+02:25:29,679 --> 02:25:30,805
+tienen naves.
+
+1242
+02:25:30,888 --> 02:25:32,140
+-No.
+-Tienen...
+
+1243
+02:25:33,307 --> 02:25:35,184
+El Emperador nos envió aquí.
+
+1244
+02:25:36,769 --> 02:25:38,354
+Y mi padre vino,
+
+1245
+02:25:39,397 --> 02:25:41,023
+no por la especia
+
+1246
+02:25:41,816 --> 02:25:43,276
+ni por las riquezas,
+
+1247
+02:25:44,277 --> 02:25:46,195
+sino por la fuerza de tu gente.
+
+1248
+02:25:49,407 --> 02:25:51,284
+Mi camino conduce al desierto.
+
+1249
+02:25:54,078 --> 02:25:55,329
+Puedo verlo.
+
+1250
+02:25:57,999 --> 02:25:59,459
+Si nos aceptan,
+
+1251
+02:26:00,501 --> 02:26:01,961
+iremos con ustedes.
+
+1252
+02:26:50,760 --> 02:26:52,136
+El poder del desierto.
+
+1253
+02:26:53,638 --> 02:26:55,139
+Este es solo el principio.
+
+1254
+02:27:32,343 --> 02:27:34,470
+BASADA EN LA NOVELA DUNE DE FRANK HERBERT
+
+1255
+02:28:43,331 --> 02:28:47,710
+DUNA
+
+1256
+02:35:16,265 --> 02:35:18,183
+Subtítulos: Valeria Bortoni
+
