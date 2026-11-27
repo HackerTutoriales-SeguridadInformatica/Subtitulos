@@ -1,0 +1,5520 @@
+1
+00:00:04,922 --> 00:00:07,591
+Power over Spice
+
+2
+00:00:07,674 --> 00:00:11,887
+is absolute power.
+
+3
+00:00:53,262 --> 00:00:58,100
+<i>Imperial Journal.
+Year 10191, third entry.</i>
+
+4
+00:01:01,103 --> 00:01:04,605
+<i>The battle for Arrakis took everyone
+by surprise.</i>
+
+5
+00:01:05,816 --> 00:01:06,859
+<i>There were no witnesses.</i>
+
+6
+00:01:08,986 --> 00:01:12,030
+<i>The Harkonnen operation took place
+at night,</i>
+
+7
+00:01:12,197 --> 00:01:13,574
+<i>without warning</i>
+
+8
+00:01:13,740 --> 00:01:15,659
+<i>or a declaration of war.</i>
+
+9
+00:01:18,078 --> 00:01:20,539
+<i>By morning, the Atreides were gone.</i>
+
+10
+00:01:22,291 --> 00:01:23,876
+<i>They all died in the dark.</i>
+
+11
+00:01:32,467 --> 00:01:34,052
+<i>And the Emperor remained...</i>
+
+12
+00:01:37,556 --> 00:01:38,390
+<i>silent.</i>
+
+13
+00:01:41,018 --> 00:01:43,395
+<i>Since that night,
+my father has not been the same.</i>
+
+14
+00:01:44,771 --> 00:01:45,814
+<i>Neither have I.</i>
+
+15
+00:01:47,566 --> 00:01:49,860
+<i>His failure to act
+is hard for me to accept,</i>
+
+16
+00:01:51,236 --> 00:01:54,740
+<i>because I know he loved
+Duke Leto Atreides like a son.</i>
+
+17
+00:02:00,454 --> 00:02:04,124
+<i>But my father has always been guided
+by calculations of power.</i>
+
+18
+00:02:06,543 --> 00:02:09,505
+<i>It wouldn't be the first time
+the Harkonnens did his dirty work.</i>
+
+19
+00:02:18,055 --> 00:02:20,557
+Many secrets lie
+in the shadows of Arrakis...
+
+20
+00:02:23,143 --> 00:02:25,354
+but the darkest may be
+
+21
+00:02:27,147 --> 00:02:28,857
+the fall of House Atreides.
+
+22
+00:02:44,706 --> 00:02:45,707
+<i>Sister,</i>
+
+23
+00:02:47,042 --> 00:02:48,168
+<i>Father is dead.</i>
+
+24
+00:02:49,670 --> 00:02:51,463
+<i>Shouldn't you return to the stars</i>
+
+25
+00:02:52,422 --> 00:02:53,423
+<i>to be with him?</i>
+
+26
+00:02:55,884 --> 00:02:59,096
+<i>I fear I won't have time to change things
+before you arrive.</i>
+
+27
+00:03:01,598 --> 00:03:04,685
+<i>This world is cruel beyond measure.</i>
+
+28
+00:03:40,888 --> 00:03:42,598
+Enemy.
+
+29
+00:04:10,626 --> 00:04:11,627
+Stay here.
+
+30
+00:04:39,863 --> 00:04:41,365
+Down. To the right.
+
+31
+00:05:36,086 --> 00:05:38,881
+They're close.
+
+32
+00:06:06,533 --> 00:06:07,576
+Did you hear that?
+
+33
+00:06:10,287 --> 00:06:12,414
+The rats are calling a worm.
+
+34
+00:06:19,213 --> 00:06:20,756
+Worms!
+
+35
+00:06:21,006 --> 00:06:23,550
+Unit, to higher ground. Now!
+
+36
+00:07:15,561 --> 00:07:17,855
+Look for wormsign.
+
+37
+00:07:30,826 --> 00:07:32,870
+It's all right.
+
+38
+00:07:40,294 --> 00:07:41,170
+Shields!
+
+39
+00:07:41,253 --> 00:07:42,171
+No shields!
+
+40
+00:08:43,732 --> 00:08:45,067
+Got you, rat.
+
+41
+00:09:01,458 --> 00:09:04,545
+Never turn your back
+on open ground.
+
+42
+00:09:04,711 --> 00:09:06,296
+How many times must I tell you?
+
+43
+00:09:07,506 --> 00:09:09,091
+- Are you all right?
+- Yes.
+
+44
+00:09:10,300 --> 00:09:11,134
+And her?
+
+45
+00:09:13,178 --> 00:09:14,179
+She's fine.
+
+46
+00:09:20,936 --> 00:09:24,147
+They don't usually venture this far.
+
+47
+00:09:24,940 --> 00:09:27,192
+They want to make sure
+no Atreides escapes.
+
+48
+00:09:27,359 --> 00:09:29,069
+You think too highly of yourself.
+
+49
+00:09:29,236 --> 00:09:31,864
+No, we're in the deep desert.
+
+50
+00:09:32,030 --> 00:09:34,741
+Only the Fremen survive here.
+
+51
+00:09:34,908 --> 00:09:37,286
+They came for us, not you.
+
+52
+00:09:39,037 --> 00:09:40,247
+Easy.
+
+53
+00:09:40,539 --> 00:09:43,375
+I'll take you somewhere
+they'll never find us.
+
+54
+00:10:00,767 --> 00:10:01,727
+Dirty water.
+
+55
+00:10:02,978 --> 00:10:06,773
+It's full of chemicals, but it's useful
+for the cooling systems.
+
+56
+00:10:10,819 --> 00:10:11,820
+Don't take it off.
+
+57
+00:10:14,239 --> 00:10:15,073
+Are you all right?
+
+58
+00:10:16,450 --> 00:10:17,451
+Don't waste it.
+
+59
+00:10:18,452 --> 00:10:19,536
+Don't take it off. No.
+
+60
+00:10:24,291 --> 00:10:25,292
+- I'm fine.
+- Are you sure?
+
+61
+00:10:30,672 --> 00:10:31,507
+You fought well,
+
+62
+00:10:33,175 --> 00:10:34,384
+once you woke up.
+
+63
+00:10:35,719 --> 00:10:36,553
+I wasn't asleep.
+
+64
+00:11:08,085 --> 00:11:10,170
+No. I'll carry him.
+
+65
+00:12:00,721 --> 00:12:05,475
+CAPITAL OF NORTHERN ARRAKIS
+
+66
+00:12:14,151 --> 00:12:15,611
+Lord. Lord Rabban.
+
+67
+00:12:16,862 --> 00:12:18,363
+Now that the spice fields are secure,
+
+68
+00:12:18,530 --> 00:12:22,326
+I recommend withdrawing troops
+from Fremen territory.
+
+69
+00:12:22,659 --> 00:12:24,161
+We're losing too many men
+to the desert.
+
+70
+00:12:24,328 --> 00:12:25,329
+Rats.
+
+71
+00:12:26,371 --> 00:12:27,247
+Excuse me?
+
+72
+00:12:27,414 --> 00:12:30,250
+We're losing men to the rats.
+
+73
+00:12:33,253 --> 00:12:37,216
+Ah, Fremen. I can't confirm that.
+Communications fail in the sands.
+
+74
+00:12:37,382 --> 00:12:40,260
+Your orders were
+to control the entire planet.
+
+75
+00:12:41,970 --> 00:12:42,804
+That's what we're doing.
+
+76
+00:12:42,971 --> 00:12:44,598
+I only see half.
+
+77
+00:12:45,140 --> 00:12:49,853
+As you may recall,
+the south is uninhabitable, my lord.
+
+78
+00:12:52,231 --> 00:12:53,649
+May I suggest you get some rest?
+
+79
+00:12:54,441 --> 00:13:00,781
+Rats! Hairy rats! Kill them!
+Kill them all! All of them!
+
+80
+00:13:01,114 --> 00:13:02,157
+<i>Rats!</i>
+
+81
+00:13:49,454 --> 00:13:51,164
+He's asking why we're late.
+
+82
+00:13:52,291 --> 00:13:53,542
+- ...Harkonnen.
+- No.
+
+83
+00:13:56,587 --> 00:13:57,796
+He thinks you're spies.
+
+84
+00:13:58,338 --> 00:14:00,132
+You're not welcome here.
+
+85
+00:14:00,299 --> 00:14:01,592
+- He says...
+- I understood.
+
+86
+00:14:02,801 --> 00:14:03,635
+Thank you.
+
+87
+00:14:03,969 --> 00:14:05,387
+Stay close to me.
+
+88
+00:14:26,408 --> 00:14:28,160
+Sietch Tabr.
+
+89
+00:15:21,797 --> 00:15:23,757
+Jamis!
+
+90
+00:15:24,550 --> 00:15:26,093
+You killed Jamis!
+
+91
+00:15:26,301 --> 00:15:27,511
+Spies!
+
+92
+00:15:27,678 --> 00:15:29,054
+Witch!
+
+93
+00:15:44,903 --> 00:15:46,613
+Enough!
+
+94
+00:15:48,282 --> 00:15:50,909
+You don't know what you're saying.
+
+95
+00:15:51,410 --> 00:15:54,788
+<i>Lisan al-Gaib!</i>
+
+96
+00:15:57,082 --> 00:15:59,126
+<i>Mahdi!</i>
+
+97
+00:16:06,258 --> 00:16:09,386
+I need your advice about the outsiders.
+
+98
+00:16:10,721 --> 00:16:12,723
+Return them to the desert.
+
+99
+00:16:14,725 --> 00:16:16,727
+I saw the signs.
+
+100
+00:16:16,977 --> 00:16:18,478
+Again.
+
+101
+00:16:20,814 --> 00:16:23,859
+Stilgar, your faith makes you see things.
+
+102
+00:16:24,109 --> 00:16:27,404
+The <i>Lisan al-Gaib</i> has yet to show his face!
+
+103
+00:16:31,950 --> 00:16:35,037
+He killed Jamis in a fair fight.
+
+104
+00:16:36,079 --> 00:16:39,249
+He speaks our language.
+
+105
+00:16:39,583 --> 00:16:41,919
+He'll learn our ways quickly.
+
+106
+00:16:43,462 --> 00:16:47,716
+I'm willing to devote my life to him.
+
+107
+00:16:49,051 --> 00:16:52,387
+The desert will decide his fate.
+
+108
+00:16:55,641 --> 00:16:58,268
+What do we do with the woman?
+
+109
+00:17:02,731 --> 00:17:05,442
+Bene Gesserit propaganda
+has already taken root.
+
+110
+00:17:08,278 --> 00:17:10,321
+Many believe I'm their messiah.
+
+111
+00:17:12,115 --> 00:17:12,991
+Others...
+
+112
+00:17:14,867 --> 00:17:16,537
+that I'm a false prophet.
+
+113
+00:17:17,454 --> 00:17:19,414
+I must convince those who don't believe.
+
+114
+00:17:20,499 --> 00:17:23,377
+If they follow me, we can disrupt
+spice production.
+
+115
+00:17:23,544 --> 00:17:26,213
+That's the only way to reach the Emperor.
+
+116
+00:17:27,172 --> 00:17:28,799
+Your father didn't believe in revenge.
+
+117
+00:17:29,800 --> 00:17:30,801
+Well, I do.
+
+118
+00:18:04,418 --> 00:18:05,419
+What's wrong?
+
+119
+00:18:07,462 --> 00:18:09,464
+Too spicy for the outsider?
+
+120
+00:18:11,633 --> 00:18:12,885
+Wow.
+
+121
+00:18:14,428 --> 00:18:15,554
+What is it?
+
+122
+00:18:15,721 --> 00:18:17,389
+There's spice in the food.
+
+123
+00:18:17,848 --> 00:18:20,058
+He'll look handsome with blue eyes.
+
+124
+00:18:20,142 --> 00:18:22,019
+Don't make fun of him.
+
+125
+00:18:23,395 --> 00:18:26,106
+He deserves respect. He's a good warrior.
+
+126
+00:18:28,567 --> 00:18:29,902
+Woman,
+
+127
+00:18:31,361 --> 00:18:32,362
+come with me.
+
+128
+00:18:34,698 --> 00:18:37,492
+We return our water to the well.
+
+129
+00:18:38,035 --> 00:18:40,913
+Blessed be our brother, Jamis.
+
+130
+00:18:43,415 --> 00:18:44,416
+...Jamis.
+
+131
+00:18:46,460 --> 00:18:47,461
+...Jamis.
+
+132
+00:18:49,630 --> 00:18:50,506
+...Jamis.
+
+133
+00:19:05,437 --> 00:19:06,438
+...Jamis.
+
+134
+00:19:07,856 --> 00:19:09,024
+...Jamis.
+
+135
+00:19:11,109 --> 00:19:12,110
+...Jamis.
+
+136
+00:19:14,071 --> 00:19:15,280
+...Jamis.
+
+137
+00:19:24,206 --> 00:19:25,207
+...Jamis.
+
+138
+00:19:28,085 --> 00:19:29,086
+...Jamis.
+
+139
+00:19:43,058 --> 00:19:45,185
+38 million decaliters.
+
+140
+00:19:46,311 --> 00:19:47,729
+None of us, not even
+
+141
+00:19:48,689 --> 00:19:49,815
+if we were dying of thirst,
+
+142
+00:19:49,982 --> 00:19:52,568
+would drink this water. It's...
+
+143
+00:19:54,403 --> 00:19:55,696
+sacred.
+
+144
+00:19:59,825 --> 00:20:01,201
+Jamis's water.
+
+145
+00:20:02,494 --> 00:20:05,998
+We have a thousand places like this.
+
+146
+00:20:06,915 --> 00:20:08,959
+When we have enough water,
+
+147
+00:20:10,294 --> 00:20:14,631
+the <i>Lisan al-Gaib</i> will change
+the face of Arrakis.
+
+148
+00:20:14,798 --> 00:20:17,509
+The trees will return. He'll give us back
+
+149
+00:20:19,344 --> 00:20:20,679
+the Green Paradise.
+
+150
+00:20:23,682 --> 00:20:25,559
+So many souls.
+
+151
+00:20:35,986 --> 00:20:38,947
+Never waste your water,
+not even for the dead.
+
+152
+00:20:42,326 --> 00:20:43,619
+Why are you showing me this?
+
+153
+00:20:44,077 --> 00:20:47,539
+Because you're Bene Gesserit.
+Because you understand the prophecies.
+
+154
+00:20:49,541 --> 00:20:52,794
+The mother of the <i>Lisan al-Gaib</i>
+will be the Reverend Mother.
+
+155
+00:20:54,254 --> 00:20:56,798
+Our Reverend Mother is dying.
+
+156
+00:20:58,425 --> 00:21:00,844
+You want me to take her place?
+
+157
+00:21:01,011 --> 00:21:02,012
+Yes,
+
+158
+00:21:02,804 --> 00:21:03,889
+that's right.
+
+159
+00:21:06,225 --> 00:21:07,559
+Do you believe in Paul?
+
+160
+00:21:10,437 --> 00:21:13,690
+There are signs, yes.
+
+161
+00:21:16,693 --> 00:21:17,694
+What if I refuse?
+
+162
+00:21:18,862 --> 00:21:20,572
+Then he is not the <i>Lisan al-Gaib</i>
+
+163
+00:21:21,323 --> 00:21:23,325
+and you have no purpose here.
+
+164
+00:21:23,492 --> 00:21:27,412
+What else would we do
+but return your water to the well?
+
+165
+00:21:32,417 --> 00:21:34,378
+It's an honor, isn't it?
+
+166
+00:21:35,546 --> 00:21:36,421
+You should feel honored.
+
+167
+00:21:36,964 --> 00:21:38,841
+Well, it was this or death,
+
+168
+00:21:39,007 --> 00:21:40,968
+so forgive me
+if I'm not flattered.
+
+169
+00:21:43,178 --> 00:21:44,763
+How does one become a Reverend Mother?
+
+170
+00:21:45,097 --> 00:21:48,642
+It depends on the culture.
+Here on Arrakis, I have no idea.
+
+171
+00:21:52,980 --> 00:21:53,814
+You're afraid.
+
+172
+00:21:55,440 --> 00:21:57,276
+Reverend Mothers carry the memories
+
+173
+00:21:57,442 --> 00:21:58,902
+of all the Mothers before them,
+
+174
+00:21:59,069 --> 00:22:02,239
+so I'll be given centuries
+of pain and sorrow.
+
+175
+00:22:03,115 --> 00:22:04,032
+Is it dangerous?
+
+176
+00:22:05,033 --> 00:22:06,535
+It's lethal to men.
+
+177
+00:22:07,286 --> 00:22:08,287
+That's a fact.
+
+178
+00:23:17,481 --> 00:23:18,857
+What are you laughing at?
+
+179
+00:23:19,316 --> 00:23:20,484
+Don't worry.
+
+180
+00:23:25,697 --> 00:23:26,823
+You don't believe in this?
+
+181
+00:23:26,990 --> 00:23:28,450
+No, we don't.
+
+182
+00:23:28,617 --> 00:23:31,203
+- Old southern beliefs.
+- Southern beliefs?
+
+183
+00:23:32,079 --> 00:23:35,207
+The southern tribes believe a messiah
+will come to deliver us from evil.
+
+184
+00:23:36,083 --> 00:23:37,918
+You don't believe in the <i>Lisan al-Gaib?</i>
+
+185
+00:23:38,085 --> 00:23:40,045
+We believe in the Fremen.
+
+186
+00:23:40,212 --> 00:23:41,088
+<i>- Bi-lal kaifa.
+- Bi-lal kaifa.</i>
+
+187
+00:23:41,255 --> 00:23:42,631
+Amen.
+
+188
+00:23:42,798 --> 00:23:46,426
+If you want to control a people,
+tell them a messiah will come.
+
+189
+00:23:46,593 --> 00:23:48,929
+And they'll wait for centuries.
+
+190
+00:23:52,599 --> 00:23:55,769
+Now we must pray.
+
+191
+00:24:03,360 --> 00:24:04,945
+- What about him?
+- Stilgar?
+
+192
+00:24:05,654 --> 00:24:06,780
+He's from the south.
+
+193
+00:24:07,531 --> 00:24:08,824
+Didn't you notice his accent?
+
+194
+00:24:18,333 --> 00:24:19,501
+What's going to happen to my mother?
+
+195
+00:24:20,252 --> 00:24:22,296
+She's going to drink worm piss.
+
+196
+00:24:22,546 --> 00:24:23,714
+It's not funny.
+
+197
+00:24:23,922 --> 00:24:25,382
+He'll lose his mother.
+
+198
+00:24:25,632 --> 00:24:28,343
+Only if she's foolish enough
+to drink poison.
+
+199
+00:24:29,803 --> 00:24:31,430
+Silence!
+
+200
+00:24:31,597 --> 00:24:34,057
+We're praying.
+
+201
+00:24:41,857 --> 00:24:44,401
+I must not fear.
+Fear is the mind-killer.
+
+202
+00:24:44,568 --> 00:24:47,613
+Fear is the little death
+that brings total destruction.
+
+203
+00:24:47,779 --> 00:24:49,740
+I will face my fear. I will...
+
+204
+00:24:54,494 --> 00:24:57,748
+Behold the Water of Life.
+
+205
+00:24:58,999 --> 00:25:01,460
+It frees the soul.
+
+206
+00:25:01,543 --> 00:25:03,587
+If you drink it,
+
+207
+00:25:04,505 --> 00:25:06,590
+you will die.
+
+208
+00:25:09,843 --> 00:25:11,637
+If you drink it,
+
+209
+00:25:13,055 --> 00:25:14,723
+you will see.
+
+210
+00:25:14,848 --> 00:25:15,849
+Drink!
+
+211
+00:25:16,517 --> 00:25:18,227
+- What is it?
+- Drink!
+
+212
+00:26:40,642 --> 00:26:42,644
+What have we done?
+
+213
+00:26:43,562 --> 00:26:45,022
+She's pregnant.
+
+214
+00:26:59,203 --> 00:27:00,412
+That was no miracle!
+
+215
+00:27:00,495 --> 00:27:02,247
+You saw it with your own eyes!
+
+216
+00:27:04,333 --> 00:27:08,670
+The mother of the <i>Lisan al-Gaib</i>
+will survive the Blessed Poison,
+
+217
+00:27:09,379 --> 00:27:10,672
+and she did.
+
+218
+00:27:10,881 --> 00:27:12,341
+As it is written!
+
+219
+00:27:14,134 --> 00:27:15,928
+Her people wrote it!
+
+220
+00:27:16,011 --> 00:27:17,095
+Blasphemy.
+
+221
+00:27:17,554 --> 00:27:20,015
+The prophecy has been fulfilled.
+
+222
+00:27:20,098 --> 00:27:22,100
+The <i>Mahdi</i> must be Fremen!
+
+223
+00:27:26,897 --> 00:27:28,857
+Arrakis must be liberated
+by its own people!
+
+224
+00:27:29,024 --> 00:27:29,858
+She's right.
+
+225
+00:27:30,692 --> 00:27:32,152
+She's right!
+
+226
+00:27:33,570 --> 00:27:34,571
+It wasn't a miracle.
+
+227
+00:27:36,156 --> 00:27:37,491
+My mother was trained to do it.
+
+228
+00:27:38,992 --> 00:27:41,954
+An advanced Bene Gesserit
+knows how to transmute poison.
+
+229
+00:27:45,499 --> 00:27:46,708
+I am not the <i>Mahdi.</i>
+
+230
+00:27:50,254 --> 00:27:52,047
+I didn't come to lead.
+
+231
+00:27:53,924 --> 00:27:56,343
+I came to learn your ways.
+
+232
+00:27:57,803 --> 00:27:58,887
+Let me fight alongside you.
+
+233
+00:28:00,305 --> 00:28:01,139
+That's all I ask.
+
+234
+00:28:09,356 --> 00:28:13,986
+The <i>Mahdi</i> is too humble
+to say he's the <i>Mahdi.</i>
+
+235
+00:28:14,236 --> 00:28:16,738
+That proves he's the one!
+
+236
+00:28:17,364 --> 00:28:20,701
+As it is written!
+
+237
+00:28:24,371 --> 00:28:25,372
+How are you?
+
+238
+00:28:26,373 --> 00:28:27,374
+Better.
+
+239
+00:28:28,375 --> 00:28:29,960
+How is she?
+
+240
+00:28:31,086 --> 00:28:33,046
+She was frightened, but...
+
+241
+00:28:34,173 --> 00:28:35,174
+she's fine.
+
+242
+00:28:41,430 --> 00:28:42,264
+Paul...
+
+243
+00:28:45,642 --> 00:28:47,519
+She speaks to me.
+
+244
+00:28:50,564 --> 00:28:52,399
+She believes in you.
+
+245
+00:28:55,777 --> 00:28:56,778
+She says that...
+
+246
+00:28:58,405 --> 00:29:02,201
+The <i>Kwisatz Haderach</i>
+will show us the way.
+
+247
+00:29:04,494 --> 00:29:05,913
+You're so close now.
+
+248
+00:29:06,371 --> 00:29:10,667
+Just one more step
+and you'll become the <i>Kwisatz Haderach.</i>
+
+249
+00:29:11,919 --> 00:29:13,462
+You're only one step away.
+
+250
+00:29:14,338 --> 00:29:15,923
+You must do what I did.
+
+251
+00:29:16,089 --> 00:29:18,050
+You must drink the Water of Life.
+
+252
+00:29:19,343 --> 00:29:21,011
+It will free your mind,
+
+253
+00:29:21,178 --> 00:29:23,305
+open it up, and you'll be able to see.
+
+254
+00:29:23,847 --> 00:29:25,516
+You'll be able to see!
+
+255
+00:29:26,225 --> 00:29:29,269
+The beauty and the horror!
+
+256
+00:29:34,066 --> 00:29:35,901
+If you want to fight with us,
+
+257
+00:29:36,068 --> 00:29:38,028
+the first thing you must learn
+
+258
+00:29:38,820 --> 00:29:41,657
+is to become one with the desert.
+
+259
+00:29:42,157 --> 00:29:43,992
+Here's a tent
+
+260
+00:29:44,159 --> 00:29:45,744
+and enough food.
+
+261
+00:29:45,911 --> 00:29:47,329
+I want you to cross
+
+262
+00:29:47,788 --> 00:29:50,457
+that little stretch of sand and come back.
+
+263
+00:29:51,291 --> 00:29:52,918
+Travel at night.
+
+264
+00:29:53,085 --> 00:29:55,212
+- Can you use a paracompass?
+- Yes.
+
+265
+00:29:58,799 --> 00:29:59,842
+Anything else I should know?
+
+266
+00:30:00,175 --> 00:30:02,719
+Besides the worms and the Harkonnens,
+
+267
+00:30:03,053 --> 00:30:05,347
+watch out for trapdoor spiders.
+
+268
+00:30:06,390 --> 00:30:08,600
+Centipedes are nasty bastards.
+
+269
+00:30:08,767 --> 00:30:09,935
+But not the big ones.
+
+270
+00:30:10,310 --> 00:30:11,687
+Those are harmless.
+
+271
+00:30:11,854 --> 00:30:13,480
+The little ones, though...
+
+272
+00:30:13,647 --> 00:30:15,148
+Those you should worry about, and...
+
+273
+00:30:18,026 --> 00:30:21,488
+Never listen to the djinn.
+
+274
+00:30:23,949 --> 00:30:25,492
+- The djinn?
+- Djinn.
+
+275
+00:30:25,659 --> 00:30:27,286
+They're desert spirits.
+
+276
+00:30:28,620 --> 00:30:30,831
+They whisper to you at night.
+
+277
+00:30:35,502 --> 00:30:38,213
+And they can possess you.
+
+278
+00:30:38,672 --> 00:30:40,757
+Seriously, be careful.
+
+279
+00:30:40,924 --> 00:30:42,259
+They're demons.
+
+280
+00:30:45,554 --> 00:30:47,347
+But seriously, don't listen to them.
+
+281
+00:30:51,268 --> 00:30:52,728
+He doesn't know how to cross.
+
+282
+00:30:53,437 --> 00:30:55,939
+Stilgar's going to get him killed.
+
+283
+00:30:56,815 --> 00:30:58,275
+What's he trying to prove?
+
+284
+00:30:58,358 --> 00:31:00,110
+What do you think?
+
+285
+00:31:01,361 --> 00:31:04,615
+"The Prophet will know
+the ways of the desert."
+
+286
+00:31:11,747 --> 00:31:13,874
+I think it's for the best.
+
+287
+00:31:16,376 --> 00:31:17,419
+What?
+
+288
+00:31:18,545 --> 00:31:20,923
+You're worried about him now?
+
+289
+00:31:21,381 --> 00:31:23,967
+He's not like the other outsiders.
+
+290
+00:31:24,593 --> 00:31:26,595
+He's sincere.
+
+291
+00:32:12,808 --> 00:32:13,809
+Jamis.
+
+292
+00:32:16,854 --> 00:32:19,022
+You sandwalk like a drunk lizard.
+
+293
+00:32:22,359 --> 00:32:23,861
+Well, so far, so good.
+
+294
+00:32:24,027 --> 00:32:26,405
+Yes, because you haven't reached
+worm territory yet.
+
+295
+00:32:45,549 --> 00:32:46,925
+You have to break your rhythm.
+
+296
+00:32:51,388 --> 00:32:52,514
+Like this.
+
+297
+00:32:53,557 --> 00:32:56,351
+That's interesting,
+because in the filmbooks I studied,
+
+298
+00:32:56,518 --> 00:32:58,770
+the anthropologists say
+that to sandwalk,
+
+299
+00:32:58,937 --> 00:32:59,938
+you have to...
+
+300
+00:33:03,358 --> 00:33:04,193
+Forget it.
+
+301
+00:33:04,985 --> 00:33:06,695
+Please, go on.
+
+302
+00:33:34,181 --> 00:33:36,725
+I'm the only one who thinks
+you'll make it to summer.
+
+303
+00:33:37,559 --> 00:33:39,269
+The others think
+you won't last two weeks.
+
+304
+00:33:40,979 --> 00:33:43,690
+If you're going to follow us in the desert,
+you must know how windtraps work.
+
+305
+00:33:43,857 --> 00:33:45,192
+So listen to me.
+
+306
+00:33:45,359 --> 00:33:47,611
+They're simple,
+but they require a lot of attention.
+
+307
+00:33:48,946 --> 00:33:51,114
+This thing here captures the moisture
+
+308
+00:33:51,281 --> 00:33:52,866
+and carries it down here.
+
+309
+00:33:56,119 --> 00:33:58,580
+These filters must be changed
+every three days.
+
+310
+00:34:00,707 --> 00:34:01,708
+What?
+
+311
+00:34:06,255 --> 00:34:07,798
+Stop looking at me like that.
+
+312
+00:34:13,428 --> 00:34:16,974
+He's training with the Fremen.
+He'll be back soon. Don't worry.
+
+313
+00:34:20,435 --> 00:34:23,397
+You're right.
+If we want to protect your brother,
+
+314
+00:34:23,981 --> 00:34:26,775
+we need all the Fremen
+to believe in the prophecy.
+
+315
+00:34:31,655 --> 00:34:36,034
+<i>We must convert the unbelievers,
+one by one.</i>
+
+316
+00:34:38,078 --> 00:34:40,496
+<i>We must start with the weakest.</i>
+
+317
+00:34:41,665 --> 00:34:43,292
+<i>The most vulnerable.</i>
+
+318
+00:34:45,252 --> 00:34:48,297
+<i>Those who fear us.</i>
+
+319
+00:35:10,652 --> 00:35:13,030
+Hey, get out of here. Go.
+
+320
+00:36:55,757 --> 00:36:57,384
+- Are you all right?
+- Yes.
+
+321
+00:37:34,671 --> 00:37:35,506
+Come on!
+
+322
+00:37:35,672 --> 00:37:36,673
+Hurry!
+
+323
+00:37:53,357 --> 00:37:54,191
+Load!
+
+324
+00:38:14,878 --> 00:38:16,171
+Chani!
+
+325
+00:38:21,093 --> 00:38:22,427
+Reload!
+
+326
+00:38:37,234 --> 00:38:38,318
+Reload!
+
+327
+00:38:39,027 --> 00:38:39,945
+Watch out!
+
+328
+00:38:56,628 --> 00:38:58,338
+His shield only opens when he fires.
+
+329
+00:38:58,505 --> 00:38:59,923
+I know. What do you think I'm trying to do?
+
+330
+00:39:00,507 --> 00:39:03,594
+I'll draw him out. On my signal. Get ready.
+
+331
+00:39:25,741 --> 00:39:27,159
+Now!
+
+332
+00:39:30,162 --> 00:39:31,163
+Shit!
+
+333
+00:39:33,290 --> 00:39:34,291
+Go!
+
+334
+00:40:19,002 --> 00:40:21,338
+You saw what he did.
+
+335
+00:40:21,630 --> 00:40:23,298
+He saw what was going to happen
+
+336
+00:40:23,882 --> 00:40:25,551
+and saved her life.
+
+337
+00:40:26,510 --> 00:40:28,178
+He saw it.
+
+338
+00:40:28,929 --> 00:40:30,097
+He has the gift of prescience.
+
+339
+00:40:33,183 --> 00:40:34,560
+The <i>Muad'Dib</i> likes his scent.
+
+340
+00:40:41,149 --> 00:40:42,818
+Who taught you to fight like that?
+
+341
+00:40:42,985 --> 00:40:43,986
+My teachers.
+
+342
+00:40:44,862 --> 00:40:46,071
+They were my friends.
+
+343
+00:40:49,157 --> 00:40:50,284
+And they were slaughtered.
+
+344
+00:40:51,034 --> 00:40:52,327
+Along with my father.
+
+345
+00:40:57,791 --> 00:40:59,918
+You've been fighting the Harkonnens
+for decades.
+
+346
+00:41:01,128 --> 00:41:03,422
+My family has fought them
+for centuries.
+
+347
+00:41:03,589 --> 00:41:06,133
+I know everything about them. Their habits,
+
+348
+00:41:06,300 --> 00:41:07,801
+the way they think.
+
+349
+00:41:08,594 --> 00:41:09,803
+You know everything about the desert.
+
+350
+00:41:10,095 --> 00:41:11,680
+You know how to use its power.
+
+351
+00:41:13,599 --> 00:41:15,267
+Together we can stop them.
+
+352
+00:41:15,434 --> 00:41:17,895
+Bury them in the sand,
+where they belong.
+
+353
+00:41:18,437 --> 00:41:20,939
+So this planet can be yours again.
+
+354
+00:41:21,481 --> 00:41:23,734
+What would you have us do?
+
+355
+00:41:24,776 --> 00:41:27,321
+- What would you do, Stilgar?
+- Me? I'd strike...
+
+356
+00:41:28,906 --> 00:41:30,699
+even farther north.
+
+357
+00:41:30,866 --> 00:41:32,242
+Then I'll head north.
+
+358
+00:41:32,409 --> 00:41:35,412
+The farther north you go,
+the more likely you are to die.
+
+359
+00:41:35,579 --> 00:41:36,997
+Then I'll die,
+
+360
+00:41:37,122 --> 00:41:38,373
+and maybe you will too.
+
+361
+00:41:39,833 --> 00:41:42,961
+But the others will carry on.
+
+362
+00:41:43,712 --> 00:41:46,548
+And they won't stop
+until the Fremen are free.
+
+363
+00:41:50,886 --> 00:41:52,596
+He deserves to be a Fedaykin.
+
+364
+00:41:54,223 --> 00:41:56,141
+He needs names, Stilgar.
+
+365
+00:41:56,808 --> 00:41:58,560
+That's true!
+
+366
+00:41:59,311 --> 00:42:02,481
+I see strength in you.
+
+367
+00:42:02,564 --> 00:42:04,024
+Like the <i>Usul.</i>
+
+368
+00:42:04,525 --> 00:42:07,569
+The base of a pillar.
+
+369
+00:42:07,945 --> 00:42:09,488
+Come.
+
+370
+00:42:19,373 --> 00:42:20,457
+You...
+
+371
+00:42:21,083 --> 00:42:23,460
+will be known among us
+
+372
+00:42:23,627 --> 00:42:25,045
+as <i>Usul.</i>
+
+373
+00:42:25,212 --> 00:42:26,129
+<i>Usul.</i>
+
+374
+00:42:26,296 --> 00:42:27,381
+<i>- Usul.
+- Usul.</i>
+
+375
+00:42:27,548 --> 00:42:30,759
+Now, a Fedaykin is a warrior
+
+376
+00:42:30,926 --> 00:42:32,302
+and needs a war name.
+
+377
+00:42:33,095 --> 00:42:33,929
+You must choose it.
+
+378
+00:42:39,309 --> 00:42:40,561
+What do you call
+
+379
+00:42:42,187 --> 00:42:43,730
+the little desert mouse?
+
+380
+00:42:45,524 --> 00:42:47,067
+<i>- Muad'Dib.
+- Muad'Dib.</i>
+
+381
+00:42:47,484 --> 00:42:48,485
+No.
+
+382
+00:42:49,736 --> 00:42:53,657
+The <i>Muad'Dib</i> is wise in the ways
+of the desert.
+
+383
+00:42:53,824 --> 00:42:54,825
+The <i>Muad'Dib</i>
+
+384
+00:42:56,368 --> 00:42:58,412
+makes his own water.
+
+385
+00:42:58,579 --> 00:43:02,165
+We call the constellation pointing
+to the North Star <i>Muad'Dib.</i>
+
+386
+00:43:02,332 --> 00:43:04,376
+"The one who points the way."
+
+387
+00:43:05,919 --> 00:43:07,296
+That's a powerful name.
+
+388
+00:43:12,176 --> 00:43:14,553
+You are now our brother.
+
+389
+00:43:16,263 --> 00:43:20,184
+Paul <i>Muad'Dib Usul.</i>
+
+390
+00:43:27,733 --> 00:43:28,734
+<i>Muad'Dib Usul.</i>
+
+391
+00:43:31,028 --> 00:43:32,279
+Paul <i>Muad'Dib Usul.</i>
+
+392
+00:43:34,740 --> 00:43:35,949
+<i>Muad'Dib Usul.</i>
+
+393
+00:43:37,826 --> 00:43:38,827
+<i>Muad'Dib.</i>
+
+394
+00:43:42,039 --> 00:43:44,291
+<i>- Usul.
+- Muad'Dib.</i>
+
+395
+00:44:00,641 --> 00:44:01,475
+Hey!
+
+396
+00:44:01,642 --> 00:44:03,185
+Stilgar!
+
+397
+00:44:17,991 --> 00:44:19,618
+Father, I've found my way.
+
+398
+00:44:36,844 --> 00:44:37,803
+It's beautiful.
+
+399
+00:44:49,857 --> 00:44:52,401
+Look. Right there. There's spice.
+
+400
+00:44:53,694 --> 00:44:57,155
+Arrakis is beautiful
+when the sun is low.
+
+401
+00:45:04,079 --> 00:45:05,080
+Where you come from,
+
+402
+00:45:06,415 --> 00:45:08,667
+is it true that water falls from the sky?
+
+403
+00:45:09,334 --> 00:45:10,669
+Yes.
+
+404
+00:45:10,836 --> 00:45:13,380
+Sometimes it rains for weeks
+on Caladan.
+
+405
+00:45:14,089 --> 00:45:16,592
+Wherever you see sand, imagine water.
+
+406
+00:45:19,761 --> 00:45:22,598
+Our castle stands on a cliff
+above the sea.
+
+407
+00:45:23,849 --> 00:45:25,726
+If you dive in, you never reach the bottom.
+
+408
+00:45:26,768 --> 00:45:28,687
+- You dive in?
+- Yes...
+
+409
+00:45:28,854 --> 00:45:29,855
+It's called swimming.
+
+410
+00:45:31,148 --> 00:45:33,525
+I don't believe you, <i>Usul.</i>
+
+411
+00:45:33,692 --> 00:45:34,693
+<i>Usul.</i>
+
+412
+00:45:37,404 --> 00:45:38,447
+What's your secret name?
+
+413
+00:45:41,033 --> 00:45:43,285
+<i>- Sihaya.
+- Sihaya.</i>
+
+414
+00:45:45,704 --> 00:45:47,206
+What does it mean?
+
+415
+00:45:47,372 --> 00:45:48,916
+"Desert spring."
+
+416
+00:45:49,082 --> 00:45:50,334
+"Desert spring."
+
+417
+00:45:52,044 --> 00:45:53,712
+- I love it.
+- I hate it.
+
+418
+00:45:54,755 --> 00:45:56,423
+It's from some stupid prophecy.
+
+419
+00:45:57,799 --> 00:45:58,800
+I prefer Chani.
+
+420
+00:45:59,885 --> 00:46:01,345
+Then I prefer Chani too.
+
+421
+00:46:08,435 --> 00:46:09,811
+Do you think Stilgar will teach me?
+
+422
+00:46:10,354 --> 00:46:11,772
+- To ride?
+- Yes.
+
+423
+00:46:13,315 --> 00:46:15,317
+No. Only Fremen ride worms.
+
+424
+00:46:15,484 --> 00:46:16,985
+I thought I was one now, wasn't I?
+
+425
+00:46:17,152 --> 00:46:18,987
+In name, not in blood.
+
+426
+00:46:21,406 --> 00:46:25,994
+Your blood comes from dukes
+and Great Houses.
+
+427
+00:46:28,080 --> 00:46:29,248
+We don't have that here.
+
+428
+00:46:30,374 --> 00:46:31,375
+Here,
+
+429
+00:46:32,084 --> 00:46:34,503
+we're equal.
+Men and women are equals.
+
+430
+00:46:34,670 --> 00:46:36,672
+What we do is for the good of everyone.
+
+431
+00:46:36,839 --> 00:46:38,841
+I'd love to be equal to you.
+
+432
+00:46:45,264 --> 00:46:48,642
+Paul <i>Muad'Dib Usul,</i>
+
+433
+00:46:50,435 --> 00:46:52,646
+perhaps you could be Fremen.
+
+434
+00:46:55,941 --> 00:46:57,317
+Maybe I'll show you how.
+
+435
+00:48:26,156 --> 00:48:27,157
+Rabban.
+
+436
+00:48:38,335 --> 00:48:41,922
+The Fremen attacked on your watch.
+
+437
+00:48:43,048 --> 00:48:47,928
+Your orders were to restore
+spice production to full capacity.
+
+438
+00:48:48,887 --> 00:48:51,849
+Do you know what will happen if you fail?
+
+439
+00:48:52,975 --> 00:48:56,186
+The Emperor will take control
+of the spice away from us.
+
+440
+00:48:57,896 --> 00:48:59,898
+Use force, Rabban.
+
+441
+00:49:00,065 --> 00:49:01,233
+Uncle.
+
+442
+00:49:01,567 --> 00:49:03,986
+Or you'll feel mine on your neck.
+
+443
+00:49:19,501 --> 00:49:23,589
+<i>Usul.</i> Easy.
+
+444
+00:49:23,755 --> 00:49:24,798
+It's all right.
+
+445
+00:49:27,759 --> 00:49:28,760
+Hey.
+
+446
+00:49:31,597 --> 00:49:33,223
+I'm here.
+
+447
+00:49:34,892 --> 00:49:37,561
+It's been a long time since you had
+these nightmares.
+
+448
+00:49:42,691 --> 00:49:44,902
+Tell me, what was it about?
+
+449
+00:49:51,158 --> 00:49:54,828
+<i>It's unclear. Just fragments.</i>
+
+450
+00:49:56,205 --> 00:49:57,539
+<i>I'm in the south.</i>
+
+451
+00:49:58,498 --> 00:50:00,125
+<i>And I'm following someone.</i>
+
+452
+00:50:01,585 --> 00:50:03,337
+<i>And a holy war breaks out.</i>
+
+453
+00:50:07,132 --> 00:50:10,761
+<i>Millions of people starve to death</i>
+
+454
+00:50:12,221 --> 00:50:13,305
+<i>because of me.</i>
+
+455
+00:50:19,269 --> 00:50:22,314
+You've been exposed to spice
+for a long time.
+
+456
+00:50:22,481 --> 00:50:24,107
+It can cause strange dreams.
+
+457
+00:50:31,365 --> 00:50:32,908
+It's a big day.
+
+458
+00:50:34,576 --> 00:50:36,119
+We can ask Stilgar to call it off.
+
+459
+00:50:36,286 --> 00:50:37,412
+No.
+
+460
+00:50:37,996 --> 00:50:38,997
+I'm all right.
+
+461
+00:50:54,888 --> 00:50:55,889
+<i>Usul.</i>
+
+462
+00:50:58,559 --> 00:50:59,852
+I tuned it myself.
+
+463
+00:51:02,604 --> 00:51:03,981
+- Here.
+- Thank you.
+
+464
+00:51:06,567 --> 00:51:10,529
+Don't try to impress anyone.
+You're brave. We all know that.
+
+465
+00:51:12,322 --> 00:51:13,866
+Keep it simple.
+
+466
+00:51:14,032 --> 00:51:15,868
+Be direct.
+
+467
+00:51:16,034 --> 00:51:17,786
+- No fancy moves.
+- No fancy moves.
+
+468
+00:51:17,953 --> 00:51:19,246
+I mean it.
+
+469
+00:51:19,413 --> 00:51:21,874
+No fancy moves,
+or you'll disgrace my teachings.
+
+470
+00:51:22,040 --> 00:51:24,209
+I won't embarrass you. I understand.
+
+471
+00:51:26,044 --> 00:51:29,214
+<i>Shai-Hulud</i> will decide today
+if you are Fremen
+
+472
+00:51:29,381 --> 00:51:30,716
+or if you die.
+
+473
+00:51:38,682 --> 00:51:40,100
+Hey, <i>Muad'Dib...</i>
+
+474
+00:51:40,267 --> 00:51:41,977
+Don't make us look bad!
+
+475
+00:51:42,186 --> 00:51:43,729
+Call a big one!
+
+476
+00:51:48,066 --> 00:51:50,444
+Don't worry. Stilgar taught him well.
+
+477
+00:51:54,615 --> 00:51:56,617
+Stop joking around.
+
+478
+00:51:57,367 --> 00:51:58,827
+This is the final test.
+
+479
+00:52:21,683 --> 00:52:22,684
+Lower.
+
+480
+00:52:47,125 --> 00:52:49,461
+Very good.
+
+481
+00:53:50,939 --> 00:53:53,108
+Hey! Not that big.
+
+482
+00:54:01,200 --> 00:54:05,579
+Okay.
+
+483
+00:54:53,335 --> 00:54:54,336
+Very good.
+
+484
+00:55:11,937 --> 00:55:13,188
+Yes, that's it!
+
+485
+00:55:21,071 --> 00:55:22,072
+That's it!
+
+486
+00:55:24,658 --> 00:55:25,576
+Wow!
+
+487
+00:56:54,456 --> 00:56:55,624
+Come on, <i>Muad'Dib!</i>
+
+488
+00:56:58,377 --> 00:57:00,087
+<i>Muad'Dib!</i>
+
+489
+00:57:18,063 --> 00:57:19,773
+As it is written.
+
+490
+00:58:00,063 --> 00:58:01,940
+Reverend Mother!
+
+491
+00:58:04,610 --> 00:58:08,238
+<i>Muad'Dib</i> has made peace with <i>Shai-Hulud.</i>
+
+492
+00:58:11,825 --> 00:58:13,493
+He called a grandfather worm.
+
+493
+00:58:13,952 --> 00:58:17,164
+The biggest ever seen.
+
+494
+00:58:17,789 --> 00:58:19,166
+As it is written!
+
+495
+00:58:19,249 --> 00:58:22,336
+<i>Shai-Hulud</i> shall bow
+before the boy from the Outer World.
+
+496
+00:58:23,086 --> 00:58:25,297
+Blessed be the Maker and His work.
+
+497
+00:58:26,423 --> 00:58:30,469
+Will <i>Shai-Hulud</i> recognize
+the <i>Mahdi</i> when he comes?
+
+498
+00:58:35,015 --> 00:58:36,934
+Spread the word.
+
+499
+00:58:52,824 --> 00:58:53,700
+I already know.
+
+500
+00:58:56,745 --> 00:59:00,958
+<i>Our work in the north is almost done.
+They believe in Paul.</i>
+
+501
+00:59:02,125 --> 00:59:04,127
+<i>Now we'll go south.</i>
+
+502
+00:59:04,294 --> 00:59:07,256
+<i>There are millions of fundamentalists there.</i>
+
+503
+00:59:08,090 --> 00:59:10,300
+<i>They will protect him when he arrives.</i>
+
+504
+00:59:13,095 --> 00:59:17,140
+<i>The</i> Kwisatz Haderach <i>will be born in the south.</i>
+
+505
+00:59:25,691 --> 00:59:28,110
+Will you always be with me?
+
+506
+00:59:31,196 --> 00:59:32,906
+Until my last breath.
+
+507
+00:59:37,369 --> 00:59:38,370
+What's wrong?
+
+508
+00:59:44,376 --> 00:59:45,544
+Chani.
+
+509
+00:59:45,711 --> 00:59:46,837
+There'll be trouble.
+
+510
+00:59:49,173 --> 00:59:50,424
+What are you talking about?
+
+511
+00:59:54,219 --> 00:59:55,596
+Chani, what do you mean?
+
+512
+00:59:55,762 --> 00:59:57,097
+The way they look at you.
+
+513
+00:59:58,640 --> 01:00:00,017
+They worship you now.
+
+514
+01:00:02,978 --> 01:00:05,480
+The Fedaykin tell stories of your victories.
+
+515
+01:00:05,647 --> 01:00:07,858
+They say you can see the future.
+
+516
+01:00:08,025 --> 01:00:09,693
+They whisper <i>Lisan al-Gaib.</i>
+
+517
+01:00:11,069 --> 01:00:12,487
+I'm not a messiah.
+
+518
+01:00:15,157 --> 01:00:18,243
+I'm a Fedaykin of Sietch Tabr.
+
+519
+01:00:18,410 --> 01:00:20,996
+But there's a Bene Gesserit among us,
+
+520
+01:00:21,163 --> 01:00:23,916
+fanning the flames of your legend,
+saying you're the Chosen One.
+
+521
+01:00:47,231 --> 01:00:48,941
+Reverend Mother!
+
+522
+01:00:49,024 --> 01:00:50,442
+Your palanquin is ready!
+
+523
+01:00:51,485 --> 01:00:53,320
+She says you should come with us.
+
+524
+01:00:54,154 --> 01:00:55,280
+You know I can't.
+
+525
+01:00:56,156 --> 01:00:57,491
+She's asking why.
+
+526
+01:00:57,658 --> 01:00:59,618
+Because I have to keep fighting in the north
+
+527
+01:00:59,785 --> 01:01:01,537
+to protect you both in the south.
+
+528
+01:01:03,664 --> 01:01:05,999
+She says she knows when you're lying.
+
+529
+01:01:07,167 --> 01:01:10,671
+Tell her it's because our mother
+keeps spreading dangerous stories.
+
+530
+01:01:18,220 --> 01:01:19,179
+What's she saying now?
+
+531
+01:01:19,972 --> 01:01:22,307
+That you're blinded by love.
+
+532
+01:01:22,474 --> 01:01:26,562
+And she reminds you to save your hand
+for a more strategic alliance.
+
+533
+01:01:29,773 --> 01:01:32,442
+She also wonders
+why you don't believe in who you are.
+
+534
+01:01:32,609 --> 01:01:33,527
+I do believe in it.
+
+535
+01:01:33,944 --> 01:01:35,737
+And I believe they care about me.
+
+536
+01:01:37,489 --> 01:01:39,616
+I believe I'm making a difference
+in this war.
+
+537
+01:01:41,535 --> 01:01:43,161
+We're almost at the city gates.
+
+538
+01:01:43,328 --> 01:01:44,413
+That's not what she means.
+
+539
+01:01:44,788 --> 01:01:45,956
+I know what she means.
+
+540
+01:01:46,123 --> 01:01:48,542
+Do you think I don't feel
+the weight of the prophecy?
+
+541
+01:01:48,709 --> 01:01:49,793
+It's not a prophecy.
+
+542
+01:01:50,586 --> 01:01:54,298
+It's a story you keep telling,
+but it's not theirs. It's yours.
+
+543
+01:01:54,673 --> 01:01:56,592
+They deserve to be led
+by one of their own.
+
+544
+01:01:57,843 --> 01:02:00,137
+What your people have done
+to this world is heartbreaking.
+
+545
+01:02:00,304 --> 01:02:01,763
+We gave them hope.
+
+546
+01:02:01,930 --> 01:02:03,599
+That's not hope!
+
+547
+01:02:09,938 --> 01:02:12,399
+Reverend Mother, we have to go!
+
+548
+01:02:17,863 --> 01:02:19,072
+I'll be waiting for you.
+
+549
+01:02:20,741 --> 01:02:21,950
+We'll all be waiting.
+
+550
+01:03:05,536 --> 01:03:06,828
+That storm looks dangerous.
+
+551
+01:03:08,038 --> 01:03:10,040
+Those are the Guardians of the South.
+
+552
+01:03:10,290 --> 01:03:11,834
+It's a difficult journey,
+
+553
+01:03:11,917 --> 01:03:13,877
+but <i>Shai-Hulud</i> is strong.
+
+554
+01:03:34,022 --> 01:03:38,610
+SPICE DEPOT
+ARRAKEEN
+
+555
+01:03:55,252 --> 01:03:59,131
+- How much?
+- We lost 80% of the last harvest.
+
+556
+01:03:59,590 --> 01:04:01,091
+Lord Rabban,
+
+557
+01:04:01,258 --> 01:04:02,968
+you mustn't leave the security perimeter.
+
+558
+01:04:03,135 --> 01:04:05,971
+Security perimeter?
+The rats are already inside!
+
+559
+01:04:06,138 --> 01:04:07,806
+The Fremen demon might be with them.
+
+560
+01:04:07,931 --> 01:04:08,765
+I hope so.
+
+561
+01:04:08,891 --> 01:04:10,392
+We're tracking them, my lord.
+
+562
+01:04:11,351 --> 01:04:14,062
+<i>Muad'Dib</i> dies today!
+
+563
+01:04:19,735 --> 01:04:21,695
+The rats are moving fast.
+
+564
+01:04:22,779 --> 01:04:24,740
+Move!
+
+565
+01:04:55,812 --> 01:04:56,730
+Where is he?
+
+566
+01:04:57,356 --> 01:04:58,357
+We don't know, my lord.
+
+567
+01:04:58,524 --> 01:05:00,400
+Why do I have to do everything myself?
+
+568
+01:05:03,737 --> 01:05:04,571
+Widen the range!
+
+569
+01:05:04,947 --> 01:05:05,948
+Range expanded.
+
+570
+01:05:14,164 --> 01:05:15,749
+Life signs in Delta. Delta.
+
+571
+01:05:37,187 --> 01:05:38,188
+I've lost them.
+
+572
+01:05:43,485 --> 01:05:44,444
+Attack!
+
+573
+01:05:44,611 --> 01:05:45,445
+<i>Yes, my lord.</i>
+
+574
+01:06:52,095 --> 01:06:52,971
+<i>Muad'Dib!</i>
+
+575
+01:06:54,932 --> 01:06:56,183
+Show yourself!
+
+576
+01:07:27,673 --> 01:07:28,674
+<i>Muad'Dib!</i>
+
+577
+01:07:34,471 --> 01:07:35,681
+<i>Muad'Dib!</i>
+
+578
+01:07:38,517 --> 01:07:42,187
+<i>Muad'Dib!</i>
+
+579
+01:08:24,813 --> 01:08:25,814
+For <i>Muad'Dib!</i>
+
+580
+01:08:39,411 --> 01:08:40,412
+<i>Muad'Dib.</i>
+
+581
+01:08:42,831 --> 01:08:45,082
+He's a new Fremen prophet.
+
+582
+01:08:46,960 --> 01:08:49,880
+This isn't our first clash
+with the Fremen.
+
+583
+01:08:50,046 --> 01:08:51,715
+None on this scale.
+
+584
+01:08:55,801 --> 01:08:57,513
+Tell me, dear daughter,
+
+585
+01:08:58,680 --> 01:09:00,890
+how would you deal with this prophet?
+
+586
+01:09:07,272 --> 01:09:10,024
+If this <i>Muad'Dib</i> is a religious figure,
+
+587
+01:09:11,777 --> 01:09:13,319
+you can't use direct force.
+
+588
+01:09:15,154 --> 01:09:18,242
+Repression only makes a religion flourish.
+
+589
+01:09:18,408 --> 01:09:20,536
+You'd only end up humiliating yourself.
+
+590
+01:09:20,702 --> 01:09:22,120
+You underestimate my Sardaukar.
+
+591
+01:09:22,287 --> 01:09:25,165
+You underestimate the power of faith.
+
+592
+01:09:28,001 --> 01:09:32,548
+The princess proves once again
+that she was my most astute pupil.
+
+593
+01:09:34,800 --> 01:09:37,010
+- Would you send assassins?
+- No.
+
+594
+01:09:37,636 --> 01:09:39,304
+Prophets are strongest when they're dead.
+
+595
+01:09:41,223 --> 01:09:43,140
+Let the conflict turn into war.
+
+596
+01:09:43,767 --> 01:09:45,060
+Then bring peace.
+
+597
+01:09:46,060 --> 01:09:47,062
+As a savior.
+
+598
+01:09:49,356 --> 01:09:51,149
+You would make an extraordinary empress.
+
+599
+01:09:55,779 --> 01:09:56,613
+<i>Muad'Dib.</i>
+
+600
+01:09:57,406 --> 01:10:00,242
+The prophet. The one who points the way.
+
+601
+01:10:01,326 --> 01:10:03,620
+Those are our religious patterns, aren't they?
+
+602
+01:10:03,787 --> 01:10:04,788
+It's our doing.
+
+603
+01:10:08,500 --> 01:10:13,505
+<i>Muad'Dib</i> means kangaroo mouse,
+an unusual name for a Fremen.
+
+604
+01:10:15,716 --> 01:10:17,718
+What if Paul Atreides is alive?
+
+605
+01:10:17,885 --> 01:10:20,554
+Enough! No one must hear you.
+
+606
+01:10:20,929 --> 01:10:23,098
+Not even your father. Understand?
+
+607
+01:10:24,016 --> 01:10:25,142
+Yes, Reverend Mother.
+
+608
+01:10:26,935 --> 01:10:29,605
+If Paul lives, he probably knows the truth.
+
+609
+01:10:30,189 --> 01:10:31,732
+And if the Great Houses found out
+
+610
+01:10:31,899 --> 01:10:35,402
+your father was behind
+the massacre of the Atreides,
+
+611
+01:10:35,861 --> 01:10:39,031
+your father would face a war
+and lose the throne.
+
+612
+01:10:40,866 --> 01:10:42,242
+Then what hope do we have?
+
+613
+01:10:43,702 --> 01:10:44,703
+Hope?
+
+614
+01:10:46,038 --> 01:10:47,539
+We are Bene Gesserit.
+
+615
+01:10:48,332 --> 01:10:50,292
+We don't hope. We plan.
+
+616
+01:10:51,460 --> 01:10:54,171
+Paul isn't our only candidate.
+
+617
+01:10:55,464 --> 01:10:58,884
+The Baron's younger nephew,
+Feyd-Rautha Harkonnen,
+
+618
+01:10:59,051 --> 01:11:00,511
+will inherit Arrakis.
+
+619
+01:11:02,137 --> 01:11:03,013
+He could be the answer.
+
+620
+01:11:03,597 --> 01:11:06,183
+Feyd-Rautha? He's psychotic.
+
+621
+01:11:06,350 --> 01:11:07,476
+That's irrelevant.
+
+622
+01:11:08,393 --> 01:11:09,895
+The question is:
+
+623
+01:11:10,062 --> 01:11:11,605
+can we control him?
+
+624
+01:11:12,523 --> 01:11:13,941
+I'll find out.
+
+625
+01:11:37,381 --> 01:11:39,883
+Would you like some fresh meat,
+my beauties?
+
+626
+01:11:41,051 --> 01:11:43,554
+Lungs? A liver?
+
+627
+01:11:44,096 --> 01:11:46,431
+What do you prefer? Big ones came in today.
+
+628
+01:11:47,266 --> 01:11:48,475
+Your new blades
+
+629
+01:11:48,809 --> 01:11:51,478
+for this very special day,
+
+630
+01:11:51,645 --> 01:11:54,481
+Na-Baron Feyd-Rautha.
+
+631
+01:12:23,010 --> 01:12:24,261
+A little unbalanced.
+
+632
+01:12:24,595 --> 01:12:25,596
+It's the tip.
+
+633
+01:12:26,597 --> 01:12:28,223
+Sharpen it.
+
+634
+01:12:42,446 --> 01:12:43,614
+Come.
+
+635
+01:12:44,031 --> 01:12:45,490
+I won't die like an idiot.
+
+636
+01:12:45,866 --> 01:12:47,117
+Kill me now.
+
+637
+01:12:47,284 --> 01:12:49,786
+No drugs for you today, Atreides.
+
+638
+01:12:54,208 --> 01:12:57,002
+Under our glorious black sun,
+
+639
+01:12:57,252 --> 01:12:59,963
+please welcome to this special celebration
+
+640
+01:13:01,340 --> 01:13:05,219
+our beloved leader,
+Baron Vladimir Harkonnen.
+
+641
+01:13:15,771 --> 01:13:18,232
+His presence today will oversee
+
+642
+01:13:18,398 --> 01:13:21,360
+a spectacle of blood and honor,
+
+643
+01:13:22,027 --> 01:13:24,530
+marking the sacred birthday
+
+644
+01:13:24,696 --> 01:13:28,825
+of our dear Na-Baron Feyd-Rautha.
+
+645
+01:14:05,487 --> 01:14:07,447
+Welcome to Giedi Prime, sisters.
+
+646
+01:14:07,614 --> 01:14:09,491
+I hope you had a pleasant journey.
+
+647
+01:14:09,658 --> 01:14:12,619
+A very long journey to watch
+our candidate risk his life,
+
+648
+01:14:12,786 --> 01:14:13,912
+Lady Fenring.
+
+649
+01:14:14,079 --> 01:14:15,080
+Do not fear.
+
+650
+01:14:15,956 --> 01:14:17,583
+These fights are pure entertainment.
+
+651
+01:14:19,334 --> 01:14:20,919
+But we'll get a good look at him.
+
+652
+01:14:23,964 --> 01:14:25,966
+Feyd-Rautha!
+
+653
+01:15:19,311 --> 01:15:22,856
+In celebration of our Na-Baron,
+Feyd-Rautha,
+
+654
+01:15:23,398 --> 01:15:25,692
+we present a special performance:
+
+655
+01:15:32,574 --> 01:15:36,620
+the last three specimens
+of House Atreides.
+
+656
+01:16:02,145 --> 01:16:03,105
+That slave isn't drugged.
+
+657
+01:16:04,147 --> 01:16:05,983
+The idiot is walking straight.
+
+658
+01:16:07,192 --> 01:16:08,318
+We should call off the fight.
+
+659
+01:16:08,485 --> 01:16:11,321
+Don't spoil my nephew's birthday.
+
+660
+01:16:58,869 --> 01:17:01,705
+Happy birthday, dear nephew.
+
+661
+01:17:18,263 --> 01:17:19,973
+Why aren't they stopping the fight?
+
+662
+01:17:20,140 --> 01:17:21,433
+Plans within plans.
+
+663
+01:17:26,897 --> 01:17:28,357
+Show me who you are.
+
+664
+01:17:45,499 --> 01:17:46,625
+There he is.
+
+665
+01:18:31,670 --> 01:18:33,297
+Stand back!
+
+666
+01:18:51,023 --> 01:18:52,316
+Stay out of it!
+
+667
+01:19:06,163 --> 01:19:08,081
+You fought well, Atreides.
+
+668
+01:19:20,177 --> 01:19:26,433
+Feyd-Rautha!
+
+669
+01:19:26,975 --> 01:19:29,353
+Feyd-Rautha!
+
+670
+01:19:30,145 --> 01:19:31,522
+Impressive indeed.
+
+671
+01:19:31,688 --> 01:19:37,653
+Feyd-Rautha!
+
+672
+01:19:43,283 --> 01:19:45,577
+The slave wasn't drugged.
+
+673
+01:19:47,329 --> 01:19:49,248
+Did you try to kill me?
+
+674
+01:19:49,998 --> 01:19:54,294
+This morning you were a playboy,
+feared and envied,
+
+675
+01:19:54,461 --> 01:19:57,673
+but tonight you're a hero.
+
+676
+01:19:57,840 --> 01:19:58,841
+That's my gift to you.
+
+677
+01:19:59,424 --> 01:20:01,468
+I should drown you in that tub.
+
+678
+01:20:02,928 --> 01:20:04,429
+Don't be impatient.
+
+679
+01:20:05,264 --> 01:20:09,059
+I have another gift for you. A better one.
+
+680
+01:20:10,561 --> 01:20:12,354
+Arrakis.
+
+681
+01:20:16,108 --> 01:20:17,234
+What about Rabban?
+
+682
+01:20:17,401 --> 01:20:20,279
+He failed to protect spice production.
+
+683
+01:20:20,696 --> 01:20:23,115
+Rabban will be reassigned.
+
+684
+01:20:26,535 --> 01:20:28,161
+Tame Arrakis, Feyd.
+
+685
+01:20:29,371 --> 01:20:32,541
+Free the spice,
+and I'll make you Emperor.
+
+686
+01:20:45,262 --> 01:20:46,263
+Emperor?
+
+687
+01:20:49,349 --> 01:20:50,350
+How?
+
+688
+01:20:52,436 --> 01:20:55,355
+The Emperor helped me destroy the Atreides.
+
+689
+01:20:56,857 --> 01:21:00,819
+He lent his own army to the cause.
+A grave crime.
+
+690
+01:21:01,987 --> 01:21:03,572
+If this came to light,
+
+691
+01:21:03,739 --> 01:21:07,034
+the Great Houses would rise against him.
+
+692
+01:21:07,201 --> 01:21:08,202
+And then,
+
+693
+01:21:09,620 --> 01:21:11,997
+who will sit on the throne?
+
+694
+01:21:12,915 --> 01:21:15,959
+Feyd-Rautha Harkonnen.
+
+695
+01:21:56,375 --> 01:21:57,501
+You're following me.
+
+696
+01:21:59,044 --> 01:22:00,045
+Oh, am I?
+
+697
+01:22:02,047 --> 01:22:03,465
+Perhaps I'm lost.
+
+698
+01:22:05,551 --> 01:22:08,345
+Would you show me the way out of this maze,
+
+699
+01:22:08,512 --> 01:22:10,138
+my lord Na-Baron?
+
+700
+01:22:17,563 --> 01:22:19,481
+We've met before, haven't we?
+
+701
+01:22:23,068 --> 01:22:24,111
+I don't believe so.
+
+702
+01:22:25,195 --> 01:22:26,780
+I'm Lady Margot Fenring.
+
+703
+01:22:27,739 --> 01:22:29,950
+I'm here to honor your coming of age.
+
+704
+01:22:30,117 --> 01:22:32,119
+This section is off-limits.
+
+705
+01:22:32,911 --> 01:22:34,413
+How did you get past the guards?
+
+706
+01:22:34,746 --> 01:22:35,747
+The guards?
+
+707
+01:22:38,750 --> 01:22:40,419
+May I ask what you're doing here?
+
+708
+01:22:42,921 --> 01:22:46,216
+You're not attending your own celebrations.
+
+709
+01:22:57,436 --> 01:22:58,437
+You're Bene Gesserit.
+
+710
+01:22:59,521 --> 01:23:02,357
+<i>Why do you say that?</i>
+
+711
+01:23:02,524 --> 01:23:04,902
+Now I remember.
+
+712
+01:23:05,068 --> 01:23:07,654
+I dreamed about you last night.
+
+713
+01:23:07,821 --> 01:23:09,239
+<i>I hope it was pleasant.</i>
+
+714
+01:23:09,406 --> 01:23:10,741
+Don't mock me, woman.
+
+715
+01:23:10,908 --> 01:23:12,159
+<i>I wouldn't dream of it.</i>
+
+716
+01:23:14,786 --> 01:23:17,456
+I know your Bene Gesserit tricks.
+
+717
+01:23:17,623 --> 01:23:19,750
+<i>And what do you know of the Bene Gesserit?</i>
+
+718
+01:23:23,921 --> 01:23:24,755
+Tell me.
+
+719
+01:23:29,051 --> 01:23:30,135
+Is something wrong?
+
+720
+01:23:30,302 --> 01:23:32,346
+I don't recognize this place.
+
+721
+01:23:33,222 --> 01:23:34,681
+It's the guest wing.
+
+722
+01:23:37,684 --> 01:23:38,727
+Where are you going?
+
+723
+01:23:40,687 --> 01:23:41,688
+To my room.
+
+724
+01:24:09,383 --> 01:24:11,051
+Come...
+
+725
+01:24:11,218 --> 01:24:13,011
+to...
+
+726
+01:24:13,178 --> 01:24:14,596
+me.
+
+727
+01:24:17,683 --> 01:24:18,642
+Kneel.
+
+728
+01:24:32,948 --> 01:24:35,450
+Put your right hand in the box.
+
+729
+01:24:50,841 --> 01:24:54,303
+He's a sociopath. Very intelligent.
+
+730
+01:24:54,469 --> 01:24:56,221
+Determined. Cruel.
+
+731
+01:24:56,597 --> 01:24:58,390
+But driven by honor.
+
+732
+01:24:59,558 --> 01:25:00,809
+He craves being hurt.
+
+733
+01:25:01,768 --> 01:25:02,728
+He loves pain.
+
+734
+01:25:03,687 --> 01:25:04,980
+Can he be redeemed?
+
+735
+01:25:05,147 --> 01:25:06,356
+He can be controlled.
+
+736
+01:25:07,149 --> 01:25:08,609
+He's sexually vulnerable.
+
+737
+01:25:10,819 --> 01:25:11,653
+And?
+
+738
+01:25:13,280 --> 01:25:14,615
+We secured his bloodline.
+
+739
+01:25:16,450 --> 01:25:19,119
+A girl, as you requested.
+
+740
+01:25:20,370 --> 01:25:21,413
+Well done, Margot.
+
+741
+01:25:22,789 --> 01:25:25,417
+With all due respect,
+why didn't you test him yourself?
+
+742
+01:25:27,461 --> 01:25:29,046
+I'm a mother figure.
+
+743
+01:25:29,963 --> 01:25:33,383
+And given what happened
+between him and his own mother,
+
+744
+01:25:33,550 --> 01:25:35,636
+I assumed I wouldn't be very effective.
+
+745
+01:25:36,220 --> 01:25:37,804
+What happened between him and his mother?
+
+746
+01:25:38,514 --> 01:25:39,348
+He murdered her.
+
+747
+01:25:40,849 --> 01:25:43,685
+Desire and humiliation.
+
+748
+01:25:45,145 --> 01:25:46,605
+That's what drives him.
+
+749
+01:25:47,731 --> 01:25:50,150
+If Feyd-Rautha succeeds on Arrakis,
+
+750
+01:25:50,567 --> 01:25:52,819
+we'll know how to control him.
+
+751
+01:26:06,500 --> 01:26:09,086
+Hail Na-Baron Feyd-Rautha!
+
+752
+01:26:09,461 --> 01:26:11,630
+New planetary governor of Arrakis.
+
+753
+01:26:13,674 --> 01:26:16,093
+Rid me of that Fremen demon.
+
+754
+01:26:28,897 --> 01:26:34,611
+Feyd-Rautha!
+
+755
+01:26:35,112 --> 01:26:40,701
+Feyd-Rautha!
+
+756
+01:27:01,471 --> 01:27:05,267
+<i>Rid me of the idiots I blame.</i>
+
+757
+01:27:07,311 --> 01:27:10,355
+<i>My stillsuit is full of piss.</i>
+
+758
+01:27:11,857 --> 01:27:16,069
+<i>My hand covered in sand.</i>
+
+759
+01:27:17,821 --> 01:27:21,617
+<i>Save me from these morons.
+Another world.</i>
+
+760
+01:27:22,618 --> 01:27:23,952
+<i>Another land.</i>
+
+761
+01:27:24,119 --> 01:27:24,953
+We're here.
+
+762
+01:27:28,749 --> 01:27:30,083
+Is it juicy?
+
+763
+01:27:30,250 --> 01:27:31,877
+Very juicy.
+
+764
+01:27:34,546 --> 01:27:35,714
+It was a pleasure knowing you.
+
+765
+01:27:36,340 --> 01:27:37,174
+Oh, really?
+
+766
+01:27:37,799 --> 01:27:39,426
+Radar clear. Go ahead.
+
+767
+01:27:41,261 --> 01:27:42,262
+Time to cook.
+
+768
+01:28:02,241 --> 01:28:03,617
+Very juicy.
+
+769
+01:28:04,117 --> 01:28:05,077
+<i>I've got the meter reading...</i>
+
+770
+01:28:05,244 --> 01:28:06,954
+<i>Hey, the worms are on their way.</i>
+
+771
+01:28:07,120 --> 01:28:09,039
+<i>- Watch for erosion.
+- Prepare to dock.</i>
+
+772
+01:28:09,206 --> 01:28:10,624
+<i>It's going to be hot when we start.</i>
+
+773
+01:28:11,667 --> 01:28:12,751
+<i>All right, move!</i>
+
+774
+01:28:14,753 --> 01:28:16,588
+<i>- Release it!
+- Get them up!</i>
+
+775
+01:28:16,755 --> 01:28:17,923
+<i>Yeah, I'm coming.</i>
+
+776
+01:28:45,409 --> 01:28:46,743
+Wait!
+
+777
+01:29:00,757 --> 01:29:01,633
+Mine!
+
+778
+01:29:02,050 --> 01:29:03,093
+Move!
+
+779
+01:29:03,969 --> 01:29:04,928
+Come on!
+
+780
+01:29:07,973 --> 01:29:08,974
+East!
+
+781
+01:29:09,141 --> 01:29:10,309
+<i>Get clear!</i>
+
+782
+01:29:16,940 --> 01:29:17,941
+Let's get out of here.
+
+783
+01:29:18,775 --> 01:29:20,235
+<i>We're under attack!</i>
+
+784
+01:29:23,655 --> 01:29:25,365
+Don't run, fight!
+
+785
+01:29:27,242 --> 01:29:28,994
+<i>We've got serious Fremen trouble.</i>
+
+786
+01:29:31,121 --> 01:29:32,497
+Damn it.
+
+787
+01:29:42,257 --> 01:29:44,885
+<i>- Let's go now!
+- Shit!</i>
+
+788
+01:29:45,886 --> 01:29:46,887
+<i>Get out!</i>
+
+789
+01:29:48,263 --> 01:29:49,681
+<i>We have to go!</i>
+
+790
+01:29:49,848 --> 01:29:51,266
+<i>What the hell... Let's go!</i>
+
+791
+01:30:02,069 --> 01:30:03,737
+I recognized your footsteps,
+
+792
+01:30:04,780 --> 01:30:06,406
+old man.
+
+793
+01:30:31,849 --> 01:30:32,808
+It's you, pup.
+
+794
+01:30:33,600 --> 01:30:34,852
+It's you.
+
+795
+01:30:42,693 --> 01:30:45,070
+After the battle of Arrakeen,
+
+796
+01:30:45,237 --> 01:30:48,448
+I negotiated for the survivors
+to go home.
+
+797
+01:30:49,783 --> 01:30:50,993
+Thanks to them.
+
+798
+01:30:51,994 --> 01:30:53,370
+Why did you stay?
+
+799
+01:30:54,371 --> 01:30:56,290
+I wanted revenge.
+
+800
+01:30:57,875 --> 01:30:58,876
+Rabban's head?
+
+801
+01:31:02,796 --> 01:31:05,174
+Ever since <i>Muad'Dib</i> drove Rabban mad,
+
+802
+01:31:05,340 --> 01:31:09,303
+smuggling has been very profitable.
+
+803
+01:31:10,095 --> 01:31:11,889
+Gurney Halleck, smuggler.
+
+804
+01:31:14,057 --> 01:31:15,559
+Paul <i>Muad'Dib.</i>
+
+805
+01:31:16,518 --> 01:31:19,188
+I've heard many stories about <i>Muad'Dib.</i>
+
+806
+01:31:20,397 --> 01:31:22,316
+None of them good.
+
+807
+01:31:23,150 --> 01:31:24,902
+Do you see their fear?
+
+808
+01:31:26,236 --> 01:31:27,988
+When we have few resources...
+
+809
+01:31:30,657 --> 01:31:32,075
+fear is all we have.
+
+810
+01:31:49,927 --> 01:31:51,428
+How many men do you have?
+
+811
+01:31:51,595 --> 01:31:52,971
+- Two hundred.
+- Two hundred?
+
+812
+01:31:58,268 --> 01:32:01,230
+Do you know what you could achieve
+with two hundred men?
+
+813
+01:32:02,648 --> 01:32:03,565
+Incredible warriors.
+
+814
+01:32:04,274 --> 01:32:05,651
+Duncan said there were millions.
+
+815
+01:32:05,817 --> 01:32:07,444
+Yes, in the deep south.
+
+816
+01:32:07,611 --> 01:32:08,820
+What are you waiting for?
+
+817
+01:32:09,821 --> 01:32:13,075
+With thousands of them,
+you could control the whole planet.
+
+818
+01:32:13,242 --> 01:32:14,201
+It's your father's dream.
+
+819
+01:32:14,368 --> 01:32:15,911
+- What are you afraid of?
+- Hey...
+
+820
+01:32:18,413 --> 01:32:20,123
+They worship me, Gurney.
+
+821
+01:32:21,416 --> 01:32:22,668
+They were my friends.
+
+822
+01:32:24,336 --> 01:32:25,546
+Now they're followers.
+
+823
+01:32:25,712 --> 01:32:27,631
+<i>Muad'Dib,</i> the prophet.
+
+824
+01:32:27,798 --> 01:32:29,591
+What's wrong with that? Use it.
+
+825
+01:32:29,758 --> 01:32:30,634
+It's not that simple.
+
+826
+01:32:30,801 --> 01:32:33,720
+You have the power to avenge your father,
+and you're afraid to use it?
+
+827
+01:32:34,721 --> 01:32:36,890
+The spice opened my mind, Gurney.
+
+828
+01:32:37,808 --> 01:32:39,226
+Now I see the future.
+
+829
+01:32:41,228 --> 01:32:42,145
+If I go south,
+
+830
+01:32:42,312 --> 01:32:45,065
+all my visions end in horror.
+
+831
+01:32:45,232 --> 01:32:48,402
+Billions of bodies scattered
+across the galaxy.
+
+832
+01:32:48,569 --> 01:32:50,195
+And they all die because of me.
+
+833
+01:32:50,988 --> 01:32:52,197
+Because you lose control?
+
+834
+01:32:54,241 --> 01:32:55,993
+Because I gain it.
+
+835
+01:33:14,178 --> 01:33:16,138
+He's got a lot of water.
+
+836
+01:33:18,098 --> 01:33:19,057
+Chani.
+
+837
+01:33:19,224 --> 01:33:21,518
+What? Look at him. He's hopeless.
+
+838
+01:33:21,977 --> 01:33:22,978
+He's my family.
+
+839
+01:33:26,690 --> 01:33:27,524
+Seriously?
+
+840
+01:33:38,243 --> 01:33:40,913
+What do you think of the outsider?
+
+841
+01:33:42,289 --> 01:33:44,625
+I think he'll be trouble.
+
+842
+01:33:46,668 --> 01:33:49,129
+No, I trust <i>Usul.</i>
+
+843
+01:33:55,636 --> 01:33:58,013
+It doesn't take a prophet
+to know what will happen.
+
+844
+01:34:00,891 --> 01:34:02,267
+Your path leads to war.
+
+845
+01:34:04,102 --> 01:34:05,103
+And you know it.
+
+846
+01:34:07,564 --> 01:34:09,441
+Well, war is coming.
+
+847
+01:34:09,942 --> 01:34:13,570
+What will you do when you feel it
+breathing down your neck?
+
+848
+01:34:17,157 --> 01:34:19,451
+If you don't want to raise
+an army in the south,
+
+849
+01:34:19,618 --> 01:34:21,036
+you might still have another option.
+
+850
+01:34:24,581 --> 01:34:25,624
+Firepower,
+
+851
+01:34:27,292 --> 01:34:29,336
+which you don't have.
+
+852
+01:34:31,088 --> 01:34:32,089
+But here I am.
+
+853
+01:34:36,635 --> 01:34:39,012
+I know where your father hid
+your family's atomics.
+
+854
+01:34:44,560 --> 01:34:47,938
+Every House has an atomic arsenal.
+
+855
+01:34:48,772 --> 01:34:50,524
+I thought we'd lost ours.
+
+856
+01:34:52,901 --> 01:34:55,445
+It's huge, Chani. It could change everything.
+
+857
+01:35:00,826 --> 01:35:03,495
+I could aim the bombs at the spice fields.
+
+858
+01:35:05,956 --> 01:35:09,293
+He who can destroy a thing controls it.
+
+859
+01:35:10,878 --> 01:35:12,504
+You can control the spice but not us?
+
+860
+01:35:14,756 --> 01:35:16,633
+You promised me you didn't want power.
+
+861
+01:35:18,385 --> 01:35:20,429
+No matter what I do, you don't trust me.
+
+862
+01:35:20,596 --> 01:35:23,390
+Because you're an outsider. Like your friend.
+
+863
+01:35:25,559 --> 01:35:26,518
+I'm not an outsider.
+
+864
+01:35:34,902 --> 01:35:36,195
+Not to me.
+
+865
+01:35:36,361 --> 01:35:37,905
+But to the desert, you are.
+
+866
+01:35:38,864 --> 01:35:41,033
+My loyalty is to you.
+
+867
+01:35:41,825 --> 01:35:42,826
+To the Fremen.
+
+868
+01:35:42,993 --> 01:35:44,995
+I'm doing this for all of us.
+
+869
+01:35:46,371 --> 01:35:47,331
+Do you believe me?
+
+870
+01:35:55,923 --> 01:35:57,174
+I'll talk to Stilgar.
+
+871
+01:36:05,140 --> 01:36:06,141
+There.
+
+872
+01:36:10,395 --> 01:36:13,565
+It's in plain sight.
+
+873
+01:36:15,067 --> 01:36:15,901
+That wasn't very clever.
+
+874
+01:36:16,401 --> 01:36:17,819
+That's the idea.
+
+875
+01:36:17,986 --> 01:36:20,405
+No one would look there because it's obvious.
+
+876
+01:36:23,033 --> 01:36:24,535
+Not very clever.
+
+877
+01:36:25,035 --> 01:36:26,286
+Did you find it?
+
+878
+01:36:26,620 --> 01:36:28,705
+I wasn't looking for it.
+
+879
+01:36:28,872 --> 01:36:30,123
+How many warheads are there?
+
+880
+01:36:32,000 --> 01:36:34,002
+Enough to blow up the planet.
+
+881
+01:36:37,047 --> 01:36:39,007
+Figuratively speaking.
+
+882
+01:36:40,300 --> 01:36:41,468
+You know what I mean.
+
+883
+01:37:04,116 --> 01:37:06,076
+Only with your genetic inheritance.
+
+884
+01:37:45,949 --> 01:37:48,785
+It's your great-great-grandfather's legacy.
+
+885
+01:37:49,494 --> 01:37:53,207
+The original 92 atomic warheads
+of the Atreides family.
+
+886
+01:37:56,126 --> 01:37:59,379
+Now that's power.
+
+887
+01:38:06,220 --> 01:38:07,763
+Imperial Journal,
+
+888
+01:38:08,222 --> 01:38:10,390
+year 10191.
+
+889
+01:38:10,849 --> 01:38:11,892
+Eighth entry.
+
+890
+01:38:12,893 --> 01:38:15,771
+Reports rarely come
+from southern Arrakis.
+
+891
+01:38:16,730 --> 01:38:20,192
+<i>It's scorched, barren land,
+hidden by sandstorms</i>
+
+892
+01:38:20,359 --> 01:38:22,736
+<i>stretching two thousand kilometers
+across the equator.</i>
+
+893
+01:38:24,780 --> 01:38:26,949
+<i>Nothing can live there without faith.</i>
+
+894
+01:38:28,784 --> 01:38:33,580
+<i>That's why our Bene Gesserit missionaries
+have been so productive there.</i>
+
+895
+01:38:36,124 --> 01:38:39,044
+<i>Thanks to them, we receive reports
+of a mysterious figure</i>
+
+896
+01:38:39,211 --> 01:38:43,257
+<i>who has captured the imagination
+of the fundamentalist southern tribes.</i>
+
+897
+01:38:44,633 --> 01:38:47,386
+<i>A new Reverend Mother from the north</i>
+
+898
+01:38:48,095 --> 01:38:52,266
+<i>spreads word of the imminent arrival</i>
+<i>of the</i> Lisan al-Gaib,
+
+899
+01:38:52,432 --> 01:38:54,059
+<i>the Voice from the Outer World.</i>
+
+900
+01:38:55,477 --> 01:38:58,063
+<i>With religious fervor growing in the south</i>
+
+901
+01:38:58,814 --> 01:39:02,568
+<i>and</i> Muad'Dib <i>choking spice production
+in the north,</i>
+
+902
+01:39:02,734 --> 01:39:06,029
+<i>everything points to an escalation of war.</i>
+
+903
+01:39:13,287 --> 01:39:15,581
+One at a time,
+
+904
+01:39:16,290 --> 01:39:19,418
+or they'll fight to the death.
+
+905
+01:39:21,336 --> 01:39:22,921
+How old is it?
+
+906
+01:39:23,088 --> 01:39:24,131
+It's very young.
+
+907
+01:39:28,594 --> 01:39:30,971
+My daughter asks how it's done.
+
+908
+01:39:36,310 --> 01:39:37,144
+Be silent.
+
+909
+01:41:20,038 --> 01:41:23,000
+The Water of Life.
+
+910
+01:41:26,420 --> 01:41:27,504
+Listen carefully.
+
+911
+01:41:28,172 --> 01:41:31,842
+A man will visit your temple
+and may ask you to perform the rite.
+
+912
+01:41:32,551 --> 01:41:35,137
+Reverend Mother, that's forbidden.
+
+913
+01:41:36,096 --> 01:41:37,681
+Do you question the prophecy?
+
+914
+01:41:37,764 --> 01:41:39,933
+No man survives.
+
+915
+01:41:40,809 --> 01:41:42,769
+Let him try.
+
+916
+01:42:27,189 --> 01:42:28,190
+What the hell?
+
+917
+01:42:31,485 --> 01:42:32,819
+Chani!
+
+918
+01:42:39,243 --> 01:42:40,244
+Chani!
+
+919
+01:42:44,206 --> 01:42:45,207
+Chani.
+
+920
+01:42:55,717 --> 01:42:56,885
+Sietch Tabr.
+
+921
+01:43:21,159 --> 01:43:22,786
+Good old artillery.
+
+922
+01:43:23,912 --> 01:43:25,038
+You're a genius.
+
+923
+01:43:25,914 --> 01:43:28,542
+We're melting rocks over their heads.
+
+924
+01:43:28,709 --> 01:43:31,670
+I want to go down.
+Prepare my troops.
+
+925
+01:43:31,837 --> 01:43:34,381
+My lord, I recommend
+you stay inside. The...
+
+926
+01:43:35,174 --> 01:43:36,925
+Take his body to my quarters.
+
+927
+01:43:38,218 --> 01:43:40,345
+My beauties are hungry.
+
+928
+01:43:40,512 --> 01:43:41,763
+They weren't fed during the flight.
+
+929
+01:43:43,891 --> 01:43:46,101
+What are you doing here?
+
+930
+01:43:46,268 --> 01:43:47,394
+It's very early.
+
+931
+01:43:47,561 --> 01:43:49,354
+What are you doing here?
+
+932
+01:43:49,521 --> 01:43:51,231
+Kiss my feet, brother.
+
+933
+01:43:51,398 --> 01:43:52,399
+I'll gut you...
+
+934
+01:43:58,363 --> 01:44:01,033
+You humiliated our family.
+
+935
+01:44:02,117 --> 01:44:04,036
+You humiliated me.
+
+936
+01:44:04,870 --> 01:44:05,871
+Kiss them
+
+937
+01:44:07,164 --> 01:44:08,165
+or die.
+
+938
+01:44:18,383 --> 01:44:19,426
+Now we're even.
+
+939
+01:44:25,974 --> 01:44:28,477
+If you shame our family again,
+
+940
+01:44:29,645 --> 01:44:30,896
+it will be the last time.
+
+941
+01:45:01,552 --> 01:45:03,720
+They're all dead!
+
+942
+01:45:04,429 --> 01:45:06,139
+I lost them in the fire.
+
+943
+01:45:06,306 --> 01:45:08,100
+They didn't even fight on the ground,
+
+944
+01:45:08,433 --> 01:45:10,894
+like honorable warriors.
+
+945
+01:45:10,978 --> 01:45:13,397
+They attacked the entire north.
+
+946
+01:45:19,194 --> 01:45:22,114
+They're calling a war council in the south.
+
+947
+01:45:22,281 --> 01:45:24,700
+All leaders must attend.
+
+948
+01:45:25,534 --> 01:45:26,368
+<i>Muad'Dib,</i>
+
+949
+01:45:27,119 --> 01:45:28,245
+they're waiting for you.
+
+950
+01:45:43,010 --> 01:45:44,178
+<i>Usul,</i>
+
+951
+01:45:44,344 --> 01:45:45,345
+in the south,
+
+952
+01:45:46,180 --> 01:45:48,599
+only leaders have the right to speak.
+
+953
+01:45:49,933 --> 01:45:51,185
+You must take my place.
+
+954
+01:45:51,894 --> 01:45:52,811
+I can't do that.
+
+955
+01:45:53,187 --> 01:45:55,606
+Now would be a good time
+to cross blades with me.
+
+956
+01:45:55,772 --> 01:45:59,026
+I'm weak.
+Easy prey, <i>Muad'Dib.</i>
+
+957
+01:45:59,193 --> 01:46:00,527
+I'd rather cut off my hand.
+
+958
+01:46:00,694 --> 01:46:03,947
+We need the <i>Lisan al-Gaib</i>
+to lead our people.
+
+959
+01:46:04,281 --> 01:46:05,574
+You know how I feel about that.
+
+960
+01:46:05,741 --> 01:46:08,535
+I don't care what you believe. I believe.
+
+961
+01:46:22,758 --> 01:46:23,842
+I didn't see it coming.
+
+962
+01:46:25,928 --> 01:46:27,554
+The Harkonnens aren't done.
+
+963
+01:46:28,764 --> 01:46:30,182
+They only went back to reload.
+
+964
+01:46:31,016 --> 01:46:34,102
+We've set thumpers.
+We'll take everyone south.
+
+965
+01:46:34,269 --> 01:46:36,021
+I'll stay behind to cover your retreat.
+
+966
+01:46:36,188 --> 01:46:38,899
+- What are you talking about?
+- Chani, I can't go with you.
+
+967
+01:46:39,066 --> 01:46:39,900
+You know why.
+
+968
+01:46:40,567 --> 01:46:41,401
+I'll stay too.
+
+969
+01:46:41,527 --> 01:46:43,278
+- No one is staying with me.
+- Paul.
+
+970
+01:46:43,403 --> 01:46:45,447
+That's an order, Gurney Halleck. Go south!
+
+971
+01:46:45,614 --> 01:46:46,698
+Protect my mother.
+
+972
+01:46:49,284 --> 01:46:50,410
+- My lord.
+<i>- Muad'Dib.</i>
+
+973
+01:46:50,994 --> 01:46:53,121
+We can't leave without you.
+
+974
+01:46:53,413 --> 01:46:56,124
+I can't go south.
+
+975
+01:47:00,546 --> 01:47:02,256
+He's afraid of the fundamentalists.
+
+976
+01:47:03,757 --> 01:47:04,758
+And rightfully so.
+
+977
+01:47:18,397 --> 01:47:19,815
+<i>Do not resist.</i>
+
+978
+01:47:26,905 --> 01:47:28,323
+Talk to me, Jamis.
+
+979
+01:47:35,247 --> 01:47:37,124
+<i>Kwisatz Haderach.</i>
+
+980
+01:47:39,418 --> 01:47:41,753
+<i>You see only fragments.</i>
+
+981
+01:47:43,505 --> 01:47:47,176
+<i>You cannot see the future
+without seeing the past.</i>
+
+982
+01:47:49,761 --> 01:47:54,224
+<i>To unlock your mind,
+you must drink the Water of Life,</i>
+
+983
+01:47:54,391 --> 01:47:57,102
+<i>and you'll see everything.</i>
+
+984
+01:48:00,480 --> 01:48:03,775
+<i>A good hunter climbs to the highest dune
+before the hunt.</i>
+
+985
+01:48:05,736 --> 01:48:06,945
+<i>He has to see...</i>
+
+986
+01:48:08,906 --> 01:48:10,490
+<i>as far as his eyes can reach.</i>
+
+987
+01:48:15,746 --> 01:48:16,914
+You must see.
+
+988
+01:48:19,750 --> 01:48:21,793
+<i>You must drink the Water of Life.</i>
+
+989
+01:48:23,170 --> 01:48:24,796
+<i>Your mind will open...</i>
+
+990
+01:48:27,216 --> 01:48:28,550
+<i>and you will see.</i>
+
+991
+01:48:47,236 --> 01:48:49,154
+The world has made the choice for us.
+
+992
+01:48:54,284 --> 01:48:55,953
+If I go south, I could lose you.
+
+993
+01:48:56,119 --> 01:48:57,746
+You'll never lose me,
+
+994
+01:48:59,122 --> 01:49:00,332
+Paul Atreides.
+
+995
+01:49:02,167 --> 01:49:04,461
+Never, as long as you remain who you are.
+
+996
+01:49:12,135 --> 01:49:15,264
+I'll cross the storms with you. I'll go south.
+
+997
+01:49:16,849 --> 01:49:18,267
+I'll take your people to safety.
+
+998
+01:49:24,523 --> 01:49:27,109
+And then I'll do what must be done.
+
+999
+01:49:51,341 --> 01:49:52,467
+Where?
+
+1000
+01:49:52,634 --> 01:49:54,428
+A spy. He fell behind.
+
+1001
+01:49:55,137 --> 01:49:56,555
+No sign of the others.
+
+1002
+01:49:56,722 --> 01:49:59,558
+They went south
+to hide in the storms.
+
+1003
+01:50:04,438 --> 01:50:05,981
+Send this message to the Baron.
+
+1004
+01:50:06,148 --> 01:50:08,275
+The north has been liberated and is secure.
+
+1005
+01:50:08,442 --> 01:50:10,861
+Harvest spice to your heart's content.
+
+1006
+01:50:11,028 --> 01:50:12,321
+Yes, Na-Baron.
+
+1007
+01:50:27,127 --> 01:50:30,464
+You killed nine of my men
+with a single blade.
+
+1008
+01:50:32,049 --> 01:50:33,759
+He won't talk.
+
+1009
+01:50:33,926 --> 01:50:35,719
+Tell him that's fine.
+
+1010
+01:50:35,886 --> 01:50:38,096
+I already know everything I need to know.
+
+1011
+01:50:46,230 --> 01:50:47,898
+All that's left is pleasure.
+
+1012
+01:51:55,549 --> 01:51:58,177
+You cannot be here, stranger.
+
+1013
+01:51:58,844 --> 01:52:00,888
+Leave or die.
+
+1014
+01:52:02,472 --> 01:52:05,184
+He should be welcomed.
+
+1015
+01:52:08,896 --> 01:52:12,941
+If you drink it, you will die.
+
+1016
+01:52:13,817 --> 01:52:17,905
+If you drink it, you will see.
+
+1017
+01:52:53,148 --> 01:52:56,944
+<i>Now that you can see our past...</i>
+
+1018
+01:52:57,110 --> 01:53:00,489
+<i>See our past...</i>
+
+1019
+01:53:00,656 --> 01:53:03,033
+<i>...you can see your future.</i>
+
+1020
+01:53:03,200 --> 01:53:06,453
+<i>See your future.</i>
+
+1021
+01:53:24,721 --> 01:53:27,724
+<i>My brother, my dear brother,</i>
+
+1022
+01:53:28,600 --> 01:53:31,186
+<i>you're not ready for what's coming.</i>
+
+1023
+01:53:33,063 --> 01:53:36,567
+<i>Now you'll know the truth
+about our family.</i>
+
+1024
+01:53:36,733 --> 01:53:40,237
+<i>And it will hurt you to your very soul.</i>
+
+1025
+01:53:41,697 --> 01:53:42,739
+Paul...
+
+1026
+01:53:43,740 --> 01:53:45,409
+<i>Don't worry,</i>
+
+1027
+01:53:45,576 --> 01:53:46,702
+<i>I'm with you.</i>
+
+1028
+01:53:48,161 --> 01:53:49,538
+I love you.
+
+1029
+01:53:53,917 --> 01:53:55,544
+Who knows about this?
+
+1030
+01:53:55,711 --> 01:53:57,004
+Only you, Reverend Mother.
+
+1031
+01:53:57,171 --> 01:53:58,130
+Good.
+
+1032
+01:53:58,630 --> 01:53:59,882
+Where are the others?
+
+1033
+01:54:00,132 --> 01:54:01,967
+They just arrived from the north.
+
+1034
+01:54:02,718 --> 01:54:04,011
+Find them.
+
+1035
+01:54:33,498 --> 01:54:35,751
+Paul? Paul.
+
+1036
+01:54:38,629 --> 01:54:39,713
+I'm here.
+
+1037
+01:54:44,718 --> 01:54:45,928
+What happened?
+
+1038
+01:54:47,429 --> 01:54:49,056
+What happened?
+
+1039
+01:54:59,316 --> 01:55:00,317
+He's dead.
+
+1040
+01:55:00,484 --> 01:55:04,363
+His vital signs are too low to detect.
+But he's alive.
+
+1041
+01:55:05,197 --> 01:55:06,198
+What did you do to him?
+
+1042
+01:55:07,866 --> 01:55:10,244
+No, rather... Why did you do it?
+
+1043
+01:55:10,410 --> 01:55:11,495
+Why did you do it?
+
+1044
+01:55:11,578 --> 01:55:13,622
+Because he is the Chosen One.
+
+1045
+01:55:14,581 --> 01:55:17,000
+The <i>Lisan al-Gaib</i> must find his way
+
+1046
+01:55:17,084 --> 01:55:19,127
+to where no other man has gone.
+
+1047
+01:55:19,336 --> 01:55:20,170
+You're insane!
+
+1048
+01:55:20,504 --> 01:55:23,757
+Chani, his body is fighting the poison
+and he needs your help.
+
+1049
+01:55:23,924 --> 01:55:24,967
+Help him yourself.
+
+1050
+01:55:26,552 --> 01:55:27,761
+You did this to him.
+
+1051
+01:55:27,886 --> 01:55:30,264
+You did this to your own son.
+Help him yourself.
+
+1052
+01:55:30,430 --> 01:55:31,348
+Heal him yourself.
+
+1053
+01:55:31,515 --> 01:55:35,686
+Chani, you may not believe in the prophecy,
+but you're a part of it.
+
+1054
+01:55:35,853 --> 01:55:37,479
+You are the poison.
+
+1055
+01:55:37,646 --> 01:55:39,106
+You and your lies.
+
+1056
+01:55:39,273 --> 01:55:40,858
+- Why did you do this to him?
+- Do it.
+
+1057
+01:55:51,660 --> 01:55:54,329
+He will return from the dead
+
+1058
+01:55:54,413 --> 01:55:57,165
+with tears from the Desert Spring.
+
+1059
+01:56:00,335 --> 01:56:02,754
+Give me a drop of the Water of Life.
+
+1060
+01:56:03,589 --> 01:56:05,132
+As it is written.
+
+1061
+01:56:06,008 --> 01:56:07,384
+Tears of the Desert Spring.
+
+1062
+01:56:31,909 --> 01:56:35,078
+Kwisatz Haderach,
+
+1063
+01:56:35,245 --> 01:56:36,955
+<i>awaken.</i>
+
+1064
+01:56:37,122 --> 01:56:38,957
+<i>Rise.</i>
+
+1065
+01:56:48,800 --> 01:56:49,968
+<i>Usul,</i> I'm here.
+
+1066
+01:56:59,895 --> 01:57:01,313
+Are you all right?
+
+1067
+01:57:01,480 --> 01:57:02,481
+Yes.
+
+1068
+01:57:11,782 --> 01:57:12,699
+Are you sure?
+
+1069
+01:57:16,954 --> 01:57:18,664
+Thanks to you.
+
+1070
+01:58:04,001 --> 01:58:05,711
+I'm sorry about Chani.
+
+1071
+01:58:07,254 --> 01:58:11,091
+She'll understand. I've seen it.
+
+1072
+01:58:12,801 --> 01:58:13,802
+Can you see?
+
+1073
+01:58:14,761 --> 01:58:17,347
+The visions are clear now.
+
+1074
+01:58:19,308 --> 01:58:21,685
+I see possible futures.
+
+1075
+01:58:21,852 --> 01:58:23,061
+All at once.
+
+1076
+01:58:24,062 --> 01:58:26,315
+Our enemies are everywhere.
+
+1077
+01:58:27,566 --> 01:58:29,693
+And in many futures, they succeed.
+
+1078
+01:58:31,028 --> 01:58:32,487
+But I see a way out.
+
+1079
+01:58:34,114 --> 01:58:36,825
+A very difficult one.
+
+1080
+01:58:46,668 --> 01:58:48,295
+I saw our bloodline, Mother.
+
+1081
+01:58:49,755 --> 01:58:51,173
+Written in time.
+
+1082
+01:59:03,936 --> 01:59:07,147
+<i>You're Baron Vladimir Harkonnen's daughter.</i>
+
+1083
+01:59:09,441 --> 01:59:10,734
+Did my father know?
+
+1084
+01:59:16,949 --> 01:59:20,118
+I found out when I drank the worm poison.
+
+1085
+01:59:28,001 --> 01:59:29,545
+We're Harkonnens.
+
+1086
+01:59:33,590 --> 01:59:35,759
+That's how we'll survive.
+
+1087
+01:59:37,469 --> 01:59:38,846
+By being Harkonnens.
+
+1088
+02:01:15,984 --> 02:01:16,985
+We need to talk.
+
+1089
+02:01:19,071 --> 02:01:21,365
+Stilgar, you can stop this.
+
+1090
+02:01:21,532 --> 02:01:23,408
+Do you hear me? You have the power to stop it.
+
+1091
+02:01:23,575 --> 02:01:26,537
+Northerner! You have no right
+to speak in the circle.
+
+1092
+02:01:27,204 --> 02:01:28,497
+If you want to speak, you know what to do.
+
+1093
+02:01:28,664 --> 02:01:29,540
+Stilgar, please.
+
+1094
+02:01:30,958 --> 02:01:32,042
+For the sake of Arrakis.
+
+1095
+02:01:45,138 --> 02:01:48,475
+This prophecy enslaves us!
+It's how they control us!
+
+1096
+02:01:50,102 --> 02:01:51,395
+You'll get yourself into trouble.
+
+1097
+02:01:51,562 --> 02:01:53,063
+This is none of your concern.
+
+1098
+02:01:53,230 --> 02:01:57,150
+Rabban Harkonnen killed my family.
+He gave me this scar to remember it by.
+
+1099
+02:01:57,317 --> 02:01:59,069
+All of this concerns me.
+
+1100
+02:02:44,990 --> 02:02:45,824
+<i>Mahdi.</i>
+
+1101
+02:02:46,366 --> 02:02:48,410
+Only tribal leaders may speak.
+
+1102
+02:02:48,744 --> 02:02:52,039
+If you wish to have a voice,
+you must take his place
+
+1103
+02:02:52,372 --> 02:02:56,043
+by defeating him and returning his water
+to the well.
+
+1104
+02:02:56,210 --> 02:02:59,546
+Do you think I'm foolish enough
+to deprive myself of my best warriors?
+
+1105
+02:03:00,547 --> 02:03:03,509
+Do you break your knife before battle?
+
+1106
+02:03:03,967 --> 02:03:05,219
+Take my life, <i>Usul.</i>
+
+1107
+02:03:06,595 --> 02:03:08,096
+It's the only way.
+
+1108
+02:03:08,472 --> 02:03:09,515
+I point the way!
+
+1109
+02:03:12,559 --> 02:03:13,727
+Be patient.
+
+1110
+02:03:13,977 --> 02:03:17,064
+There's no one in this room
+
+1111
+02:03:17,439 --> 02:03:20,692
+who can stand against me.
+
+1112
+02:03:32,746 --> 02:03:36,542
+Your mothers warned you
+of my coming.
+
+1113
+02:03:37,292 --> 02:03:39,419
+They feared the moment.
+
+1114
+02:03:49,471 --> 02:03:51,431
+You think you have a chance.
+
+1115
+02:03:54,017 --> 02:03:56,937
+But you're afraid.
+
+1116
+02:03:57,020 --> 02:03:59,481
+What if I am the Chosen One?
+
+1117
+02:03:59,857 --> 02:04:04,111
+This could be the moment
+you've prayed for all your lives.
+
+1118
+02:04:07,573 --> 02:04:09,825
+Right now you're praying
+
+1119
+02:04:10,033 --> 02:04:11,660
+to your grandmother,
+
+1120
+02:04:11,910 --> 02:04:15,747
+who died nine moons ago.
+
+1121
+02:04:18,083 --> 02:04:19,459
+She lost an eye.
+
+1122
+02:04:19,793 --> 02:04:23,589
+A rock smashed her face
+crossing the storm belt.
+
+1123
+02:04:24,381 --> 02:04:27,092
+She was twelve when it happened.
+
+1124
+02:04:27,259 --> 02:04:32,014
+Back then,
+this world had a Fremen name.
+
+1125
+02:04:35,559 --> 02:04:36,643
+Dune.
+
+1126
+02:04:37,352 --> 02:04:38,228
+<i>Lisan al-Gaib!</i>
+
+1127
+02:04:38,395 --> 02:04:41,023
+<i>Lisan al-Gaib!</i>
+
+1128
+02:04:41,190 --> 02:04:42,274
+<i>Mahdi.</i>
+
+1129
+02:04:42,441 --> 02:04:43,775
+<i>Lisan al-Gaib!</i>
+
+1130
+02:04:47,529 --> 02:04:49,698
+In your nightmares,
+
+1131
+02:04:49,865 --> 02:04:51,825
+you give water to the dead
+
+1132
+02:04:51,950 --> 02:04:54,745
+and it brings joy to your heart.
+
+1133
+02:04:55,120 --> 02:04:56,914
+<i>- Muad'Dib.
+- Muad'Dib.</i>
+
+1134
+02:05:01,960 --> 02:05:02,878
+<i>Mahdi,</i>
+
+1135
+02:05:04,129 --> 02:05:06,673
+what do you see in our future?
+
+1136
+02:05:07,716 --> 02:05:10,093
+A Green Paradise.
+
+1137
+02:05:12,012 --> 02:05:13,847
+<i>Lisan al-Gaib,</i>
+
+1138
+02:05:14,056 --> 02:05:16,558
+show us the Way!
+
+1139
+02:05:22,397 --> 02:05:24,483
+This is my father's ducal signet.
+
+1140
+02:05:34,868 --> 02:05:38,997
+I am Paul <i>Muad'Dib</i> Atreides,
+Duke of Arrakis.
+
+1141
+02:05:40,249 --> 02:05:42,459
+With the Hand of God as my witness,
+
+1142
+02:05:42,960 --> 02:05:45,420
+I am the Voice from the Outer World.
+
+1143
+02:05:45,504 --> 02:05:46,922
+I will lead you
+
+1144
+02:05:47,297 --> 02:05:48,757
+to paradise!
+
+1145
+02:05:49,508 --> 02:05:51,051
+<i>Lisan al-Gaib!</i>
+
+1146
+02:05:51,218 --> 02:05:55,180
+<i>Lisan al-Gaib!</i>
+
+1147
+02:06:47,900 --> 02:06:50,235
+Paul Atreides is still alive.
+
+1148
+02:06:52,029 --> 02:06:53,655
+And he's challenged my father.
+
+1149
+02:06:55,032 --> 02:06:56,575
+You've never been to Arrakis.
+
+1150
+02:06:58,327 --> 02:07:00,120
+It's breathtaking. You'll see.
+
+1151
+02:07:00,287 --> 02:07:01,663
+Was all this on your advice?
+
+1152
+02:07:01,830 --> 02:07:02,831
+What?
+
+1153
+02:07:03,916 --> 02:07:06,835
+Did you advise my father
+to exterminate the Atreides?
+
+1154
+02:07:07,002 --> 02:07:09,546
+Of course.
+Why else would it have happened?
+
+1155
+02:07:10,506 --> 02:07:12,633
+You tried to sacrifice an entire bloodline.
+
+1156
+02:07:12,799 --> 02:07:14,885
+And I was right to do so.
+
+1157
+02:07:15,052 --> 02:07:20,432
+The <i>Kwisatz Haderach</i> is a form of power
+our world has never seen.
+
+1158
+02:07:20,849 --> 02:07:22,976
+Supreme power.
+
+1159
+02:07:23,393 --> 02:07:26,813
+For ninety generations
+we watched over House Atreides.
+
+1160
+02:07:26,980 --> 02:07:30,025
+They were promising, but were becoming
+dangerously defiant.
+
+1161
+02:07:30,192 --> 02:07:32,402
+It was imperative to end their bloodline.
+
+1162
+02:07:33,695 --> 02:07:35,948
+That's why we set several bloodlines
+in motion.
+
+1163
+02:07:36,114 --> 02:07:37,074
+Several candidates.
+
+1164
+02:07:37,407 --> 02:07:38,659
+But it backfired.
+
+1165
+02:07:38,825 --> 02:07:40,327
+Paul is alive.
+
+1166
+02:07:40,494 --> 02:07:42,246
+And if he defeats Feyd-Rautha, my father...
+
+1167
+02:07:42,412 --> 02:07:44,540
+Your father will lose the throne
+no matter who wins.
+
+1168
+02:07:46,708 --> 02:07:49,503
+But there is a way
+for your family to retain power
+
+1169
+02:07:49,670 --> 02:07:53,006
+and, through you,
+for our oversight to continue.
+
+1170
+02:07:54,174 --> 02:07:55,926
+One way.
+
+1171
+02:07:56,677 --> 02:07:57,761
+Are you ready?
+
+1172
+02:07:59,054 --> 02:08:01,598
+You've prepared me my whole life,
+Reverend Mother.
+
+1173
+02:08:04,309 --> 02:08:06,019
+Will you go north with the others?
+
+1174
+02:08:06,603 --> 02:08:08,188
+I'm Fedaykin.
+
+1175
+02:08:08,355 --> 02:08:10,566
+I follow my leaders.
+If the fight goes north, I go north.
+
+1176
+02:08:11,483 --> 02:08:12,609
+Paul had no choice, Chani.
+
+1177
+02:08:12,776 --> 02:08:14,111
+I won't fight for him.
+
+1178
+02:08:15,237 --> 02:08:16,530
+I'll fight for my people.
+
+1179
+02:08:20,534 --> 02:08:22,202
+I came to wish you luck.
+
+1180
+02:08:23,620 --> 02:08:24,746
+I'd wish you the same...
+
+1181
+02:08:27,040 --> 02:08:28,584
+but you've already won your battle.
+
+1182
+02:08:51,899 --> 02:08:53,275
+He took the bait.
+
+1183
+02:08:59,907 --> 02:09:01,867
+The Emperor is most accommodating.
+
+1184
+02:09:03,035 --> 02:09:04,620
+He arrived just in time.
+
+1185
+02:09:05,662 --> 02:09:07,456
+Just as you foresaw, <i>Muad'Dib.</i>
+
+1186
+02:09:09,625 --> 02:09:11,418
+That's one huge great-grandmother of a storm.
+
+1187
+02:09:38,153 --> 02:09:39,154
+What's he doing here?
+
+1188
+02:09:40,072 --> 02:09:41,907
+I have spice production under control.
+
+1189
+02:09:45,536 --> 02:09:46,537
+What do we do?
+
+1190
+02:09:48,080 --> 02:09:50,749
+Send messages to the Great Houses.
+
+1191
+02:09:50,916 --> 02:09:53,919
+Tell them Arrakis is under Sardaukar attack.
+
+1192
+02:09:55,212 --> 02:09:57,756
+Tell them their future is at stake.
+
+1193
+02:10:22,322 --> 02:10:24,533
+He brought his entire army.
+
+1194
+02:10:25,075 --> 02:10:26,785
+When the storm reaches this ridge,
+
+1195
+02:10:27,661 --> 02:10:29,872
+Gurney will clear a path for you, Stilgar,
+
+1196
+02:10:30,038 --> 02:10:32,541
+so you can enter the basin from the west
+
+1197
+02:10:32,708 --> 02:10:34,835
+and distract their defense systems.
+
+1198
+02:10:35,335 --> 02:10:38,088
+Chani, I want you and your Fedaykin
+to attack from the east,
+
+1199
+02:10:39,006 --> 02:10:40,966
+inside the basin.
+
+1200
+02:10:41,133 --> 02:10:43,218
+I'll attack from the north, head-on,
+
+1201
+02:10:43,552 --> 02:10:45,429
+with the fundamentalist troops.
+
+1202
+02:10:45,596 --> 02:10:48,098
+And I'll serve Arrakeen for dessert.
+
+1203
+02:10:48,265 --> 02:10:50,893
+Remember, I need the Emperor alive.
+
+1204
+02:10:51,310 --> 02:10:53,896
+Long live the fighters!
+
+1205
+02:12:00,254 --> 02:12:01,171
+Baron,
+
+1206
+02:12:02,381 --> 02:12:05,843
+do you know who this <i>Muad'Dib</i> might be?
+
+1207
+02:12:07,219 --> 02:12:09,221
+Some fanatic, Your Majesty.
+
+1208
+02:12:09,388 --> 02:12:11,390
+- That's all we know.
+- More.
+
+1209
+02:12:11,557 --> 02:12:13,308
+- Give me more.
+- He's a madman.
+
+1210
+02:12:13,725 --> 02:12:15,060
+- A madman?
+- Like all Fremen.
+
+1211
+02:12:17,980 --> 02:12:19,773
+That's all you know?
+
+1212
+02:12:19,940 --> 02:12:21,191
+Really?
+
+1213
+02:12:21,984 --> 02:12:23,360
+<i>Muad'Dib</i> is dead.
+
+1214
+02:12:26,071 --> 02:12:30,367
+Or he's hiding in the southern storms,
+which amounts to the same thing.
+
+1215
+02:12:30,534 --> 02:12:31,451
+They're telling the truth.
+
+1216
+02:12:31,618 --> 02:12:32,870
+Your Majesty,
+
+1217
+02:12:33,036 --> 02:12:36,248
+the sandstorm is threatening
+the integrity of our shields.
+
+1218
+02:12:37,165 --> 02:12:38,917
+We recommend returning to orbit.
+
+1219
+02:12:39,084 --> 02:12:41,086
+The mountains will protect us
+from the worst of it,
+
+1220
+02:12:42,337 --> 02:12:43,338
+Your Majesty.
+
+1221
+02:12:45,174 --> 02:12:49,136
+Baron, did you bother to investigate
+
+1222
+02:12:49,303 --> 02:12:52,014
+the southern regions of Arrakis?
+
+1223
+02:12:52,848 --> 02:12:57,060
+The whole region is uninhabitable.
+It's common knowledge, Your Majesty.
+
+1224
+02:12:58,187 --> 02:13:01,106
+Your "uninhabitable south"
+
+1225
+02:13:02,482 --> 02:13:04,776
+shows evidence of human activity.
+
+1226
+02:13:05,527 --> 02:13:07,112
+I wasn't aware.
+
+1227
+02:13:07,946 --> 02:13:09,865
+I swear I knew nothing about it.
+
+1228
+02:13:15,329 --> 02:13:16,788
+<i>Muad'Dib</i> is alive.
+
+1229
+02:13:18,081 --> 02:13:19,416
+I must find him.
+
+1230
+02:14:34,408 --> 02:14:36,952
+Long live the fighters!
+
+1231
+02:14:39,830 --> 02:14:41,123
+Fire!
+
+1232
+02:15:21,288 --> 02:15:22,122
+Sardaukar!
+
+1233
+02:15:22,289 --> 02:15:23,457
+On guard!
+
+1234
+02:19:37,503 --> 02:19:38,337
+Sardaukar!
+
+1235
+02:20:43,819 --> 02:20:45,195
+Grandfather.
+
+1236
+02:21:07,301 --> 02:21:08,760
+You die like an animal.
+
+1237
+02:21:40,000 --> 02:21:41,668
+<i>Muad'Dib.</i>
+
+1238
+02:21:42,711 --> 02:21:45,047
+Bring the prisoners to the residence.
+
+1239
+02:21:45,881 --> 02:21:48,050
+Kill the Sardaukar.
+
+1240
+02:21:50,177 --> 02:21:52,679
+Give the Baron's body to the desert.
+
+1241
+02:22:02,314 --> 02:22:03,357
+<i>Muad'Dib!</i>
+
+1242
+02:22:03,524 --> 02:22:08,278
+<i>Muad'Dib!</i>
+
+1243
+02:23:10,591 --> 02:23:11,717
+Rabban!
+
+1244
+02:23:22,978 --> 02:23:24,730
+Look who's back from the dead.
+
+1245
+02:23:38,952 --> 02:23:42,789
+For my Duke and my friends.
+
+1246
+02:24:48,230 --> 02:24:49,147
+Warships.
+
+1247
+02:24:51,567 --> 02:24:52,568
+The Great Houses.
+
+1248
+02:24:54,152 --> 02:24:56,697
+Gurney, it's time. Bring the prisoners.
+
+1249
+02:24:56,864 --> 02:24:57,865
+My lord.
+
+1250
+02:25:23,974 --> 02:25:25,267
+This isn't over.
+
+1251
+02:25:31,190 --> 02:25:32,357
+I want you to know...
+
+1252
+02:25:35,485 --> 02:25:37,529
+that I'll love you until my last breath.
+
+1253
+02:25:49,791 --> 02:25:52,794
+An armada is assembled in orbit.
+
+1254
+02:25:55,631 --> 02:25:58,217
+You're facing a full-scale invasion,
+Fremen.
+
+1255
+02:25:59,301 --> 02:26:02,804
+How can you be so sure
+the Great Houses are coming for me?
+
+1256
+02:26:08,393 --> 02:26:11,772
+Perhaps they'd like to hear
+my side of the story, don't you think?
+
+1257
+02:26:12,814 --> 02:26:17,486
+I am Paul Atreides,
+son of Leto Atreides, Duke of Arrakis.
+
+1258
+02:26:19,071 --> 02:26:20,489
+- Gurney.
+- My lord.
+
+1259
+02:26:20,656 --> 02:26:22,491
+Send a warning to all the ships.
+
+1260
+02:26:22,658 --> 02:26:24,284
+If the Great Houses attack,
+
+1261
+02:26:24,368 --> 02:26:27,079
+our atomics will destroy the spice fields.
+
+1262
+02:26:28,539 --> 02:26:29,915
+Have you lost your mind?
+
+1263
+02:26:30,082 --> 02:26:31,208
+He can't be serious.
+
+1264
+02:26:31,625 --> 02:26:33,168
+Think carefully about what you're doing,
+Paul Atreides.
+
+1265
+02:26:33,335 --> 02:26:34,419
+Silence!
+
+1266
+02:26:38,257 --> 02:26:39,216
+Abomination.
+
+1267
+02:26:43,470 --> 02:26:44,721
+Message sent, my lord.
+
+1268
+02:26:46,932 --> 02:26:49,268
+As a servant of the Empire,
+
+1269
+02:26:49,434 --> 02:26:50,686
+you will bow at my feet.
+
+1270
+02:26:50,853 --> 02:26:52,020
+Your feet?
+
+1271
+02:26:52,771 --> 02:26:54,898
+You'll be lucky to keep your head.
+
+1272
+02:26:57,568 --> 02:26:59,653
+I will take your daughter's hand.
+
+1273
+02:27:01,613 --> 02:27:03,699
+She will remain safe.
+
+1274
+02:27:03,866 --> 02:27:06,285
+And we will rule the Empire together.
+
+1275
+02:27:15,919 --> 02:27:16,753
+But you...
+
+1276
+02:27:20,090 --> 02:27:22,426
+must answer for my father.
+
+1277
+02:27:29,308 --> 02:27:30,517
+Do you know why...
+
+1278
+02:27:32,227 --> 02:27:33,353
+I killed him?
+
+1279
+02:27:34,354 --> 02:27:38,400
+Because he was a man who believed
+in the rules of the heart.
+
+1280
+02:27:39,735 --> 02:27:41,695
+But the heart is not meant to rule.
+
+1281
+02:27:43,155 --> 02:27:44,823
+In other words...
+
+1282
+02:27:46,700 --> 02:27:47,701
+your father
+
+1283
+02:27:48,869 --> 02:27:50,412
+was a weak man.
+
+1284
+02:27:59,338 --> 02:28:01,006
+Fight
+
+1285
+02:28:01,173 --> 02:28:02,508
+or choose your champion.
+
+1286
+02:28:05,177 --> 02:28:06,970
+I'm here, Atreides.
+
+1287
+02:28:09,431 --> 02:28:10,557
+I need a blade.
+
+1288
+02:28:10,933 --> 02:28:12,309
+Take mine.
+
+1289
+02:28:24,363 --> 02:28:27,157
+Don't dirty your hands with this animal.
+
+1290
+02:28:27,324 --> 02:28:28,450
+Let me deal with him.
+
+1291
+02:28:28,617 --> 02:28:30,452
+The burden is mine, Gurney.
+
+1292
+02:28:49,012 --> 02:28:51,223
+Why is he taking such risks?
+
+1293
+02:28:51,390 --> 02:28:54,476
+<i>Muad'Dib</i> points the way.
+
+1294
+02:29:17,666 --> 02:29:19,209
+A pleasure to finally meet you,
+
+1295
+02:29:20,294 --> 02:29:21,128
+cousin.
+
+1296
+02:29:22,296 --> 02:29:23,297
+Cousin?
+
+1297
+02:29:24,381 --> 02:29:25,382
+Really?
+
+1298
+02:29:27,176 --> 02:29:28,010
+Well...
+
+1299
+02:29:30,012 --> 02:29:32,681
+you won't be the first relative
+I've killed.
+
+1300
+02:29:34,975 --> 02:29:37,853
+May thy knife chip and shatter.
+
+1301
+02:29:43,150 --> 02:29:45,402
+May thy knife chip and shatter.
+
+1302
+02:30:36,119 --> 02:30:37,037
+Is she your favorite?
+
+1303
+02:30:53,971 --> 02:30:55,764
+Is there any special treatment
+
+1304
+02:30:56,640 --> 02:30:58,100
+for the favorite?
+
+1305
+02:32:24,061 --> 02:32:26,104
+You fought well, Atreides.
+
+1306
+02:32:33,779 --> 02:32:35,322
+<i>- Lisan al-Gaib.
+- Lisan al-Gaib.</i>
+
+1307
+02:32:35,489 --> 02:32:40,160
+<i>Lisan al-Gaib!</i>
+
+1308
+02:33:30,127 --> 02:33:31,753
+<i>You should have believed.</i>
+
+1309
+02:33:32,921 --> 02:33:34,590
+<i>You chose the wrong side.</i>
+
+1310
+02:33:35,674 --> 02:33:36,675
+<i>Side?</i>
+
+1311
+02:33:37,509 --> 02:33:39,094
+<i>You of all people should know</i>
+
+1312
+02:33:40,596 --> 02:33:42,264
+<i>there are no sides,</i>
+
+1313
+02:33:43,599 --> 02:33:45,559
+<i>Reverend Mother.</i>
+
+1314
+02:34:04,286 --> 02:34:05,537
+The life debt is paid.
+
+1315
+02:34:05,704 --> 02:34:07,998
+Spare my father
+and I will willingly be your wife.
+
+1316
+02:34:08,165 --> 02:34:09,458
+The throne will be yours.
+
+1317
+02:35:42,009 --> 02:35:45,429
+My lord, the Great Houses have responded.
+
+1318
+02:35:45,596 --> 02:35:47,639
+They refuse to acknowledge your ascension.
+
+1319
+02:35:49,183 --> 02:35:52,352
+We await your orders, <i>Lisan al-Gaib.</i>
+
+1320
+02:36:01,445 --> 02:36:03,530
+- Lead them to Paradise.
+<i>- Lisan al-Gaib!</i>
+
+1321
+02:36:03,697 --> 02:36:08,702
+<i>Lisan al-Gaib!</i>
+
+1322
+02:36:20,088 --> 02:36:22,090
+<i>Lisan al-Gaib!</i>
+
+1323
+02:36:22,257 --> 02:36:26,887
+<i>Lisan al-Gaib!</i>
+
+1324
+02:36:34,603 --> 02:36:36,021
+<i>What's happening, Mother?</i>
+
+1325
+02:36:38,190 --> 02:36:40,651
+Your brother is attacking the Great Houses.
+
+1326
+02:36:44,196 --> 02:36:46,406
+The holy war begins.
+
+1327
+02:45:39,648 --> 02:45:41,650
+Subtitles: Valeria Bortoni Padilla
