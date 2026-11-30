@@ -1,0 +1,5442 @@
+﻿1
+00:01:05,065 --> 00:01:09,319
+CIUDAD DE NUEVA YORK
+
+2
+00:01:14,491 --> 00:01:15,909
+El futuro.
+
+3
+00:01:16,576 --> 00:01:19,662
+Un mundo oscuro, desolado.
+
+4
+00:01:25,835 --> 00:01:31,257
+Un mundo de guerras,
+sufrimiento, pérdidas...
+
+5
+00:01:31,341 --> 00:01:33,343
+...para ambas partes.
+
+6
+00:01:34,469 --> 00:01:38,848
+Los mutantes y los humanos
+que se atrevieron a ayudarles.
+
+7
+00:01:42,352 --> 00:01:46,397
+Peleando contra un enemigo
+al que no podemos vencer.
+
+8
+00:02:13,341 --> 00:02:16,344
+¿Estamos destinados
+a seguir este camino?
+
+9
+00:02:16,427 --> 00:02:19,013
+¿Destinados a destruirnos...
+
+10
+00:02:19,097 --> 00:02:21,808
+...como tantas especies
+antes que nosotros?
+
+11
+00:02:25,311 --> 00:02:29,941
+¿O podemos evolucionar con
+suficiente rapidez para cambiar?
+
+12
+00:02:30,024 --> 00:02:32,152
+¿Para cambiar nuestro destino?
+
+13
+00:02:37,323 --> 00:02:41,244
+¿En verdad el futuro está escrito?
+
+14
+00:03:22,410 --> 00:03:24,412
+X-MEN:
+DÍAS DEL FUTURO PASADO
+
+15
+00:03:35,298 --> 00:03:37,717
+MOSCÚ
+
+16
+00:04:10,291 --> 00:04:11,459
+¡Ya están aquí!
+
+17
+00:04:17,006 --> 00:04:18,049
+Se acabó el tiempo.
+
+18
+00:04:18,132 --> 00:04:19,175
+¡Centinelas!
+
+19
+00:04:23,388 --> 00:04:24,430
+¡Sunspot!
+
+20
+00:04:29,560 --> 00:04:30,561
+Vamos.
+
+21
+00:05:15,523 --> 00:05:16,566
+¡Corran!
+
+22
+00:05:18,609 --> 00:05:19,694
+¡Vayan!
+
+23
+00:07:00,253 --> 00:07:02,630
+¡Blink!
+¡No!
+
+24
+00:07:49,135 --> 00:07:50,720
+Demasiado tarde, idiotas.
+
+25
+00:08:09,989 --> 00:08:12,241
+¡No te muevas, basura mutante!
+
+26
+00:08:15,661 --> 00:08:16,704
+¡No!
+
+27
+00:08:17,955 --> 00:08:20,416
+¡Al suelo, manos detrás de la cabeza!
+
+28
+00:08:24,921 --> 00:08:27,215
+Quedamos muy pocos.
+
+29
+00:08:31,052 --> 00:08:32,220
+¿Profesor?
+
+30
+00:08:33,554 --> 00:08:34,805
+Los encontré.
+
+31
+00:10:07,023 --> 00:10:08,190
+¡Profesor!
+
+32
+00:10:10,234 --> 00:10:11,527
+-Bobby.
+-Hola, Storm.
+
+33
+00:10:12,612 --> 00:10:13,654
+Hola, muchacho.
+
+34
+00:10:14,488 --> 00:10:15,823
+Profesor.
+
+35
+00:10:16,282 --> 00:10:17,283
+Lo logró.
+
+36
+00:10:28,878 --> 00:10:31,964
+Cuando atacan los Centinelas,
+Warpath los rastrea...
+
+37
+00:10:32,632 --> 00:10:33,674
+...y yo envío a Bishop al pasado
+
+38
+00:10:33,758 --> 00:10:36,510
+a advertirnos del ataque
+antes de que suceda.
+
+39
+00:10:36,594 --> 00:10:39,013
+Blink se adelanta al siguiente punto...
+
+40
+00:10:39,513 --> 00:10:42,058
+...y nos vamos antes de que
+sepan que estuvimos ahí.
+
+41
+00:10:42,141 --> 00:10:44,935
+Porque... jamás estuvimos ahí.
+
+42
+00:10:45,019 --> 00:10:46,771
+¿Qué quieres decir con eso?
+
+43
+00:10:46,854 --> 00:10:48,898
+Envía a Bishop unos días al pasado
+
+44
+00:10:48,981 --> 00:10:51,651
+a advertirle a los
+demás del futuro ataque.
+
+45
+00:10:52,026 --> 00:10:54,028
+¿Envía a Bishop al pasado?
+
+46
+00:10:54,111 --> 00:10:57,073
+No, solo su consciencia,
+a su yo más joven.
+
+47
+00:10:57,156 --> 00:10:58,407
+A su cuerpo más joven.
+
+48
+00:10:59,200 --> 00:11:00,242
+Increíble.
+
+49
+00:11:01,035 --> 00:11:03,663
+Podría funcionar, Charles.
+
+50
+00:11:05,206 --> 00:11:06,457
+¿Qué podría funcionar?
+
+51
+00:11:07,625 --> 00:11:12,254
+El programa Centinela fue ideado
+por el Dr. Bolivar Trask.
+
+52
+00:11:12,338 --> 00:11:13,714
+A principios de los setenta,
+
+53
+00:11:13,798 --> 00:11:16,467
+era uno de los diseñadores
+de armas más importantes.
+
+54
+00:11:16,550 --> 00:11:21,597
+Pero, en secreto, había comenzado
+a hacer experimentos con mutantes...
+
+55
+00:11:21,681 --> 00:11:24,809
+...usando sus poderes
+para su propia investigación.
+
+56
+00:11:24,892 --> 00:11:26,060
+Asombroso.
+
+57
+00:11:26,143 --> 00:11:29,855
+Una mutante había descubierto
+lo que él estaba haciendo.
+
+58
+00:11:29,939 --> 00:11:35,027
+Una mutante capaz de
+transformarse en cualquier persona.
+
+59
+00:11:35,444 --> 00:11:36,570
+Mystique.
+
+60
+00:11:37,488 --> 00:11:39,657
+Yo la conocí como Raven.
+
+61
+00:11:39,990 --> 00:11:43,035
+Nos conocimos cuando éramos niños,
+crecimos juntos.
+
+62
+00:11:43,994 --> 00:11:46,038
+Fue como una hermana para mí.
+
+63
+00:11:46,372 --> 00:11:48,165
+Intenté ayudarla...
+
+64
+00:11:48,249 --> 00:11:51,127
+...pero solo conseguí alejarla.
+
+65
+00:11:52,086 --> 00:11:55,339
+Persiguió a Trask por todo el planeta.
+
+66
+00:11:55,423 --> 00:12:00,928
+Y en los Acuerdos de Paz de París,
+en 1973, tras la Guerra de Vietnam...
+
+67
+00:12:01,011 --> 00:12:02,471
+...encontró a Trask...
+
+68
+00:12:05,391 --> 00:12:06,600
+...y lo mató.
+
+69
+00:12:13,315 --> 00:12:15,067
+Fue la primera vez que mató a alguien.
+
+70
+00:12:15,151 --> 00:12:16,694
+No fue la última.
+
+71
+00:12:16,777 --> 00:12:20,489
+Pero matar a Trask no dio
+el resultado que ella esperaba.
+
+72
+00:12:20,573 --> 00:12:24,827
+Solo convenció al gobierno
+de que su programa era necesario.
+
+73
+00:12:25,202 --> 00:12:27,371
+Ese día la capturaron...
+
+74
+00:12:27,455 --> 00:12:30,166
+...la torturaron,
+hicieron experimentos con ella.
+
+75
+00:12:30,750 --> 00:12:35,921
+En su ADN, descubrieron los secretos
+de sus poderes de transformación.
+
+76
+00:12:36,005 --> 00:12:38,257
+Eso les dio la clave que necesitaban...
+
+77
+00:12:38,340 --> 00:12:42,178
+...para crear armas que pudieran
+adaptarse al poder de cualquier mutante.
+
+78
+00:12:42,261 --> 00:12:44,472
+Y en menos de 50 años...
+
+79
+00:12:44,555 --> 00:12:47,183
+...las máquinas que
+han destruido a tantos
+
+80
+00:12:47,266 --> 00:12:49,769
+de nuestra especie fueron construidas.
+
+81
+00:12:50,227 --> 00:12:54,064
+Pero todo comenzó aquel día en 1973...
+
+82
+00:12:54,648 --> 00:12:56,233
+...el día de su primer asesinato.
+
+83
+00:12:56,650 --> 00:13:00,070
+El día en que verdaderamente
+se convirtió en Mystique.
+
+84
+00:13:01,989 --> 00:13:03,574
+Quiere volver a ese día.
+
+85
+00:13:03,657 --> 00:13:06,869
+Si puedo llegar hasta ella
+y evitar el asesinato...
+
+86
+00:13:06,952 --> 00:13:08,746
+...evitar que la capturen...
+
+87
+00:13:08,829 --> 00:13:12,041
+...podremos evitar la creación
+de los Centinelas.
+
+88
+00:13:12,124 --> 00:13:15,377
+Y dar fin a esta guerra
+antes de que comience.
+
+89
+00:13:19,381 --> 00:13:22,343
+Puedo enviar a alguien
+un par de semanas hacia el pasado.
+
+90
+00:13:22,843 --> 00:13:24,887
+Quizá un mes.
+
+91
+00:13:24,970 --> 00:13:27,598
+Pero ustedes hablan de
+regresar varias décadas.
+
+92
+00:13:27,681 --> 00:13:30,643
+Usted tiene el cerebro
+más poderoso del mundo, Profesor...
+
+93
+00:13:31,143 --> 00:13:34,522
+...pero la mente no puede extenderse
+más allá de un límite sin dañarse.
+
+94
+00:13:35,397 --> 00:13:38,275
+Lo haría pedazos. Lo siento.
+
+95
+00:13:38,818 --> 00:13:41,028
+Nadie podría sobrevivir a ese viaje.
+
+96
+00:13:41,111 --> 00:13:44,365
+¿Y si la mente de alguien
+puede repararse?
+
+97
+00:13:45,533 --> 00:13:48,828
+¿Y si alguien pudiera sanar
+tan rápido como se hizo daño?
+
+98
+00:14:13,894 --> 00:14:15,396
+Bien, dispérsense.
+
+99
+00:14:15,479 --> 00:14:16,856
+Tomen sus posiciones.
+
+100
+00:14:31,412 --> 00:14:35,332
+Voy a despertar en mi cuerpo
+de entonces, no sé dónde. ¿Y luego?
+
+101
+00:14:35,416 --> 00:14:38,627
+Tendrás que ir a mi casa a buscarme.
+
+102
+00:14:38,711 --> 00:14:43,132
+-Convencerme de todo esto.
+-¿No podrá simplemente leerme la mente?
+
+103
+00:14:43,215 --> 00:14:46,594
+No tenía mis poderes en 1973.
+
+104
+00:14:46,677 --> 00:14:51,015
+Logan, tendrás que hacer por mí
+lo que una vez hice yo por ti.
+
+105
+00:14:51,098 --> 00:14:53,601
+Dirígeme, guíame.
+
+106
+00:14:53,976 --> 00:14:56,478
+Yo era muy diferente entonces.
+
+107
+00:14:56,562 --> 00:14:58,522
+Tendrás que tenerme paciencia.
+
+108
+00:14:59,523 --> 00:15:01,817
+La paciencia no es mi fuerte.
+
+109
+00:15:02,151 --> 00:15:04,737
+-También me necesitarás a mí.
+-¿Qué?
+
+110
+00:15:04,820 --> 00:15:07,323
+Cuando Mystique se alejó
+de Charles, vino conmigo...
+
+111
+00:15:07,406 --> 00:15:09,825
+...y yo la llevé hacia
+un camino peligroso.
+
+112
+00:15:10,868 --> 00:15:12,328
+Un camino más oscuro.
+
+113
+00:15:12,411 --> 00:15:15,080
+Será necesario que estemos
+unidos, lado a lado...
+
+114
+00:15:15,164 --> 00:15:17,875
+...cuando no podríamos estar
+más separados.
+
+115
+00:15:21,045 --> 00:15:22,296
+Genial.
+
+116
+00:15:23,172 --> 00:15:24,715
+¿Dónde te busco?
+
+117
+00:15:25,090 --> 00:15:26,926
+Pues... es complicado.
+
+118
+00:15:29,929 --> 00:15:34,058
+Básicamente, tu cuerpo estará dormido
+mientras tu mente viaja en el tiempo.
+
+119
+00:15:34,141 --> 00:15:38,312
+Mientras estés allá, el pasado
+y el presente seguirán coexistiendo.
+
+120
+00:15:38,812 --> 00:15:40,397
+Pero una vez que despiertes...
+
+121
+00:15:41,565 --> 00:15:44,526
+...lo que hayas hecho permanecerá
+y se convertirá en historia.
+
+122
+00:15:44,610 --> 00:15:47,529
+Y para los demás, será la
+única historia que conocemos.
+
+123
+00:15:47,613 --> 00:15:50,783
+Será como si los últimos 50 años
+no hubieran ocurrido.
+
+124
+00:15:51,200 --> 00:15:53,827
+Y este mundo, esta guerra...
+
+125
+00:15:53,911 --> 00:15:57,498
+...tú serás la única persona
+que los recuerde.
+
+126
+00:15:59,041 --> 00:16:00,084
+Bien, Logan...
+
+127
+00:16:00,167 --> 00:16:03,629
+...despeja tu mente y
+relájate todo lo posible.
+
+128
+00:16:03,712 --> 00:16:04,922
+¿Qué quieres decir?
+
+129
+00:16:05,005 --> 00:16:07,758
+Si tu mente está agitada,
+me será más difícil sostenerte...
+
+130
+00:16:07,841 --> 00:16:10,135
+...y podrías desplazarte
+entre pasado y futuro.
+
+131
+00:16:10,219 --> 00:16:12,054
+¿Y si necesito agitarme un poco?
+
+132
+00:16:12,846 --> 00:16:14,723
+Piensa en cosas relajantes.
+
+133
+00:16:14,807 --> 00:16:17,685
+Cosas relajantes...
+¿Hay alguna buena noticia?
+
+134
+00:16:17,768 --> 00:16:21,855
+Pues, como no envejeces,
+lucirás prácticamente igual.
+
+135
+00:16:22,356 --> 00:16:24,608
+No podrás estar mucho
+tiempo en el pasado.
+
+136
+00:16:24,692 --> 00:16:26,276
+Los Centinelas nos encontrarán.
+
+137
+00:16:26,360 --> 00:16:29,446
+-Siempre lo hacen.
+-Y esta vez no podremos huir.
+
+138
+00:16:29,530 --> 00:16:31,198
+No tendremos escapatoria.
+
+139
+00:16:32,241 --> 00:16:34,284
+Es nuestra última oportunidad.
+
+140
+00:16:34,868 --> 00:16:38,831
+-¿Realmente crees que funcione?
+-Tengo fe en él.
+
+141
+00:16:38,914 --> 00:16:42,459
+No me preocupa él, sino nosotros.
+Éramos jóvenes...
+
+142
+00:16:42,543 --> 00:16:44,336
+...no sabíamos lo que sucedería.
+
+143
+00:16:45,004 --> 00:16:46,463
+Ahora lo sabremos.
+
+144
+00:16:48,549 --> 00:16:50,050
+Los veré pronto.
+
+145
+00:16:50,134 --> 00:16:51,927
+Tal vez te arda un poco.
+
+146
+00:18:28,190 --> 00:18:30,317
+Maldita sea.
+
+147
+00:18:37,449 --> 00:18:38,700
+Funcionó.
+
+148
+00:18:43,914 --> 00:18:45,457
+¿Qué sucede?
+
+149
+00:18:45,541 --> 00:18:47,376
+-Gwen, vístete.
+-¿Quién diablos son?
+
+150
+00:18:47,459 --> 00:18:48,669
+No sé qué sucede.
+
+151
+00:18:48,752 --> 00:18:51,922
+Debías custodiar a la hija
+del jefe, no acostarte con ella.
+
+152
+00:18:52,005 --> 00:18:53,757
+No me acosté con ella.
+
+153
+00:18:53,841 --> 00:18:55,175
+-¿No?
+-No.
+
+154
+00:18:55,634 --> 00:18:58,679
+Quiero decir, sí, me acosté
+con ella muchas veces, pero...
+
+155
+00:18:58,762 --> 00:18:59,805
+¡Jimmy!
+
+156
+00:18:59,888 --> 00:19:02,599
+No fui yo.
+Fue mi yo de antes.
+
+157
+00:19:02,683 --> 00:19:05,352
+Yo acabo de llegar
+hace veinte segundos.
+
+158
+00:19:05,435 --> 00:19:08,230
+-¿En serio? ¿Y dónde está tu ropa?
+-¿Mi...?
+
+159
+00:19:09,815 --> 00:19:12,734
+¿Me creerías si te dijera
+que me enviaron del futuro?
+
+160
+00:19:15,195 --> 00:19:16,905
+-Vete, linda.
+-Sí.
+
+161
+00:19:16,989 --> 00:19:18,949
+-Nos encargaremos de este payaso.
+-No.
+
+162
+00:19:19,032 --> 00:19:22,953
+Dame las llaves de tu auto y dinero para
+gasolina o despertarás en el hospital.
+
+163
+00:19:23,036 --> 00:19:26,081
+-Sé cómo acaban estas cosas.
+-¿Porque vienes del futuro?
+
+164
+00:19:26,165 --> 00:19:27,416
+No.
+
+165
+00:19:27,499 --> 00:19:28,709
+Por estas.
+
+166
+00:19:31,253 --> 00:19:32,462
+¿Qué demonios?
+
+167
+00:19:38,051 --> 00:19:39,052
+¡Diablos!
+
+168
+00:19:59,156 --> 00:20:00,866
+Pensamientos relajantes.
+
+169
+00:20:12,002 --> 00:20:13,503
+SUERTUDO
+
+170
+00:20:16,798 --> 00:20:19,718
+Estamos revisando
+nuestros gastos en defensa...
+
+171
+00:20:19,801 --> 00:20:21,803
+...y examinando los
+programas confidenciales.
+
+172
+00:20:21,887 --> 00:20:25,557
+No podemos dar apoyo a un arma
+dirigida a nuestros propios ciudadanos.
+
+173
+00:20:26,141 --> 00:20:30,103
+Si estos mutantes, como los describe,
+ya viven entre nosotros...
+
+174
+00:20:30,187 --> 00:20:32,105
+...viven pacíficamente.
+
+175
+00:20:32,189 --> 00:20:35,317
+-No ha habido incidentes en 10 años.
+-¿Y lo de Cuba?
+
+176
+00:20:35,400 --> 00:20:36,735
+Jamás fue confirmado.
+
+177
+00:20:36,818 --> 00:20:40,864
+Tenemos enemigos muy reales:
+los rusos, los chinos.
+
+178
+00:20:40,948 --> 00:20:43,909
+Se trata de la décima parte
+de la décima parte...
+
+179
+00:20:43,992 --> 00:20:46,245
+...de la décima parte de la población.
+
+180
+00:20:46,328 --> 00:20:48,455
+Permítanme leerles algo.
+
+181
+00:20:48,538 --> 00:20:49,623
+Por favor.
+
+182
+00:20:49,706 --> 00:20:52,793
+Esto lo obtuvieron
+nuestros amigos de la CIA.
+
+183
+00:20:52,876 --> 00:20:54,127
+Es una disertación...
+
+184
+00:20:54,211 --> 00:20:58,006
+...escrita por un mutante
+en la Universidad de Oxford.
+
+185
+00:20:58,674 --> 00:20:59,841
+Y cito:
+
+186
+00:21:00,509 --> 00:21:04,930
+"Para el Homo neanderthalensis,
+su primo mutante, el Homo sapiens..."
+
+187
+00:21:05,013 --> 00:21:06,598
+...es decir, nosotros...
+
+188
+00:21:06,682 --> 00:21:08,267
+"...era una aberración".
+
+189
+00:21:08,350 --> 00:21:12,229
+"A la llegada de la especie humana
+mutante, el Homo sapiens...
+
+190
+00:21:12,312 --> 00:21:16,650
+...siguió inmediatamente la extinción
+de sus parientes menos evolucionados".
+
+191
+00:21:18,527 --> 00:21:23,115
+Ahora, nosotros somos los Neanderthal.
+
+192
+00:21:23,198 --> 00:21:25,200
+Hable por usted, Dr. Trask.
+
+193
+00:21:27,244 --> 00:21:29,913
+Cuando enviaron a nuestros
+soldados a Vietnam...
+
+194
+00:21:29,997 --> 00:21:33,917
+...sin las armas necesarias para ganar
+la guerra, subestimaron al enemigo.
+
+195
+00:21:34,668 --> 00:21:36,837
+Si hacen lo mismo con este enemigo...
+
+196
+00:21:38,547 --> 00:21:41,842
+...será más que una pelea por
+tierras del otro lado del mundo.
+
+197
+00:21:41,925 --> 00:21:44,136
+Esta vez, la guerra
+será por nuestras calles,
+
+198
+00:21:44,219 --> 00:21:46,305
+nuestras ciudades, nuestros hogares...
+
+199
+00:21:46,388 --> 00:21:49,891
+...y para cuando descubran
+que mi programa es necesario...
+
+200
+00:21:50,726 --> 00:21:52,561
+...será demasiado tarde...
+
+201
+00:21:53,103 --> 00:21:57,357
+...y habrán perdido dos guerras
+en el transcurso de sus vidas.
+
+202
+00:22:00,736 --> 00:22:02,612
+Lo sentimos, Dr. Trask...
+
+203
+00:22:03,238 --> 00:22:05,282
+...pero su programa Centinela...
+
+204
+00:22:06,074 --> 00:22:07,951
+...no será implementado.
+
+205
+00:22:12,331 --> 00:22:15,250
+SAIGÓN
+
+206
+00:22:20,797 --> 00:22:24,634
+-¿Puedo ayudarle, Coronel?
+-Vengo a despedir a nuestros muchachos.
+
+207
+00:22:24,718 --> 00:22:28,013
+Lo siento, señor, tenemos órdenes.
+El área está en cuarentena.
+
+208
+00:22:28,096 --> 00:22:29,598
+A un lado, soldado.
+
+209
+00:22:30,265 --> 00:22:31,600
+Es una orden.
+
+210
+00:22:41,276 --> 00:22:42,652
+¡Atención!
+
+211
+00:22:43,070 --> 00:22:44,404
+En descanso.
+
+212
+00:23:07,969 --> 00:23:09,054
+¿Qué es esto?
+
+213
+00:23:09,137 --> 00:23:11,139
+Informes de laboratorio,
+análisis de sangre.
+
+214
+00:23:11,223 --> 00:23:13,058
+Se van a enviar de regreso.
+
+215
+00:23:13,141 --> 00:23:15,519
+-¿A dónde?
+-Al mismo lugar que a ellos.
+
+216
+00:23:15,602 --> 00:23:16,853
+A Industrias Trask.
+
+217
+00:23:16,937 --> 00:23:18,563
+CONFIDENCIAL:
+INFORMES MÉDICOS
+
+218
+00:23:18,647 --> 00:23:20,065
+Vámonos, señores.
+
+219
+00:23:20,148 --> 00:23:22,442
+Los voy a sacar de este infierno.
+
+220
+00:23:22,526 --> 00:23:23,985
+¿Nos vamos a casa?
+
+221
+00:23:25,362 --> 00:23:26,488
+Aún no.
+
+222
+00:23:27,823 --> 00:23:28,657
+¿Qué va a hacer?
+
+223
+00:23:28,740 --> 00:23:30,784
+Es para que el viaje
+sea más placentero.
+
+224
+00:23:30,867 --> 00:23:35,497
+Los llevaré a un centro privado
+donde haremos más pruebas.
+
+225
+00:23:41,294 --> 00:23:42,879
+Sus hombres no son militares.
+
+226
+00:23:44,131 --> 00:23:45,215
+Servicio privado.
+
+227
+00:23:45,674 --> 00:23:48,009
+Tenemos autorización para llevárnoslos.
+
+228
+00:23:51,680 --> 00:23:53,140
+Estas tropas irán a casa.
+
+229
+00:23:53,223 --> 00:23:57,227
+Coronel, no creo que tenga
+jurisdicción en este asunto.
+
+230
+00:23:58,687 --> 00:24:00,522
+Temo que sí, hijo.
+
+231
+00:24:00,897 --> 00:24:02,315
+Disculpe, ¿quién es usted?
+
+232
+00:24:03,024 --> 00:24:04,568
+La pregunta es, Mayor...
+
+233
+00:24:08,822 --> 00:24:09,865
+...¿quién es usted?
+
+234
+00:24:55,202 --> 00:24:56,244
+¡Raven!
+
+235
+00:24:56,745 --> 00:24:58,121
+No me llamo así.
+
+236
+00:25:04,419 --> 00:25:05,795
+Lo tenía bajo control.
+
+237
+00:25:05,879 --> 00:25:06,922
+Lo sé.
+
+238
+00:25:08,757 --> 00:25:10,842
+Salgamos de aquí.
+Rápido, vamos.
+
+239
+00:25:10,926 --> 00:25:13,386
+-¿Dónde está Erik?
+-Estoy por mi cuenta.
+
+240
+00:25:16,473 --> 00:25:17,933
+¡Rápido, muévanse!
+
+241
+00:25:36,952 --> 00:25:38,245
+¡Detengan ese avión!
+
+242
+00:25:38,954 --> 00:25:41,831
+No dejen a estos muchachos
+en este país desolado.
+
+243
+00:25:41,915 --> 00:25:42,916
+Sí, señor.
+
+244
+00:25:43,625 --> 00:25:45,585
+No viene con nosotros, ¿verdad?
+
+245
+00:25:45,669 --> 00:25:47,379
+Mi guerra no ha terminado.
+
+246
+00:25:47,462 --> 00:25:49,005
+El enemigo sigue ahí.
+
+247
+00:26:12,320 --> 00:26:14,447
+Los cuatro soldados, ¿a dónde fueron?
+
+248
+00:26:14,531 --> 00:26:16,116
+Iban hacia la pista.
+
+249
+00:26:38,138 --> 00:26:41,141
+PROPIEDAD PRIVADA
+PROHIBIDO EL PASO
+
+250
+00:26:44,185 --> 00:26:47,230
+ESCUELA DE XAVIER
+PARA JÓVENES TALENTOS
+
+251
+00:27:15,050 --> 00:27:16,051
+¿Puedo ayudarle?
+
+252
+00:27:17,385 --> 00:27:19,137
+Sí, ¿qué pasó con la escuela?
+
+253
+00:27:19,220 --> 00:27:22,515
+Lleva años cerrada.
+¿Es padre de familia?
+
+254
+00:27:22,891 --> 00:27:25,310
+Diablos, espero que no.
+¿Tú quién eres?
+
+255
+00:27:25,393 --> 00:27:28,855
+Hank. Hank McCoy.
+Yo me encargo de la casa ahora.
+
+256
+00:27:30,190 --> 00:27:31,441
+¿Eres Bestia?
+
+257
+00:27:31,524 --> 00:27:34,027
+Mira nada más.
+Supongo que tardaste en madurar.
+
+258
+00:27:34,110 --> 00:27:36,905
+No sé de qué habla,
+pero le voy a pedir que se vaya.
+
+259
+00:27:37,781 --> 00:27:40,158
+-¿Dónde está el Profesor?
+-No hay ningún profesor.
+
+260
+00:27:40,241 --> 00:27:42,285
+Eres muy fuerte para estar tan flaco.
+
+261
+00:27:42,369 --> 00:27:44,996
+¿Seguro no hay un pequeño
+Bestia ahí dentro?
+
+262
+00:27:45,080 --> 00:27:46,873
+-Anda, Bestia.
+-No está aquí.
+
+263
+00:27:46,956 --> 00:27:48,208
+-Anda, Bestiecita.
+-No.
+
+264
+00:27:51,586 --> 00:27:55,173
+-La escuela está cerrada. Debe irse.
+-No sin ver al Profesor.
+
+265
+00:27:55,256 --> 00:27:57,634
+No hay ningún profesor,
+ya se lo dije.
+
+266
+00:27:57,717 --> 00:28:01,262
+Mira, muchacho.
+Tú y yo vamos a ser buenos amigos.
+
+267
+00:28:03,765 --> 00:28:05,392
+Solo que aún no lo sabes.
+
+268
+00:28:07,977 --> 00:28:09,062
+¡Profesor!
+
+269
+00:28:15,735 --> 00:28:16,945
+¡Profesor!
+
+270
+00:28:32,460 --> 00:28:33,545
+¿Hank?
+
+271
+00:28:33,628 --> 00:28:35,171
+¿Qué sucede aquí?
+
+272
+00:28:36,965 --> 00:28:38,091
+¿Profesor?
+
+273
+00:28:38,174 --> 00:28:41,052
+-Por favor, no me llames así.
+-¿Conoces a este tipo?
+
+274
+00:28:41,136 --> 00:28:43,596
+Sí, me parece familiar.
+
+275
+00:28:43,680 --> 00:28:45,640
+Baja del maldito candelabro, Hank.
+
+276
+00:28:47,684 --> 00:28:48,893
+Puedes caminar.
+
+277
+00:28:48,977 --> 00:28:51,354
+-Eres perspicaz.
+-Creí que Erik...
+
+278
+00:28:51,438 --> 00:28:54,566
+Por eso me extraña que no hayas
+visto el letrero en la entrada.
+
+279
+00:28:54,649 --> 00:28:56,067
+Es propiedad privada, amigo.
+
+280
+00:28:56,151 --> 00:28:58,778
+Tendré que pedirle
+que te pida que te vayas.
+
+281
+00:29:00,488 --> 00:29:02,866
+Temo que no puedo hacer eso porque...
+
+282
+00:29:04,659 --> 00:29:06,411
+...me enviaron a buscarte a ti.
+
+283
+00:29:06,494 --> 00:29:09,456
+Dile a quien te haya enviado
+que estoy ocupado.
+
+284
+00:29:10,498 --> 00:29:11,666
+Eso va a ser difícil...
+
+285
+00:29:12,167 --> 00:29:15,628
+...porque la persona
+que me envió fuiste tú.
+
+286
+00:29:15,712 --> 00:29:18,089
+-¿Qué?
+-Dentro de unos 50 años.
+
+287
+00:29:18,173 --> 00:29:21,259
+-¿En el futuro, dentro de 50 años?
+-Sí.
+
+288
+00:29:21,342 --> 00:29:23,178
+-¿Yo te envié del futuro?
+-Sí.
+
+289
+00:29:23,553 --> 00:29:24,679
+No juegues.
+
+290
+00:29:26,014 --> 00:29:28,808
+Si tuvieras tus poderes,
+sabrías que digo la verdad.
+
+291
+00:29:28,892 --> 00:29:30,518
+¿Cómo sabes que no tengo mis...?
+
+292
+00:29:31,853 --> 00:29:33,438
+-¿Quién eres?
+-Ya te lo dije.
+
+293
+00:29:33,521 --> 00:29:34,939
+-¿Eres de la CIA?
+-No.
+
+294
+00:29:35,023 --> 00:29:37,358
+-¿Me has estado vigilando?
+-Te conozco, Charles.
+
+295
+00:29:37,692 --> 00:29:39,360
+Hace años que somos amigos.
+
+296
+00:29:39,903 --> 00:29:42,572
+Sé que obtuviste tus poderes
+a los 9 años.
+
+297
+00:29:42,655 --> 00:29:47,076
+Sé que creíste que habías enloquecido
+cuando oíste las voces en tu cabeza.
+
+298
+00:29:47,160 --> 00:29:48,787
+Y a los 12 años...
+
+299
+00:29:48,870 --> 00:29:52,290
+...descubriste que las voces
+estaban en las cabezas de los demás.
+
+300
+00:29:52,373 --> 00:29:53,750
+¿Quieres que continúe?
+
+301
+00:29:55,502 --> 00:29:57,128
+No le he contado eso a nadie.
+
+302
+00:29:57,212 --> 00:30:00,215
+Aún no, pero lo harás.
+
+303
+00:30:02,008 --> 00:30:04,886
+Bien, ya despertaste mi interés.
+¿Qué quieres?
+
+304
+00:30:05,386 --> 00:30:07,180
+Debemos detener a Raven.
+
+305
+00:30:09,766 --> 00:30:11,142
+Necesito tu ayuda.
+
+306
+00:30:12,602 --> 00:30:14,062
+Necesitamos tu ayuda.
+
+307
+00:30:18,900 --> 00:30:20,902
+Creo que ya quiero despertar.
+
+308
+00:30:26,115 --> 00:30:28,076
+¿Qué tiene que ver ella en esto?
+
+309
+00:30:32,247 --> 00:30:34,165
+Dices que tomaron...
+
+310
+00:30:34,249 --> 00:30:36,084
+...los poderes de Raven y... ¿qué?
+
+311
+00:30:36,543 --> 00:30:38,837
+¿Los convirtieron en un arma?
+
+312
+00:30:38,920 --> 00:30:39,921
+Sí.
+
+313
+00:30:40,588 --> 00:30:42,048
+Ella es única.
+
+314
+00:30:42,382 --> 00:30:43,758
+Sí, lo es, Hank.
+
+315
+00:30:44,717 --> 00:30:47,846
+Al principio, los Centinelas
+solo atacaban a los mutantes.
+
+316
+00:30:47,929 --> 00:30:50,932
+Luego identificaron
+la genética de los no mutantes...
+
+317
+00:30:51,599 --> 00:30:55,186
+...que en algún momento tendrían
+hijos o nietos mutantes.
+
+318
+00:30:55,270 --> 00:30:58,857
+Muchos humanos intentaron ayudarnos.
+Fue una masacre...
+
+319
+00:30:58,940 --> 00:31:01,776
+...y lo peor de la humanidad
+quedó a cargo.
+
+320
+00:31:02,110 --> 00:31:03,945
+He estado en muchas guerras.
+
+321
+00:31:05,905 --> 00:31:07,991
+Jamás había visto algo como esto.
+
+322
+00:31:08,741 --> 00:31:10,535
+Y todo comienza con ella.
+
+323
+00:31:10,618 --> 00:31:12,579
+Digamos, solo por...
+
+324
+00:31:13,746 --> 00:31:16,708
+...porque sí, que decido creerte...
+
+325
+00:31:16,791 --> 00:31:19,794
+...que decido ayudarte.
+Raven no me hará caso.
+
+326
+00:31:21,796 --> 00:31:25,633
+Su corazón y su alma
+le pertenecen a alguien más.
+
+327
+00:31:26,175 --> 00:31:27,302
+Lo sé.
+
+328
+00:31:29,095 --> 00:31:31,431
+Por eso también vamos
+a necesitar a Magneto.
+
+329
+00:31:32,181 --> 00:31:33,308
+¿Erik?
+
+330
+00:31:34,142 --> 00:31:36,644
+-¿Sí sabes dónde está?
+-Sí.
+
+331
+00:31:42,483 --> 00:31:44,360
+Está donde debe estar.
+
+332
+00:31:45,111 --> 00:31:46,738
+¿Te vas a rendir así?
+
+333
+00:31:46,821 --> 00:31:49,240
+Felicidades.
+Como dije, eres perspicaz.
+
+334
+00:31:49,324 --> 00:31:53,244
+Jamás le darías la espalda a alguien
+que tomó el camino equivocado.
+
+335
+00:31:53,328 --> 00:31:55,371
+Y menos a alguien a quien querías.
+
+336
+00:31:57,832 --> 00:31:58,958
+¿Sabes?
+
+337
+00:31:59,334 --> 00:32:01,169
+Creo que ya te recuerdo.
+
+338
+00:32:01,794 --> 00:32:05,798
+Sí, acudimos a ti hace mucho tiempo
+y te pedimos ayuda.
+
+339
+00:32:06,507 --> 00:32:09,636
+Y te voy a decir lo que
+nos dijiste entonces.
+
+340
+00:32:11,554 --> 00:32:13,139
+Vete al diablo.
+
+341
+00:32:13,681 --> 00:32:15,391
+Escúchame, desgraciado.
+
+342
+00:32:15,475 --> 00:32:18,394
+Vengo desde muy lejos,
+he visto morir a muchas personas.
+
+343
+00:32:18,478 --> 00:32:19,854
+Buenas personas.
+Amigos.
+
+344
+00:32:20,521 --> 00:32:22,649
+Si te autocompadeces y no haces nada...
+
+345
+00:32:22,732 --> 00:32:25,360
+...verás lo mismo que yo, ¿entiendes?
+
+346
+00:32:30,198 --> 00:32:32,200
+Todos tenemos que morir algún día.
+
+347
+00:32:37,538 --> 00:32:39,540
+Te dije que aquí no había
+ningún profesor.
+
+348
+00:32:41,042 --> 00:32:42,710
+¿Qué diablos le pasó?
+
+349
+00:32:47,382 --> 00:32:48,716
+Lo perdió todo.
+
+350
+00:32:49,342 --> 00:32:51,636
+A Erik, a Raven...
+
+351
+00:32:51,719 --> 00:32:53,221
+...sus piernas.
+
+352
+00:32:53,846 --> 00:32:56,808
+Construimos la escuela,
+los laboratorios, todo este lugar...
+
+353
+00:32:56,891 --> 00:32:59,852
+...y luego, tras el primer semestre...
+
+354
+00:33:00,770 --> 00:33:03,022
+...la guerra en Vietnam empeoró.
+
+355
+00:33:03,398 --> 00:33:05,149
+Muchos de los maestros...
+
+356
+00:33:05,233 --> 00:33:07,527
+...y los estudiantes mayores
+fueron reclutados.
+
+357
+00:33:08,069 --> 00:33:09,612
+Lo hizo pedazos.
+
+358
+00:33:10,113 --> 00:33:11,906
+Se encerró en sí mismo.
+
+359
+00:33:12,615 --> 00:33:14,993
+Yo quise ayudarle, hacer algo.
+
+360
+00:33:15,076 --> 00:33:17,328
+Creé un suero para tratar
+su columna vertebral...
+
+361
+00:33:17,412 --> 00:33:21,374
+...derivado de la fórmula que
+me ayuda a controlar mi mutación.
+
+362
+00:33:22,417 --> 00:33:25,253
+Yo tomo lo necesario
+para mantener mi equilibrio...
+
+363
+00:33:27,046 --> 00:33:28,506
+...pero él toma demasiado.
+
+364
+00:33:28,589 --> 00:33:30,967
+Intenté que lo dejara poco a poco...
+
+365
+00:33:31,050 --> 00:33:34,095
+...pero no pudo soportar
+el dolor, las voces.
+
+366
+00:33:34,721 --> 00:33:37,098
+Con el tratamiento
+recuperó las piernas...
+
+367
+00:33:37,640 --> 00:33:39,267
+...pero eso no basta.
+
+368
+00:33:43,563 --> 00:33:45,314
+Ha perdido demasiado.
+
+369
+00:33:58,286 --> 00:34:00,830
+¿No me tienes miedo?
+
+370
+00:34:00,913 --> 00:34:04,083
+Siempre pensé que no podía
+ser el único en el mundo.
+
+371
+00:34:04,959 --> 00:34:06,586
+Charles Xavier.
+
+372
+00:34:08,796 --> 00:34:09,964
+Raven.
+
+373
+00:34:11,466 --> 00:34:13,384
+Tienes hambre y estás sola.
+
+374
+00:34:13,468 --> 00:34:14,886
+Toma lo que quieras.
+
+375
+00:34:14,969 --> 00:34:17,680
+Tenemos mucha comida.
+No tienes que robarla.
+
+376
+00:34:18,806 --> 00:34:20,141
+De hecho...
+
+377
+00:34:20,475 --> 00:34:23,061
+...nunca más tendrás que robar.
+
+378
+00:34:23,144 --> 00:34:25,021
+Lo prometo.
+
+379
+00:34:30,485 --> 00:34:32,195
+Te ayudaré a llegar a ella.
+
+380
+00:34:34,322 --> 00:34:37,742
+No por tus tonterías sobre el futuro,
+sino por ella.
+
+381
+00:34:37,825 --> 00:34:38,868
+Me parece bien.
+
+382
+00:34:39,827 --> 00:34:42,455
+Pero te diré una cosa,
+no conoces a Erik.
+
+383
+00:34:42,538 --> 00:34:45,249
+Ese hombre es un monstruo.
+Un asesino.
+
+384
+00:34:45,333 --> 00:34:49,378
+¿Crees poder convencer a Raven
+de cambiar? ¿De volver a casa?
+
+385
+00:34:49,462 --> 00:34:50,963
+Espléndido.
+
+386
+00:34:51,839 --> 00:34:54,717
+Pero, ¿qué te hace pensar
+que puedes cambiarlo a él?
+
+387
+00:34:54,801 --> 00:34:57,553
+Que tú y Erik me enviaron aquí juntos.
+
+388
+00:35:01,140 --> 00:35:04,310
+La celda donde está fue construida en la
+Segunda Guerra Mundial...
+
+389
+00:35:04,393 --> 00:35:06,104
+...cuando había escasez de acero.
+
+390
+00:35:06,187 --> 00:35:09,774
+Así que los cimientos son de
+concreto y arena. Nada de metal.
+
+391
+00:35:09,857 --> 00:35:12,485
+Lo tienen preso cien pisos debajo...
+
+392
+00:35:12,568 --> 00:35:15,947
+...del edificio más
+custodiado del planeta.
+
+393
+00:35:16,030 --> 00:35:17,198
+¿Por qué está ahí?
+
+394
+00:35:18,699 --> 00:35:20,201
+¿Olvidó mencionarlo?
+
+395
+00:35:22,203 --> 00:35:23,371
+John F. Kennedy.
+
+396
+00:35:23,746 --> 00:35:24,872
+¿Asesinó a...?
+
+397
+00:35:25,998 --> 00:35:29,335
+¿Qué otra cosa explica la milagrosa
+trayectoria de la bala?
+
+398
+00:35:29,418 --> 00:35:31,671
+Erik siempre ha sido
+bueno para las armas.
+
+399
+00:35:31,754 --> 00:35:33,464
+¿Seguro que quieres hacer esto?
+
+400
+00:35:33,548 --> 00:35:35,133
+Es tu plan, no mío.
+
+401
+00:35:35,216 --> 00:35:37,135
+No tenemos recursos para entrar.
+
+402
+00:35:37,218 --> 00:35:38,719
+Ni salir.
+
+403
+00:35:39,220 --> 00:35:40,972
+Solo somos Hank y yo.
+
+404
+00:35:41,055 --> 00:35:42,598
+Sé quién puede ayudarnos.
+
+405
+00:35:42,682 --> 00:35:46,060
+Sí, ahora debe ser un joven.
+Creció en las afueras de Washington.
+
+406
+00:35:47,728 --> 00:35:51,566
+Podría entrar a cualquier lugar.
+Pero no sé cómo diablos encontrarlo.
+
+407
+00:35:53,192 --> 00:35:55,403
+¿Es impensable usar a Cerebro?
+
+408
+00:35:58,573 --> 00:36:00,241
+Tenemos el directorio telefónico.
+
+409
+00:36:07,248 --> 00:36:09,458
+Creí que estaría preparándose
+para su viaje, señor.
+
+410
+00:36:09,542 --> 00:36:11,794
+Solo vine por un par de expedientes.
+
+411
+00:36:11,878 --> 00:36:14,547
+¿Su pañuelo es nuevo?
+Es muy hermoso.
+
+412
+00:36:15,089 --> 00:36:16,382
+Gracias.
+
+413
+00:37:20,529 --> 00:37:22,031
+PRUEBA DE ARMAS
+
+414
+00:37:22,782 --> 00:37:24,492
+AUTOPSIA
+
+415
+00:37:48,015 --> 00:37:49,725
+-¿Dr. Trask?
+-Un momento.
+
+416
+00:37:52,395 --> 00:37:54,730
+Agregamos algunos nombres
+a la reunión en París.
+
+417
+00:37:58,234 --> 00:37:59,235
+Gracias.
+
+418
+00:38:00,736 --> 00:38:02,738
+¿Sucede algo, señor?
+
+419
+00:38:02,822 --> 00:38:05,283
+No. No es nada.
+
+420
+00:38:05,366 --> 00:38:08,035
+¿Le importaría
+mecanografiar mi itinerario?
+
+421
+00:38:08,703 --> 00:38:10,371
+No quiero olvidar nada.
+
+422
+00:38:18,462 --> 00:38:19,922
+Aquí, aquí.
+
+423
+00:38:20,006 --> 00:38:21,590
+-¿Dónde?
+-Aquí.
+
+424
+00:38:21,674 --> 00:38:24,218
+La próxima vez, yo conduzco.
+No te acostumbres.
+
+425
+00:38:42,278 --> 00:38:43,362
+¿Y ahora qué hizo?
+
+426
+00:38:43,446 --> 00:38:45,364
+Les haré un cheque
+por lo que haya robado.
+
+427
+00:38:45,448 --> 00:38:46,907
+Solo queremos hablar con él.
+
+428
+00:38:49,076 --> 00:38:52,121
+¡Peter! La policía está aquí.
+
+429
+00:38:52,204 --> 00:38:53,247
+Otra vez.
+
+430
+00:39:00,421 --> 00:39:01,630
+¿Qué quieren?
+
+431
+00:39:01,714 --> 00:39:04,342
+Yo no hice nada.
+He estado aquí todo el día.
+
+432
+00:39:05,426 --> 00:39:07,511
+Relájate, Peter.
+No somos policías.
+
+433
+00:39:07,595 --> 00:39:09,847
+Claro que no, no vendrían
+en un auto alquilado.
+
+434
+00:39:09,930 --> 00:39:11,057
+¿Cómo sabes...?
+
+435
+00:39:11,140 --> 00:39:13,309
+Revisé su matrícula
+mientras caminaban a la puerta.
+
+436
+00:39:13,392 --> 00:39:15,227
+Me sobró tiempo
+y vi su contrato de alquiler.
+
+437
+00:39:15,311 --> 00:39:17,271
+Son de otro estado.
+¿Son del FBI?
+
+438
+00:39:18,022 --> 00:39:20,524
+No, no son policías.
+¿Escuela de talentos?
+
+439
+00:39:20,608 --> 00:39:23,319
+Es una tarjeta vieja.
+
+440
+00:39:24,236 --> 00:39:26,322
+-Es fascinante.
+-Es un fastidio.
+
+441
+00:39:26,405 --> 00:39:28,657
+-¿Se teletransporta?
+-No, solo es rápido.
+
+442
+00:39:28,741 --> 00:39:31,494
+Y cuando lo conocí no era tan... joven.
+
+443
+00:39:32,119 --> 00:39:33,954
+¿Joven? Ustedes son viejos.
+
+444
+00:39:34,955 --> 00:39:36,749
+¿No temes mostrar tus poderes?
+
+445
+00:39:36,832 --> 00:39:38,501
+¿Qué poderes?
+¿De qué hablas?
+
+446
+00:39:39,335 --> 00:39:40,961
+¿Ven algo raro?
+
+447
+00:39:41,962 --> 00:39:44,298
+Nadie les creería si lo contaran.
+
+448
+00:39:48,302 --> 00:39:49,845
+¿Quiénes son?
+¿Qué quieren?
+
+449
+00:39:49,929 --> 00:39:51,889
+-Necesitamos tu ayuda.
+-¿Para qué?
+
+450
+00:39:51,972 --> 00:39:55,684
+Para entrar a un edificio de alta
+seguridad y sacar a alguien.
+
+451
+00:39:55,768 --> 00:39:56,811
+¿Un escape de prisión?
+
+452
+00:39:57,353 --> 00:39:58,646
+Es ilegal, ¿saben?
+
+453
+00:40:02,775 --> 00:40:04,610
+Solo si te atrapan.
+
+454
+00:40:04,944 --> 00:40:06,237
+¿Y yo qué gano?
+
+455
+00:40:06,320 --> 00:40:09,657
+Tú, cleptómano,
+logras entrar al Pentágono.
+
+456
+00:40:15,371 --> 00:40:17,164
+¿Cómo sé que puedo
+confiar en ustedes?
+
+457
+00:40:17,957 --> 00:40:19,500
+Porque somos como tú.
+
+458
+00:40:21,836 --> 00:40:22,962
+Muéstrale.
+
+459
+00:40:34,849 --> 00:40:36,809
+Genial, pero asqueroso.
+
+460
+00:40:37,351 --> 00:40:38,727
+DEPARTAMENTO DE DEFENSA
+PENTÁGONO
+
+461
+00:40:38,811 --> 00:40:40,146
+Construido en 1943...
+
+462
+00:40:40,229 --> 00:40:42,982
+...el Pentágono es el edificio de
+oficinas más grande del mundo...
+
+463
+00:40:43,065 --> 00:40:45,776
+...alberga a más de 25,000
+empleados militares...
+
+464
+00:40:45,860 --> 00:40:48,487
+...y se extiende
+sobre más de 500,000 m.
+
+465
+00:40:48,571 --> 00:40:50,281
+¿Dónde hay baño?
+
+466
+00:40:50,364 --> 00:40:52,408
+¡Siempre necesita hacer pipí!
+
+467
+00:40:52,491 --> 00:40:55,494
+Por suerte, hay muchos para elegir.
+
+468
+00:40:55,578 --> 00:40:59,206
+Se construyó cuando había segregación,
+así que hay el doble de baños.
+
+469
+00:41:01,041 --> 00:41:03,544
+Entendido, señor.
+Acceso confirmado.
+
+470
+00:41:18,559 --> 00:41:19,727
+Gracias, Manny.
+
+471
+00:41:21,395 --> 00:41:23,397
+NO METALES A PARTIR
+DE ESTE PUNTO
+
+472
+00:41:55,429 --> 00:41:57,681
+Recibimos transmisión de TV.
+¿Qué sucede?
+
+473
+00:41:57,765 --> 00:41:59,600
+Diablos, envíen a Mantenimiento.
+
+474
+00:42:52,444 --> 00:42:54,154
+CUIDADO CON EL VIDRIO
+
+475
+00:43:36,530 --> 00:43:40,200
+...luchó y le quitó la isla de
+Iwo Jima al Imperio Japonés.
+
+476
+00:43:40,701 --> 00:43:45,205
+Esta batalla de un mes fue de las
+más crudas de la Segunda Guerra...
+
+477
+00:44:01,388 --> 00:44:03,599
+En tres segundos,
+abrirán esas puertas...
+
+478
+00:44:04,058 --> 00:44:06,185
+...y entrarán veinte
+guardias a matarnos.
+
+479
+00:44:07,394 --> 00:44:09,146
+Lo sé. Eso estoy esperando.
+
+480
+00:44:09,229 --> 00:44:10,314
+¿Qué haces?
+
+481
+00:44:10,397 --> 00:44:11,982
+Te sujeto el cuello para que no te
+lastimes.
+
+482
+00:44:12,066 --> 00:44:12,941
+¿Qué?
+
+483
+00:44:13,025 --> 00:44:15,569
+Para que no te lastimes.
+
+484
+00:44:19,948 --> 00:44:21,158
+¡No se muevan!
+
+485
+00:44:36,256 --> 00:44:38,801
+Estás bien, se te va a pasar.
+Les sucede a todos.
+
+486
+00:44:41,261 --> 00:44:43,097
+De seguro hiciste algo grave.
+
+487
+00:44:43,597 --> 00:44:44,598
+¿Qué hiciste?
+
+488
+00:44:45,057 --> 00:44:48,477
+¿Qué hiciste? ¿Qué hiciste?
+¿Por qué te encerraron ahí?
+
+489
+00:44:48,560 --> 00:44:50,062
+Por asesinar al Presidente.
+
+490
+00:44:51,772 --> 00:44:52,773
+Vaya.
+
+491
+00:44:53,315 --> 00:44:54,441
+Diablos.
+
+492
+00:44:55,067 --> 00:44:58,529
+Solo soy culpable de luchar
+por las personas como nosotros.
+
+493
+00:44:58,612 --> 00:45:00,406
+¿Sabes karate, amigo?
+
+494
+00:45:00,489 --> 00:45:04,118
+No sé karate.
+Pero sé cuando alguien está loco.
+
+495
+00:45:05,160 --> 00:45:08,080
+Damas y caballeros, niños y niñas,
+hay un Código Rojo.
+
+496
+00:45:08,163 --> 00:45:10,332
+Vamos a evacuar todo el piso...
+
+497
+00:45:10,416 --> 00:45:14,545
+...para que mi compañero y yo
+resguardemos la prisión.
+
+498
+00:45:14,628 --> 00:45:18,048
+-¿Quiénes son ustedes?
+-Operaciones especiales, CB...
+
+499
+00:45:18,132 --> 00:45:19,842
+...FB, CID.
+
+500
+00:45:19,925 --> 00:45:23,887
+Quizá no me escuchó,
+pero es indispensable que entienda...
+
+501
+00:45:23,971 --> 00:45:27,141
+...que nadie entra y nadie sale.
+Deben ir al tercer piso...
+
+502
+00:45:34,648 --> 00:45:36,650
+Lo siento, ¿ya habías terminado?
+
+503
+00:45:41,780 --> 00:45:43,866
+Me dicen que controlas el metal.
+
+504
+00:45:43,949 --> 00:45:45,242
+¿Quiénes?
+
+505
+00:45:47,828 --> 00:45:51,498
+Mi mamá conocía a alguien
+que podía hacer eso.
+
+506
+00:45:54,001 --> 00:45:57,004
+Lo siento, no me gusta la violencia.
+
+507
+00:45:59,798 --> 00:46:00,966
+¿Charles?
+
+508
+00:46:07,890 --> 00:46:09,975
+También me da gusto verte, viejo amigo.
+
+509
+00:46:10,058 --> 00:46:11,101
+Y caminando.
+
+510
+00:46:11,185 --> 00:46:12,478
+No gracias a ti.
+
+511
+00:46:14,188 --> 00:46:17,065
+Eres la última persona
+a quien esperaba ver hoy.
+
+512
+00:46:17,149 --> 00:46:20,110
+Créeme, no estaría aquí
+si no fuera necesario.
+
+513
+00:46:20,194 --> 00:46:23,489
+Si te sacamos de aquí,
+lo haremos a mi modo. Sin matar.
+
+514
+00:46:23,864 --> 00:46:24,907
+No tengo casco.
+
+515
+00:46:25,365 --> 00:46:27,618
+No podría desobedecerte
+aunque quisiera.
+
+516
+00:46:27,701 --> 00:46:30,704
+Jamás volveré a entrar
+en esa mente.
+
+517
+00:46:31,413 --> 00:46:33,874
+Dame tu palabra, Erik.
+
+518
+00:46:36,835 --> 00:46:38,128
+¡Quietos!
+
+519
+00:46:38,212 --> 00:46:40,088
+¡No se muevan!
+
+520
+00:46:42,090 --> 00:46:43,091
+Charles.
+
+521
+00:46:43,175 --> 00:46:44,218
+No se muevan.
+
+522
+00:46:44,301 --> 00:46:46,512
+¡Manos arriba o disparamos!
+
+523
+00:46:46,595 --> 00:46:48,347
+-Inmovilízalos, Charles.
+-No puedo.
+
+524
+00:46:48,430 --> 00:46:49,515
+¡Manos arriba!
+
+525
+00:46:54,061 --> 00:46:55,229
+¡No!
+
+526
+00:48:48,342 --> 00:48:49,635
+Gracias, muchacho.
+
+527
+00:48:54,681 --> 00:48:56,892
+Peter, muchas gracias.
+
+528
+00:48:56,975 --> 00:48:58,018
+Cuídate.
+
+529
+00:48:58,101 --> 00:49:00,354
+Vi el plan de vuelo.
+¿A qué van a París?
+
+530
+00:49:07,486 --> 00:49:09,071
+SE FIRMARÁ TRATADO
+DE PAZ EN PARÍS
+
+531
+00:49:11,865 --> 00:49:13,533
+Imagina si fueran de metal.
+
+532
+00:49:15,035 --> 00:49:17,829
+¿Podrías devolverlo por mí?
+Y, Peter...
+
+533
+00:49:18,622 --> 00:49:20,082
+Tómalo con calma.
+
+534
+00:49:21,208 --> 00:49:23,210
+¿A ti de dónde te sacaron?
+
+535
+00:49:24,378 --> 00:49:27,005
+Te parecerá difícil de creer, pero...
+
+536
+00:49:27,673 --> 00:49:29,216
+...tú me enviaste.
+
+537
+00:49:29,716 --> 00:49:31,385
+Tú y Charles.
+
+538
+00:49:31,885 --> 00:49:33,428
+Del futuro.
+
+539
+00:49:56,076 --> 00:49:57,661
+¿Cómo los perdiste?
+
+540
+00:49:58,370 --> 00:50:01,081
+El tratamiento para mi columna
+afecta mi ADN.
+
+541
+00:50:03,375 --> 00:50:06,211
+¿Sacrificaste tus poderes
+para poder caminar?
+
+542
+00:50:06,795 --> 00:50:10,132
+Sacrifiqué mis poderes
+para poder dormir.
+
+543
+00:50:12,384 --> 00:50:15,137
+-¿Qué sabes tú de eso?
+-He perdido bastante.
+
+544
+00:50:16,430 --> 00:50:18,223
+Ni te quejes, Erik.
+
+545
+00:50:18,306 --> 00:50:20,392
+No justifica lo que has hecho.
+
+546
+00:50:20,475 --> 00:50:24,187
+-No tienes idea de qué he hecho.
+-Me quitaste las cosas que más quería.
+
+547
+00:50:24,271 --> 00:50:26,648
+Quizá debiste luchar más por ellas.
+
+548
+00:50:26,732 --> 00:50:28,692
+-¡Si quieres pelear, Erik...
+-Siéntate.
+
+549
+00:50:28,775 --> 00:50:30,277
+-...peleemos!
+-Déjalo.
+
+550
+00:50:30,736 --> 00:50:32,529
+¡Tú me abandonaste!
+
+551
+00:50:32,612 --> 00:50:35,032
+¡Me la quitaste y me abandonaste!
+
+552
+00:50:35,115 --> 00:50:36,116
+Angel.
+
+553
+00:50:36,742 --> 00:50:37,951
+Azazel.
+
+554
+00:50:38,785 --> 00:50:39,870
+Emma.
+
+555
+00:50:40,620 --> 00:50:41,788
+Banshee.
+
+556
+00:50:43,123 --> 00:50:45,250
+Hermanos y hermanas mutantes...
+
+557
+00:50:45,333 --> 00:50:46,418
+...¡todos muertos!
+
+558
+00:50:49,171 --> 00:50:50,547
+Muchos otros...
+
+559
+00:50:50,630 --> 00:50:52,632
+...víctimas de experimentos.
+¡Destazados!
+
+560
+00:50:52,716 --> 00:50:53,717
+¡Erik!
+
+561
+00:50:53,800 --> 00:50:55,135
+¿Dónde estabas, Charles?
+
+562
+00:50:55,469 --> 00:50:57,888
+¡Debíamos protegerlos!
+
+563
+00:50:57,971 --> 00:51:00,682
+¿Dónde estabas cuando
+los tuyos te necesitaban?
+
+564
+00:51:00,766 --> 00:51:05,020
+¡Ocultos! ¡Tú y Hank!
+¡Fingiendo ser algo que no son!
+
+565
+00:51:05,645 --> 00:51:06,730
+¡Erik!
+
+566
+00:51:08,648 --> 00:51:11,359
+Tú nos abandonaste a todos.
+
+567
+00:51:31,379 --> 00:51:33,548
+Así que siempre fuiste un imbécil.
+
+568
+00:51:36,176 --> 00:51:38,845
+Supongo que en el futuro
+somos mejores amigos.
+
+569
+00:51:40,347 --> 00:51:43,391
+Pasé muchos años
+intentando vencerte.
+
+570
+00:51:44,017 --> 00:51:45,769
+¿Y qué tal te fue?
+
+571
+00:51:45,852 --> 00:51:47,187
+Eres como yo.
+
+572
+00:51:48,688 --> 00:51:50,190
+Un sobreviviente.
+
+573
+00:51:54,861 --> 00:51:56,154
+¿Vas a recoger todo eso?
+
+574
+00:51:58,532 --> 00:52:00,534
+PARÍS
+
+575
+00:52:15,090 --> 00:52:19,678
+General, quizá ya sea suficiente,
+mañana será un día importante.
+
+576
+00:52:20,637 --> 00:52:22,514
+Estamos celebrando, Capitán.
+
+577
+00:52:22,597 --> 00:52:26,351
+No a diario se gana una guerra, y menos
+contra los demonios estadounidenses.
+
+578
+00:52:28,562 --> 00:52:30,188
+Voy por otra botella.
+
+579
+00:52:47,247 --> 00:52:48,456
+Disculpe.
+
+580
+00:52:48,540 --> 00:52:51,418
+Creo que fue mi culpa.
+
+581
+00:52:51,835 --> 00:52:53,378
+Habla vietnamita.
+
+582
+00:52:53,461 --> 00:52:54,588
+Soy intérprete.
+
+583
+00:52:56,590 --> 00:52:59,092
+Hablo muchas lenguas.
+
+584
+00:52:59,801 --> 00:53:02,220
+Permítame invitarle otra bebida...
+
+585
+00:53:02,304 --> 00:53:04,431
+...si es que no viene acompañada.
+
+586
+00:53:05,098 --> 00:53:07,434
+Estoy sola.
+
+587
+00:53:08,727 --> 00:53:11,021
+Una botella de Johnnie Walker,
+por favor.
+
+588
+00:53:25,785 --> 00:53:28,455
+¿Irá a la Cumbre mañana?
+
+589
+00:53:33,501 --> 00:53:38,548
+Una chica linda
+interesada en política...
+
+590
+00:53:38,632 --> 00:53:41,218
+Las apariencias engañan.
+
+591
+00:53:41,635 --> 00:53:42,677
+Señorita.
+
+592
+00:53:43,637 --> 00:53:46,973
+¿Me muestras más, cariño?
+
+593
+00:53:48,475 --> 00:53:51,311
+¿Te quitas la ropa?
+
+594
+00:54:03,782 --> 00:54:07,160
+¿Qué pasa, cariño?
+¿Crees que no me veo hermosa así?
+
+595
+00:54:35,897 --> 00:54:37,524
+CEREMONIA DE LA FIRMA
+DE LOS TRATADOS
+
+596
+00:54:54,082 --> 00:54:56,960
+¿Quieres jugar?
+Ha pasado mucho tiempo.
+
+597
+00:54:57,043 --> 00:54:59,004
+No estoy de humor
+para juegos, gracias.
+
+598
+00:55:05,593 --> 00:55:08,179
+Hace diez años que no bebía alcohol.
+
+599
+00:55:21,234 --> 00:55:22,944
+Yo no maté al Presidente.
+
+600
+00:55:23,611 --> 00:55:25,989
+La bala se desvió, Erik.
+
+601
+00:55:26,072 --> 00:55:27,741
+Porque yo intentaba salvarlo.
+
+602
+00:55:28,908 --> 00:55:32,120
+-Me capturaron antes de lograrlo.
+-¿Por qué querrías salvarlo?
+
+603
+00:55:32,203 --> 00:55:33,913
+Porque era uno de nosotros.
+
+604
+00:55:45,425 --> 00:55:48,136
+De seguro piensas que soy un tonto.
+
+605
+00:55:49,763 --> 00:55:51,681
+Sabíamos que vendrían tras nosotros.
+
+606
+00:55:51,765 --> 00:55:55,101
+Jamás imaginé que usarían
+el ADN de Raven para lograrlo.
+
+607
+00:55:56,061 --> 00:55:57,562
+¿Cuándo la viste por última vez?
+
+608
+00:56:01,149 --> 00:56:03,109
+El día que me fui a Dallas.
+
+609
+00:56:03,860 --> 00:56:05,278
+¿Y cómo estaba?
+
+610
+00:56:07,238 --> 00:56:08,406
+Fuerte.
+
+611
+00:56:09,157 --> 00:56:10,241
+Decidida.
+
+612
+00:56:11,576 --> 00:56:12,619
+Leal.
+
+613
+00:56:13,453 --> 00:56:14,996
+¿Cómo estaba?
+
+614
+00:56:16,956 --> 00:56:18,291
+Estaba...
+
+615
+00:56:19,918 --> 00:56:21,086
+Estábamos...
+
+616
+00:56:24,964 --> 00:56:27,592
+Entendí por qué
+era tan importante para ti.
+
+617
+00:56:29,969 --> 00:56:32,347
+Deberías estar orgulloso
+de ella, Charles.
+
+618
+00:56:33,306 --> 00:56:35,350
+Ella lucha por nuestra causa.
+
+619
+00:56:35,433 --> 00:56:36,851
+Tu causa.
+
+620
+00:56:37,477 --> 00:56:40,021
+La chica a la que crié
+era incapaz de matar.
+
+621
+00:56:40,105 --> 00:56:42,232
+No la criaste, creciste con ella.
+
+622
+00:56:42,315 --> 00:56:44,692
+No podía ser niña para
+siempre, por eso se fue.
+
+623
+00:56:44,776 --> 00:56:47,946
+Se fue porque le metiste
+tus ideas en la cabeza.
+
+624
+00:56:49,155 --> 00:56:51,157
+Ese no es mi poder.
+
+625
+00:56:53,326 --> 00:56:54,869
+Ella tomó una decisión.
+
+626
+00:56:54,953 --> 00:56:57,747
+Pero ahora sabemos
+a dónde la lleva, ¿no?
+
+627
+00:56:57,831 --> 00:57:00,959
+Va a asesinar a Trask,
+la van a capturar...
+
+628
+00:57:01,042 --> 00:57:03,378
+...y nos van a exterminar.
+
+629
+00:57:03,461 --> 00:57:05,422
+No si nosotros la hallamos antes.
+
+630
+00:57:06,673 --> 00:57:09,175
+No si mañana cambiamos la historia.
+
+631
+00:57:14,305 --> 00:57:16,057
+Lo lamento, Charles.
+
+632
+00:57:20,353 --> 00:57:22,105
+Lo que sucedió.
+
+633
+00:57:22,188 --> 00:57:23,565
+En serio.
+
+634
+00:57:27,694 --> 00:57:29,070
+Hace mucho que no juego.
+
+635
+00:57:32,073 --> 00:57:33,533
+No seré muy rudo.
+
+636
+00:57:35,243 --> 00:57:37,328
+Quizá al fin sea una contienda justa.
+
+637
+00:57:38,371 --> 00:57:40,039
+Tú empiezas.
+
+638
+00:57:54,929 --> 00:57:59,142
+Diplomáticos de todo el mundo
+llegan hoy al Hotel Royal.
+
+639
+00:57:59,225 --> 00:58:00,727
+Es un día histórico.
+
+640
+00:58:00,810 --> 00:58:03,396
+Es el fin oficial de
+la participación militar
+
+641
+00:58:03,480 --> 00:58:05,440
+de los Estados Unidos en Vietnam.
+
+642
+00:58:06,191 --> 00:58:09,986
+El ministro de Asuntos Exteriores
+sudvietnamita con otros dignatarios.
+
+643
+00:58:11,112 --> 00:58:13,531
+Falta una hora
+para el inicio de la Cumbre.
+
+644
+00:58:13,615 --> 00:58:16,743
+El hotel preparó una habitación
+privada para sus invitados.
+
+645
+00:58:16,826 --> 00:58:18,161
+Será suficiente tiempo.
+
+646
+00:58:22,916 --> 00:58:26,377
+Buenas tardes a todos.
+Hola, gracias por venir.
+
+647
+00:58:27,045 --> 00:58:29,839
+Felicidades por haber
+ganado la guerra.
+
+648
+00:58:29,923 --> 00:58:34,177
+Sé que todos deben ir abajo a
+saludar gente y tomarse fotos...
+
+649
+00:58:34,260 --> 00:58:36,304
+...así que iré directo al grano.
+
+650
+00:58:37,430 --> 00:58:39,807
+Hay un nuevo enemigo allá afuera.
+
+651
+00:58:39,891 --> 00:58:44,062
+Hará que su arsenal sea obsoleto,
+que sus ejércitos sean inútiles...
+
+652
+00:58:44,145 --> 00:58:45,939
+...y que sus naciones queden indefensas.
+
+653
+00:58:51,569 --> 00:58:55,573
+Necesitarán un arma nueva para esta
+guerra. Los llamo Centinelas.
+
+654
+00:58:57,242 --> 00:59:01,621
+Los nombré como los antiguos
+guardianes de los alcázares.
+
+655
+00:59:03,331 --> 00:59:06,376
+Tienen las características aeronáuticas
+de los jets Harrier.
+
+656
+00:59:07,335 --> 00:59:09,462
+Con armas que pueden disparar...
+
+657
+00:59:09,546 --> 00:59:13,508
+...más de dos mil tiros por minuto
+de municiones termocerámicas...
+
+658
+00:59:14,050 --> 00:59:19,347
+...pero con el tamaño, el poder y la
+velocidad de un Lockheed o un Boeing.
+
+659
+00:59:19,430 --> 00:59:21,641
+Lo que hace tan especiales
+a los Centinelas...
+
+660
+00:59:21,724 --> 00:59:25,061
+...es su capacidad de
+atacar al gen mutante X.
+
+661
+00:59:25,144 --> 00:59:28,439
+Un sistema de identificación genética
+ubica al blanco...
+
+662
+00:59:28,523 --> 00:59:32,777
+...a casi un kilómetro de distancia y
+no ataca hasta identificar al objetivo.
+
+663
+00:59:32,860 --> 00:59:36,239
+Con esta arma, no habrá
+daño colateral a humanos.
+
+664
+00:59:36,322 --> 00:59:39,450
+Si lo encendiera, el sistema
+ni siquiera podría activarse aquí.
+
+665
+00:59:46,499 --> 00:59:50,378
+A no ser que aquí
+hubiera un mutante.
+
+666
+00:59:59,178 --> 01:00:01,889
+Tiene que haber algún error.
+
+667
+01:00:03,558 --> 01:00:06,311
+Mis máquinas no cometen errores.
+
+668
+01:00:08,605 --> 01:00:09,856
+¿Qué eres?
+
+669
+01:00:11,107 --> 01:00:12,358
+Le aseguro...
+
+670
+01:00:15,194 --> 01:00:16,487
+No, no le disparen.
+
+671
+01:00:16,571 --> 01:00:19,449
+Le aseguro que no sé
+de qué está hablando.
+
+672
+01:00:53,900 --> 01:00:54,901
+¡Raven!
+
+673
+01:01:00,198 --> 01:01:01,324
+¿Raven?
+
+674
+01:01:01,407 --> 01:01:02,408
+¿Raven?
+
+675
+01:01:06,454 --> 01:01:07,538
+¿Raven?
+
+676
+01:01:09,749 --> 01:01:11,000
+¿Charles?
+
+677
+01:01:11,084 --> 01:01:13,503
+Vinimos por ti, Erik y yo.
+
+678
+01:01:13,586 --> 01:01:14,587
+Juntos.
+
+679
+01:01:15,546 --> 01:01:18,257
+Creí que jamás te volvería a ver.
+
+680
+01:01:18,341 --> 01:01:21,219
+Hace mucho tiempo
+te prometí que te protegería.
+
+681
+01:01:21,302 --> 01:01:24,597
+Y no lo hice. Y sé que
+no he cumplido todas mis promesas...
+
+682
+01:01:29,727 --> 01:01:31,020
+¡Wolverine!
+
+683
+01:01:34,315 --> 01:01:37,235
+Te mantendré a salvo.
+No dejaré que te capturen.
+
+684
+01:01:41,155 --> 01:01:42,240
+¿Erik?
+
+685
+01:01:43,741 --> 01:01:45,993
+¿Erik? ¿Qué estás haciendo?
+
+686
+01:01:47,620 --> 01:01:49,247
+Asegurando nuestro futuro.
+
+687
+01:01:49,789 --> 01:01:51,332
+Perdóname, Mystique.
+
+688
+01:01:51,749 --> 01:01:54,293
+Mientras tú sigas libre,
+jamás estaremos a salvo.
+
+689
+01:01:55,378 --> 01:01:56,462
+Erik...
+
+690
+01:01:56,546 --> 01:01:58,631
+Usa tu poder, Charles.
+Detenlo.
+
+691
+01:01:58,715 --> 01:01:59,757
+No puede.
+
+692
+01:02:30,496 --> 01:02:32,290
+Está volviendo.
+
+693
+01:02:32,373 --> 01:02:33,541
+Lo estoy perdiendo.
+
+694
+01:03:15,291 --> 01:03:16,459
+¡Stryker!
+
+695
+01:03:16,542 --> 01:03:19,420
+¡Alguien terminará lo que empezamos,
+Wolverine! ¡Algún día!
+
+696
+01:03:25,468 --> 01:03:26,511
+Sujétalo.
+
+697
+01:03:38,314 --> 01:03:39,315
+¡Erik!
+
+698
+01:03:41,609 --> 01:03:42,652
+¡Erik!
+
+699
+01:03:52,954 --> 01:03:53,955
+¿Dónde estoy?
+
+700
+01:03:56,916 --> 01:03:59,919
+-¿Cómo diablos llegué aquí?
+-¿Qué? Tú nos buscaste.
+
+701
+01:04:00,920 --> 01:04:02,630
+-¿Quién eres?
+-Charles.
+
+702
+01:04:02,713 --> 01:04:04,966
+-¡Charles Xavier!
+-No te conozco.
+
+703
+01:04:05,842 --> 01:04:07,093
+¿Qué diablos es eso?
+
+704
+01:04:08,594 --> 01:04:10,596
+Yo me encargo.
+Vete.
+
+705
+01:04:10,680 --> 01:04:11,681
+¡Detén a Erik!
+
+706
+01:04:12,598 --> 01:04:14,892
+-Erik, por favor...
+-Lo siento.
+
+707
+01:04:14,976 --> 01:04:16,060
+Erik...
+
+708
+01:04:35,121 --> 01:04:37,957
+Tú eres Logan, él es Hank McCoy,
+yo soy Charles Xavier.
+
+709
+01:04:38,040 --> 01:04:40,042
+Has pasado un par de días
+con nosotros.
+
+710
+01:04:43,421 --> 01:04:44,839
+Consumiste alucinógenos.
+
+711
+01:04:45,798 --> 01:04:49,927
+Alguien te dio LSD de muy mala calidad,
+¿de acuerdo?
+
+712
+01:05:34,764 --> 01:05:36,891
+Tranquilo, lo resolveremos juntos.
+
+713
+01:05:38,559 --> 01:05:39,769
+Ay, no, Kitty.
+
+714
+01:05:41,687 --> 01:05:42,939
+Está herida.
+
+715
+01:06:48,254 --> 01:06:49,338
+Lo tengo.
+
+716
+01:06:54,260 --> 01:06:55,261
+¿Profesor?
+
+717
+01:06:55,761 --> 01:06:56,929
+¿Qué te pasó?
+
+718
+01:06:58,431 --> 01:07:01,475
+Vi a alguien que algún día
+me causará mucho dolor.
+
+719
+01:07:04,353 --> 01:07:05,354
+¿Y Raven?
+
+720
+01:07:05,938 --> 01:07:07,523
+-Se fue.
+-¿Qué?
+
+721
+01:07:07,606 --> 01:07:08,941
+Debemos salir de aquí.
+
+722
+01:07:09,775 --> 01:07:11,861
+Queremos saber si hay conexión...
+
+723
+01:07:18,492 --> 01:07:20,453
+Ayer, la Cumbre de Paz fue sacudida por
+
+724
+01:07:20,536 --> 01:07:23,080
+la aparición de
+atacantes no identificados...
+
+725
+01:07:23,164 --> 01:07:25,583
+...como el mundo jamás los había visto.
+
+726
+01:07:25,666 --> 01:07:28,377
+La histeria se apodera de la nación
+y la gente se pregunta:
+
+727
+01:07:28,461 --> 01:07:30,671
+"¿De dónde salieron?"
+"¿Volverán?"
+
+728
+01:07:30,755 --> 01:07:33,632
+Y lo más importante:
+"¿Son amigos o enemigos?"
+
+729
+01:07:34,091 --> 01:07:38,387
+Ese fue el corresponsal Toby Elliott,
+desde la Cumbre de Paz de ayer.
+
+730
+01:07:40,097 --> 01:07:42,767
+¿A qué diablos nos enfrentamos?
+Extraoficialmente.
+
+731
+01:07:43,392 --> 01:07:46,687
+Hace dos días, este hombre,
+Erik Lehnsherr...
+
+732
+01:07:46,771 --> 01:07:49,857
+...escapó de una prisión de máxima
+seguridad dentro del Pentágono.
+
+733
+01:07:49,940 --> 01:07:53,652
+Creemos que esta mujer
+es una antigua socia de Lehnsherr.
+
+734
+01:07:53,736 --> 01:07:57,156
+Estaban juntos en Cuba,
+el día de la crisis de 1962.
+
+735
+01:07:57,782 --> 01:08:01,494
+Él también estuvo implicado
+en el asesinato de Kennedy.
+
+736
+01:08:02,620 --> 01:08:04,038
+¿Y esa cosa?
+
+737
+01:08:04,121 --> 01:08:05,706
+No sabemos qué es, señor.
+
+738
+01:08:05,790 --> 01:08:08,250
+En realidad, no sabemos
+qué es ninguno de ellos.
+
+739
+01:08:08,334 --> 01:08:09,418
+Sí.
+
+740
+01:08:09,877 --> 01:08:11,253
+Sí lo sabemos.
+
+741
+01:08:11,670 --> 01:08:13,089
+Son mutantes.
+
+742
+01:08:14,340 --> 01:08:18,302
+Él tiene el poder de
+controlar el metal.
+
+743
+01:08:18,385 --> 01:08:21,514
+Hasta donde sé, de eso
+están hechas sus armas.
+
+744
+01:08:21,597 --> 01:08:25,351
+Y ella puede transformarse en quien sea.
+
+745
+01:08:25,434 --> 01:08:28,145
+Un general, un agente secreto.
+
+746
+01:08:28,229 --> 01:08:29,855
+Incluso en usted, señor Presidente.
+
+747
+01:08:30,481 --> 01:08:35,194
+Podría entrar a esta oficina y ordenar
+un ataque nuclear, si así le place.
+
+748
+01:08:35,277 --> 01:08:37,446
+Y son solo dos de ellos.
+
+749
+01:08:37,530 --> 01:08:40,157
+¿Hay medidas para atacarlos?
+¿Defensas?
+
+750
+01:08:40,241 --> 01:08:42,535
+Esperaba que me hiciera esa pregunta.
+
+751
+01:08:43,285 --> 01:08:47,039
+Es un programa experimental, señor.
+Completamente extraoficial.
+
+752
+01:08:55,756 --> 01:08:58,676
+¿Dice que esos mutantes
+andan sueltos por el mundo...
+
+753
+01:08:58,759 --> 01:09:01,387
+...y nuestra mejor defensa
+son estos robots de metal?
+
+754
+01:09:01,470 --> 01:09:04,014
+Muchos mutantes tienen
+la misma apariencia que nosotros.
+
+755
+01:09:04,098 --> 01:09:06,016
+Mis Centinelas distinguen la diferencia.
+
+756
+01:09:06,100 --> 01:09:08,602
+Tengo ocho prototipos listos.
+
+757
+01:09:08,686 --> 01:09:12,356
+Están hechos de un polímero de
+alta tecnología, no de metal.
+
+758
+01:09:18,946 --> 01:09:20,364
+Debemos demostrar poder.
+
+759
+01:09:20,447 --> 01:09:22,700
+Que el mundo sepa
+que podemos protegerlo.
+
+760
+01:09:23,117 --> 01:09:26,537
+-¿Qué necesita para crearlos?
+-Ya le di las cifras al Congreso.
+
+761
+01:09:26,620 --> 01:09:29,498
+Por desgracia, decidieron
+cerrar mi empresa.
+
+762
+01:09:29,582 --> 01:09:32,501
+Costará un poco más arrancar de nuevo.
+
+763
+01:09:32,585 --> 01:09:34,670
+-Lo que necesite.
+-Y una cosa más.
+
+764
+01:09:34,753 --> 01:09:38,841
+Si logramos capturarlos,
+la quiero a ella.
+
+765
+01:09:38,924 --> 01:09:41,093
+Para investigación, por supuesto.
+
+766
+01:09:46,932 --> 01:09:48,309
+Qué terrible.
+
+767
+01:09:49,476 --> 01:09:50,895
+¿Qué cosa?
+
+768
+01:09:51,312 --> 01:09:52,855
+Nacer así.
+
+769
+01:09:52,938 --> 01:09:54,023
+¿Lo es?
+
+770
+01:09:54,398 --> 01:09:56,817
+¿Puede imaginar...
+
+771
+01:09:56,901 --> 01:09:59,612
+...mirarse al espejo y
+hallarse frente a eso?
+
+772
+01:10:00,696 --> 01:10:03,449
+Sí, sí puedo.
+
+773
+01:10:05,659 --> 01:10:08,495
+¿De dónde cree que haya salido?
+
+774
+01:10:08,579 --> 01:10:11,373
+¿Cree que tenga familia?
+
+775
+01:10:12,958 --> 01:10:13,959
+Sí.
+
+776
+01:10:14,668 --> 01:10:15,961
+Sí la tiene.
+
+777
+01:11:04,218 --> 01:11:08,430
+Si veo que se mueve siquiera un
+tornillo, te clavaré esto en el cuello.
+
+778
+01:11:09,056 --> 01:11:10,849
+¿Cómo me encontraste?
+
+779
+01:11:10,933 --> 01:11:12,309
+Fuiste un buen maestro.
+
+780
+01:11:12,393 --> 01:11:15,145
+Hace mucho que
+no estábamos tan cerca.
+
+781
+01:11:16,355 --> 01:11:17,648
+Te extrañé.
+
+782
+01:11:17,731 --> 01:11:19,275
+Trataste de matarme.
+
+783
+01:11:19,608 --> 01:11:21,568
+Para que los demás pudiéramos vivir.
+
+784
+01:11:23,362 --> 01:11:24,530
+¿Qué quieres decir?
+
+785
+01:11:25,197 --> 01:11:27,366
+Recibimos un mensaje del futuro.
+
+786
+01:11:27,449 --> 01:11:29,576
+No me mientas.
+
+787
+01:11:29,660 --> 01:11:31,912
+Nunca lo he hecho y nunca lo haré.
+
+788
+01:11:33,330 --> 01:11:35,791
+Los humanos usan tu sangre, tus genes...
+
+789
+01:11:35,874 --> 01:11:38,544
+...para crear un arma que
+acabará con todos nosotros.
+
+790
+01:11:38,627 --> 01:11:41,714
+Hice lo que creí necesario
+para asegurar nuestro futuro.
+
+791
+01:11:41,797 --> 01:11:45,467
+¿Qué evita que te mate ahora mismo
+y asegure mi futuro?
+
+792
+01:11:46,302 --> 01:11:47,636
+Nada.
+
+793
+01:11:48,721 --> 01:11:50,597
+Ya no importa.
+
+794
+01:11:50,681 --> 01:11:54,184
+Tienen tu ADN.
+Había sangre tuya en la calle.
+
+795
+01:11:54,268 --> 01:11:55,769
+¿De quién es la culpa?
+
+796
+01:11:57,396 --> 01:11:58,522
+Mía.
+
+797
+01:11:59,690 --> 01:12:03,319
+Vi sus planos.
+Están creando un arma.
+
+798
+01:12:03,402 --> 01:12:06,530
+Y ya tienen lo que necesitan
+para dar el siguiente paso.
+
+799
+01:12:08,282 --> 01:12:12,036
+Debemos atacar ahora,
+mientras aún tenemos la ventaja.
+
+800
+01:12:14,496 --> 01:12:17,082
+He visto morir a demasiados
+amigos, Erik.
+
+801
+01:12:18,417 --> 01:12:20,461
+No quiero una guerra.
+
+802
+01:12:21,295 --> 01:12:24,340
+-Solo quiero al hombre que los asesinó.
+-Esto es una guerra.
+
+803
+01:12:26,342 --> 01:12:28,010
+¿Qué te sucedió?
+
+804
+01:12:29,094 --> 01:12:31,555
+¿Perdiste el camino
+mientras yo no estuve?
+
+805
+01:12:33,265 --> 01:12:35,726
+¿Sigues siendo la Raven de Charles?
+
+806
+01:12:37,603 --> 01:12:39,897
+¿O eres Mystique?
+
+807
+01:12:43,609 --> 01:12:45,944
+Trask es el enemigo.
+
+808
+01:12:47,488 --> 01:12:49,573
+Matar a un hombre no es suficiente.
+
+809
+01:12:49,656 --> 01:12:51,158
+Para ti nunca lo fue.
+
+810
+01:12:52,576 --> 01:12:53,702
+Adiós, Erik.
+
+811
+01:13:18,977 --> 01:13:20,229
+¿Qué pasó?
+
+812
+01:13:20,312 --> 01:13:21,855
+-Vamos.
+-¿Puedes caminar?
+
+813
+01:13:21,939 --> 01:13:23,148
+Necesita su tratamiento.
+
+814
+01:13:24,149 --> 01:13:26,193
+-Las escucho.
+-Lo sé. Tranquilo.
+
+815
+01:13:26,276 --> 01:13:27,986
+-¿Puedes callarlas?
+-Voy por el suero.
+
+816
+01:13:30,322 --> 01:13:31,407
+Oye, oye.
+
+817
+01:13:31,490 --> 01:13:32,741
+Contrólate.
+
+818
+01:13:32,825 --> 01:13:34,159
+Aún no terminamos.
+
+819
+01:13:37,871 --> 01:13:39,373
+No crees eso.
+
+820
+01:13:41,333 --> 01:13:42,376
+¿Cómo lo sabes?
+
+821
+01:13:42,459 --> 01:13:44,002
+Cuando pierdo estas...
+
+822
+01:13:46,171 --> 01:13:48,799
+...recupero esto.
+
+823
+01:13:50,050 --> 01:13:52,302
+Todas las voces regresan.
+
+824
+01:13:57,641 --> 01:13:58,642
+Mira.
+
+825
+01:13:59,852 --> 01:14:01,019
+Yo sigo aquí...
+
+826
+01:14:02,187 --> 01:14:04,022
+...y ella sigue libre.
+
+827
+01:14:05,941 --> 01:14:07,860
+Necesitamos tu ayuda, Charles.
+
+828
+01:14:08,735 --> 01:14:10,529
+Así no. Te necesito.
+
+829
+01:14:10,863 --> 01:14:13,866
+No podemos encontrar
+a Raven sin tus poderes.
+
+830
+01:14:17,744 --> 01:14:20,205
+Puse un poco más
+porque te saltaste una dosis.
+
+831
+01:14:25,711 --> 01:14:26,920
+Charles.
+
+832
+01:14:58,243 --> 01:15:00,204
+Hank, hazme un favor.
+
+833
+01:15:01,038 --> 01:15:03,415
+¿Me ayudas a llegar
+a mi estudio, por favor?
+
+834
+01:15:08,420 --> 01:15:09,713
+Bien, te tengo.
+
+835
+01:15:20,140 --> 01:15:22,267
+¿Estás seguro de esto?
+
+836
+01:15:23,977 --> 01:15:25,812
+Por supuesto que no.
+
+837
+01:15:32,611 --> 01:15:34,988
+Esta criatura es extraordinaria.
+
+838
+01:15:36,114 --> 01:15:39,493
+Es posible que sus genes contengan
+la clave para la mutación misma.
+
+839
+01:15:39,952 --> 01:15:41,203
+Necesito más.
+
+840
+01:15:41,286 --> 01:15:44,081
+Es todo lo que lograron
+recoger del pavimento en París.
+
+841
+01:15:44,164 --> 01:15:45,332
+Más que sangre.
+
+842
+01:15:45,749 --> 01:15:47,543
+Necesito tejido cerebral...
+
+843
+01:15:47,626 --> 01:15:51,088
+...líquido cefalorraquídeo, médula ósea.
+
+844
+01:15:51,630 --> 01:15:52,714
+Imagine...
+
+845
+01:15:52,798 --> 01:15:54,800
+...Centinelas que
+pudieran transformarse,
+
+846
+01:15:54,883 --> 01:15:56,426
+adaptarse a cualquier objetivo.
+
+847
+01:15:56,510 --> 01:15:58,554
+Si pudiera apoderarme de ella...
+
+848
+01:15:58,637 --> 01:16:02,349
+...esta chica podría ahorrarle
+años al programa...
+
+849
+01:16:02,432 --> 01:16:04,434
+...décadas.
+
+850
+01:16:05,686 --> 01:16:07,062
+¿Qué edad tiene su hijo?
+
+851
+01:16:08,480 --> 01:16:09,606
+¿Jason?
+
+852
+01:16:09,690 --> 01:16:11,692
+Va a cumplir diez, ¿puede creerlo?
+
+853
+01:16:11,775 --> 01:16:13,277
+Ocho años para entrar al ejército.
+
+854
+01:16:13,360 --> 01:16:17,239
+¿A cuántos hijos y hermanos enviamos
+a casa en bolsas para cadáveres?
+
+855
+01:16:17,322 --> 01:16:20,951
+¿Cincuenta mil, cincuenta y cinco mil?
+¿Y a cuántos más del enemigo?
+
+856
+01:16:22,369 --> 01:16:23,870
+Nunca antes...
+
+857
+01:16:24,454 --> 01:16:27,124
+...en toda la historia
+de la humanidad...
+
+858
+01:16:27,499 --> 01:16:32,129
+...había existido una causa
+que pudiera unirnos como especie.
+
+859
+01:16:33,171 --> 01:16:34,881
+Hasta ahora.
+
+860
+01:16:36,800 --> 01:16:39,177
+En verdad odia a los mutantes,
+¿no es cierto?
+
+861
+01:16:39,261 --> 01:16:42,264
+Al contrario, los admiro.
+
+862
+01:16:42,347 --> 01:16:44,224
+Lo que pueden hacer.
+
+863
+01:16:45,225 --> 01:16:48,145
+Veo a los mutantes
+como nuestra salvación.
+
+864
+01:16:48,478 --> 01:16:49,688
+El enemigo en común.
+
+865
+01:16:50,480 --> 01:16:53,650
+Una lucha en común
+contra el más grande enemigo:
+
+866
+01:16:54,318 --> 01:16:55,569
+La extinción.
+
+867
+01:16:56,653 --> 01:17:00,490
+Creo que nuestros nuevos amigos
+nos ayudarán a pasar a una nueva era.
+
+868
+01:17:00,574 --> 01:17:02,784
+Una era de paz...
+
+869
+01:17:02,868 --> 01:17:04,911
+...genuina y duradera.
+
+870
+01:17:19,843 --> 01:17:23,305
+Atención, atención.
+Salida del transporte en dos horas.
+
+871
+01:17:23,388 --> 01:17:26,683
+Repito.
+Salida del transporte en dos horas.
+
+872
+01:17:33,607 --> 01:17:36,151
+¿Cuándo fue la última vez
+que estuvieron aquí?
+
+873
+01:17:36,234 --> 01:17:37,861
+La última vez que fuimos
+a buscar alumnos.
+
+874
+01:17:37,944 --> 01:17:39,738
+Hace toda una vida.
+
+875
+01:17:45,535 --> 01:17:47,412
+Bienvenido, Profesor.
+
+876
+01:18:11,019 --> 01:18:13,480
+Raven está herida.
+No puede moverse rápido.
+
+877
+01:18:21,780 --> 01:18:24,241
+Hace mucho que no uso estos músculos.
+
+878
+01:19:11,288 --> 01:19:12,372
+¡Charles!
+
+879
+01:19:20,213 --> 01:19:23,133
+¡Charles!
+¿Charles? Todo está bien.
+
+880
+01:19:25,635 --> 01:19:27,179
+Voy a revisar el generador.
+
+881
+01:19:35,187 --> 01:19:36,813
+No es la maquinaria, ¿verdad?
+
+882
+01:19:37,522 --> 01:19:39,274
+No puedo hacerlo.
+Mi mente...
+
+883
+01:19:39,357 --> 01:19:40,400
+Sí puedes.
+
+884
+01:19:40,484 --> 01:19:42,611
+-No lo soportará.
+-Solo estás un poco oxidado.
+
+885
+01:19:42,694 --> 01:19:44,988
+No lo entiendes.
+No se trata de eso.
+
+886
+01:19:45,071 --> 01:19:49,201
+Puedo usar los interruptores,
+pero mi poder viene de aquí, viene de...
+
+887
+01:19:51,161 --> 01:19:52,537
+Y está roto.
+
+888
+01:19:53,705 --> 01:19:55,707
+Me siento como uno de mis alumnos.
+
+889
+01:19:56,082 --> 01:19:57,375
+Indefenso.
+
+890
+01:19:58,835 --> 01:20:02,088
+Fue un error venir acá abajo.
+Fue un error liberar a Erik.
+
+891
+01:20:02,172 --> 01:20:04,174
+Todo esto ha sido un maldito error.
+
+892
+01:20:04,257 --> 01:20:07,052
+Lo siento, Logan, pero enviaron
+al hombre incorrecto al pasado.
+
+893
+01:20:07,385 --> 01:20:08,595
+Tienes razón.
+
+894
+01:20:10,222 --> 01:20:11,556
+No soy el correcto.
+
+895
+01:20:12,724 --> 01:20:14,351
+De hecho, ibas a ser tú.
+
+896
+01:20:15,227 --> 01:20:18,271
+Pero yo era el único físicamente
+capaz de hacer el viaje.
+
+897
+01:20:19,689 --> 01:20:22,818
+Y no sé cuánto tiempo más
+pueda estar aquí.
+
+898
+01:20:22,901 --> 01:20:25,111
+Pero sí sé que hace mucho tiempo...
+
+899
+01:20:25,195 --> 01:20:28,198
+...de hecho, dentro de mucho tiempo...
+
+900
+01:20:29,115 --> 01:20:32,285
+...yo fui tu alumno más indefenso.
+
+901
+01:20:32,786 --> 01:20:35,330
+Y tú abriste mi mente.
+
+902
+01:20:35,413 --> 01:20:38,124
+Tú me mostraste lo que era.
+
+903
+01:20:38,208 --> 01:20:40,126
+Me mostraste lo que podía ser.
+
+904
+01:20:40,210 --> 01:20:43,922
+No sé cómo hacer eso por ti.
+Tienes razón. No lo sé.
+
+905
+01:20:46,216 --> 01:20:47,968
+Pero sé de alguien que podría hacerlo.
+
+906
+01:20:50,262 --> 01:20:53,056
+Busca dentro de mi mente.
+
+907
+01:20:53,557 --> 01:20:57,185
+Viste lo que le hice a Cerebro.
+No te conviene que entre a tu mente.
+
+908
+01:20:57,269 --> 01:20:59,855
+No puedes hacerme ningún daño
+que no me hayan hecho ya.
+
+909
+01:20:59,938 --> 01:21:00,939
+Anda.
+
+910
+01:21:12,659 --> 01:21:13,660
+Hola.
+
+911
+01:21:15,829 --> 01:21:17,414
+-Hola, Logan.
+-Hola, Jean.
+
+912
+01:21:18,164 --> 01:21:19,249
+Mátame.
+
+913
+01:21:19,332 --> 01:21:20,417
+Te amo.
+
+914
+01:21:23,587 --> 01:21:25,088
+Pobre...
+
+915
+01:21:26,965 --> 01:21:28,884
+-...pobre hombre.
+-Mira más allá de mí.
+
+916
+01:21:28,967 --> 01:21:31,386
+No, no quiero tu sufrimiento.
+
+917
+01:21:31,469 --> 01:21:33,513
+¡No quiero tu futuro!
+
+918
+01:21:33,597 --> 01:21:35,682
+Mira más allá de mi futuro.
+
+919
+01:21:35,765 --> 01:21:37,767
+Busca tu futuro.
+
+920
+01:21:41,438 --> 01:21:42,480
+Eso es.
+
+921
+01:21:42,981 --> 01:21:44,190
+Eso es.
+
+922
+01:21:45,775 --> 01:21:46,902
+Eso es.
+
+923
+01:22:35,241 --> 01:22:36,660
+Charles.
+
+924
+01:22:39,037 --> 01:22:40,246
+Charles.
+
+925
+01:22:44,709 --> 01:22:46,878
+Así que esto nos depara el futuro.
+
+926
+01:22:48,380 --> 01:22:50,006
+Erik tenía razón.
+
+927
+01:22:50,882 --> 01:22:52,968
+La humanidad nos hace esto.
+
+928
+01:22:53,051 --> 01:22:55,887
+No si les mostramos un camino mejor.
+
+929
+01:22:56,846 --> 01:22:58,306
+¿Aún lo crees?
+
+930
+01:22:58,390 --> 01:23:01,351
+El que alguien tropiece
+y pierda el camino...
+
+931
+01:23:01,434 --> 01:23:04,020
+...no significa que esté
+perdido para siempre.
+
+932
+01:23:04,688 --> 01:23:08,441
+A veces todos necesitamos
+un poco de ayuda.
+
+933
+01:23:09,442 --> 01:23:11,236
+Ya no soy quien era.
+
+934
+01:23:13,446 --> 01:23:15,281
+Abrí mi mente...
+
+935
+01:23:16,074 --> 01:23:18,451
+...y casi acaba conmigo.
+
+936
+01:23:18,535 --> 01:23:20,328
+Tienes miedo...
+
+937
+01:23:20,412 --> 01:23:22,789
+...y Cerebro lo sabe.
+
+938
+01:23:23,123 --> 01:23:25,125
+Todas esas voces...
+
+939
+01:23:27,252 --> 01:23:29,921
+Tanto...
+
+940
+01:23:30,922 --> 01:23:32,298
+...dolor.
+
+941
+01:23:32,382 --> 01:23:35,385
+No es su dolor al que temes.
+
+942
+01:23:35,969 --> 01:23:38,054
+Es al tuyo, Charles.
+
+943
+01:23:39,180 --> 01:23:41,975
+Y aunque te provoque temor...
+
+944
+01:23:42,058 --> 01:23:44,811
+...ese dolor te hará más fuerte.
+
+945
+01:23:45,270 --> 01:23:48,231
+Si te permites sentirlo...
+
+946
+01:23:48,314 --> 01:23:50,233
+...aceptarlo...
+
+947
+01:23:51,317 --> 01:23:55,488
+...te hará más poderoso
+de lo que jamás hayas imaginado.
+
+948
+01:23:55,572 --> 01:23:59,200
+Es el don más grande que tenemos...
+
+949
+01:23:59,284 --> 01:24:02,579
+...soportar el dolor sin derrumbarnos.
+
+950
+01:24:03,121 --> 01:24:04,873
+Y surge...
+
+951
+01:24:04,956 --> 01:24:07,292
+...del más humano de los poderes.
+
+952
+01:24:08,585 --> 01:24:09,586
+La esperanza.
+
+953
+01:24:19,179 --> 01:24:20,305
+Por favor...
+
+954
+01:24:21,014 --> 01:24:25,060
+...Charles, necesitamos que
+recuperes la esperanza.
+
+955
+01:24:33,985 --> 01:24:35,779
+¿Encontraste lo que buscabas?
+
+956
+01:24:42,118 --> 01:24:43,453
+Ya funciona de nuevo.
+
+957
+01:24:43,536 --> 01:24:44,537
+Sí.
+
+958
+01:24:46,039 --> 01:24:47,499
+Es verdad.
+
+959
+01:26:27,974 --> 01:26:29,976
+Ha perdido demasiada sangre.
+
+960
+01:26:30,059 --> 01:26:33,688
+-No puede seguir así.
+-No tenemos opción, Bobby.
+
+961
+01:26:33,771 --> 01:26:35,565
+-Podemos despertarlo.
+-¡No!
+
+962
+01:26:36,858 --> 01:26:38,651
+Necesitan más tiempo.
+
+963
+01:26:38,735 --> 01:26:40,320
+Tuve...
+
+964
+01:26:41,237 --> 01:26:43,364
+...un vistazo al pasado.
+
+965
+01:26:43,448 --> 01:26:45,033
+Si despertamos a Logan ahora...
+
+966
+01:26:45,116 --> 01:26:48,536
+...nuestro destino podría
+dar un giro aún más oscuro.
+
+967
+01:26:48,620 --> 01:26:50,288
+Necesitan más tiempo.
+
+968
+01:27:09,641 --> 01:27:11,434
+Raven, detente.
+
+969
+01:27:12,310 --> 01:27:13,603
+Deja de huir.
+
+970
+01:27:14,187 --> 01:27:15,605
+¿Charles?
+
+971
+01:27:17,482 --> 01:27:18,608
+¿Dónde estás?
+
+972
+01:27:18,691 --> 01:27:19,859
+En la casa...
+
+973
+01:27:19,943 --> 01:27:21,694
+...donde deberías estar.
+
+974
+01:27:21,778 --> 01:27:23,821
+Necesito que vengas a casa.
+
+975
+01:27:24,656 --> 01:27:26,658
+Sé lo que necesito hacer.
+
+976
+01:27:30,453 --> 01:27:31,955
+Si matas a Trask...
+
+977
+01:27:32,038 --> 01:27:33,831
+...crearás a muchos más como él.
+
+978
+01:27:34,332 --> 01:27:37,835
+-También los mataré a ellos.
+-Son palabras de Erik, no tuyas.
+
+979
+01:27:41,881 --> 01:27:44,592
+La chica con la que crecí
+era incapaz de matar.
+
+980
+01:27:44,676 --> 01:27:47,845
+Era buena, justa, compasiva.
+
+981
+01:27:49,347 --> 01:27:50,974
+Siento compasión.
+
+982
+01:27:51,057 --> 01:27:52,809
+Pero no por Trask.
+
+983
+01:27:52,892 --> 01:27:54,852
+Ha asesinado a demasiados
+de los nuestros.
+
+984
+01:27:58,564 --> 01:28:00,608
+Paralízala, Charles.
+Métete en su cabeza.
+
+985
+01:28:00,692 --> 01:28:02,151
+No me deja entrar.
+
+986
+01:28:02,235 --> 01:28:04,862
+Apenas puedo continuar.
+Aún no tengo fuerza suficiente.
+
+987
+01:28:13,538 --> 01:28:15,206
+Sé lo que Trask ha hecho...
+
+988
+01:28:15,873 --> 01:28:18,084
+...pero matarlo no los
+traerá de regreso.
+
+989
+01:28:18,584 --> 01:28:21,921
+Te llevará a un camino sin retorno.
+
+990
+01:28:22,338 --> 01:28:24,465
+Un ciclo de muerte sin fin.
+
+991
+01:28:24,549 --> 01:28:28,219
+Nosotros y ellos,
+hasta que no quede nada.
+
+992
+01:28:29,178 --> 01:28:32,432
+Pero podemos evitarlo,
+ahora mismo, tú y yo.
+
+993
+01:28:34,017 --> 01:28:36,978
+Solo tienes que volver a casa.
+
+994
+01:28:38,229 --> 01:28:39,605
+¿Tengo que?
+
+995
+01:28:40,356 --> 01:28:42,608
+No has cambiado nada, Charles.
+
+996
+01:28:43,067 --> 01:28:44,235
+Como te dije...
+
+997
+01:28:44,569 --> 01:28:46,863
+...sé exactamente qué tengo que hacer.
+
+998
+01:29:02,295 --> 01:29:03,463
+¿Dónde está?
+
+999
+01:29:03,546 --> 01:29:06,132
+En un aeropuerto, abordando un avión.
+
+1000
+01:29:06,215 --> 01:29:07,342
+¿Hacia dónde?
+
+1001
+01:29:10,470 --> 01:29:12,221
+A Washington, D.C.
+
+1002
+01:29:13,890 --> 01:29:17,435
+Oigan, hay algo que
+necesito mostrarles.
+
+1003
+01:29:19,896 --> 01:29:21,814
+Volveremos en el tiempo.
+
+1004
+01:29:21,898 --> 01:29:24,192
+Programé el sistema
+para grabar cualquier
+
+1005
+01:29:24,275 --> 01:29:26,861
+noticia sobre París en
+las tres televisoras.
+
+1006
+01:29:26,944 --> 01:29:29,989
+-Y la televisión pública.
+-¿De las tres? Increíble.
+
+1007
+01:29:30,073 --> 01:29:31,783
+Sí, y la televisión pública.
+
+1008
+01:29:32,700 --> 01:29:33,951
+Miren lo que encontré.
+
+1009
+01:29:34,285 --> 01:29:37,872
+Mañana, frente a la Casa Blanca,
+el Presidente dará el anuncio.
+
+1010
+01:29:37,955 --> 01:29:40,166
+Lo acompañará el Secretario
+de Defensa Laird...
+
+1011
+01:29:40,249 --> 01:29:43,878
+...e incluso solicitó la ayuda del
+renombrado científico Bolivar Trask...
+
+1012
+01:29:43,961 --> 01:29:47,048
+...su asesor especial en el
+combate al problema mutante.
+
+1013
+01:29:47,131 --> 01:29:48,383
+La Casa Blanca solicitó...
+
+1014
+01:29:48,466 --> 01:29:50,009
+Raven no se da cuenta...
+
+1015
+01:29:50,093 --> 01:29:53,679
+...de que si mata a Trask en un
+evento así, ante la mirada del mundo...
+
+1016
+01:29:55,098 --> 01:29:57,350
+Entonces vine desde
+muy lejos para nada.
+
+1017
+01:29:58,017 --> 01:29:59,352
+Y hay más malas noticias.
+
+1018
+01:29:59,435 --> 01:30:02,688
+Vi en un informe que hallaron
+rastros de su sangre en París.
+
+1019
+01:30:02,772 --> 01:30:05,525
+Es posible que ya tengan su ADN...
+
+1020
+01:30:05,608 --> 01:30:08,986
+-...que es lo único que necesitan.
+-Para crear a los Centinelas del futuro.
+
+1021
+01:30:12,323 --> 01:30:16,369
+Hay una teoría en física cuántica
+que dice que el tiempo es inmutable.
+
+1022
+01:30:16,452 --> 01:30:19,122
+Es como un río.
+Si lanzas una piedra, forma ondas...
+
+1023
+01:30:19,205 --> 01:30:21,666
+...pero la corriente
+siempre retoma su curso.
+
+1024
+01:30:22,458 --> 01:30:26,379
+No importa lo que hagas, el río
+siempre corre en la misma dirección.
+
+1025
+01:30:26,712 --> 01:30:27,922
+¿Qué intentas decir?
+
+1026
+01:30:28,005 --> 01:30:29,215
+Lo que digo es...
+
+1027
+01:30:30,299 --> 01:30:32,093
+...¿y si la guerra es inevitable?
+
+1028
+01:30:32,176 --> 01:30:34,011
+¿Y si ella debe matar a Trask?
+
+1029
+01:30:35,888 --> 01:30:38,141
+¿Y si simplemente ella es así?
+
+1030
+01:30:40,393 --> 01:30:43,980
+El que alguien tropiece
+y pierda el camino...
+
+1031
+01:30:44,564 --> 01:30:46,691
+...no significa que esté
+perdido para siempre.
+
+1032
+01:30:51,362 --> 01:30:53,781
+No, no creo en esa teoría, Hank.
+
+1033
+01:30:55,158 --> 01:30:57,869
+Y no puedo creer que ella
+simplemente sea así.
+
+1034
+01:30:59,579 --> 01:31:02,248
+Prepara el avión.
+Iremos a Washington.
+
+1035
+01:31:10,923 --> 01:31:13,301
+DEPARTAMENTO DE DEFENSA
+PENTÁGONO
+
+1036
+01:32:21,077 --> 01:32:22,078
+¿Estás bien?
+
+1037
+01:32:22,620 --> 01:32:23,746
+Mejor.
+
+1038
+01:32:28,167 --> 01:32:31,003
+Pase lo que pase hoy,
+prométeme algo.
+
+1039
+01:32:32,004 --> 01:32:35,299
+Entraste en mi mente y
+viste muchas cosas malas...
+
+1040
+01:32:35,758 --> 01:32:37,593
+...pero también viste lo bueno.
+
+1041
+01:32:38,636 --> 01:32:39,971
+A los X-Men.
+
+1042
+01:32:41,472 --> 01:32:43,474
+Prométeme que vas a buscarnos.
+
+1043
+01:32:44,976 --> 01:32:47,019
+Usa tu poder, reúnenos.
+
+1044
+01:32:47,520 --> 01:32:49,772
+Guíanos.
+Dirígenos.
+
+1045
+01:32:51,440 --> 01:32:53,901
+Storm. Scott.
+
+1046
+01:32:56,153 --> 01:32:57,363
+Jean.
+
+1047
+01:32:59,156 --> 01:33:00,825
+No olvides esos nombres.
+
+1048
+01:33:02,159 --> 01:33:03,619
+Hay muchos de nosotros.
+
+1049
+01:33:05,204 --> 01:33:07,665
+Te vamos a necesitar, Profesor.
+
+1050
+01:33:10,418 --> 01:33:12,712
+Haré lo que pueda.
+
+1051
+01:33:13,129 --> 01:33:14,505
+Con eso basta.
+
+1052
+01:33:16,716 --> 01:33:17,842
+Confía en mí.
+
+1053
+01:33:42,533 --> 01:33:44,910
+¡Doce cargadores
+vienen hacia acá, a 16 km!
+
+1054
+01:33:46,203 --> 01:33:47,371
+Nos encontraron.
+
+1055
+01:34:03,888 --> 01:34:06,474
+Miles de personas
+se reunirán aquí hoy.
+
+1056
+01:34:06,557 --> 01:34:09,143
+Vienen de todo el mundo
+a ser testigos de la historia...
+
+1057
+01:34:09,226 --> 01:34:12,229
+...junto con los reporteros
+de al menos 50 países.
+
+1058
+01:34:13,898 --> 01:34:14,899
+Gracias.
+
+1059
+01:34:17,568 --> 01:34:19,278
+Invitaciones, por favor.
+
+1060
+01:34:19,862 --> 01:34:21,155
+Sí, con gusto.
+
+1061
+01:34:21,238 --> 01:34:22,615
+Ellos dos vienen conmigo.
+
+1062
+01:34:22,698 --> 01:34:24,241
+-Adelante.
+-Gracias.
+
+1063
+01:34:31,374 --> 01:34:32,541
+¡Logan!
+
+1064
+01:34:32,625 --> 01:34:34,418
+Por favor, por acá, señor.
+
+1065
+01:35:01,070 --> 01:35:03,531
+Aún no la encuentro,
+pero tiene que estar aquí.
+
+1066
+01:35:03,614 --> 01:35:05,574
+El Presidente de los Estados Unidos.
+
+1067
+01:35:27,471 --> 01:35:29,306
+Compatriotas estadounidenses...
+
+1068
+01:35:29,640 --> 01:35:34,395
+...hoy nos enfrentamos a la mayor
+amenaza de nuestra historia...
+
+1069
+01:35:34,478 --> 01:35:35,646
+...los mutantes.
+
+1070
+01:35:38,691 --> 01:35:41,026
+Nos hemos preparado
+para esta amenaza.
+
+1071
+01:35:44,155 --> 01:35:47,450
+Usando las palabras inmortales
+de Robert Oppenheimer:
+
+1072
+01:35:47,950 --> 01:35:49,160
+"Observen.
+
+1073
+01:35:49,493 --> 01:35:52,705
+El mundo jamás volverá a ser el mismo".
+
+1074
+01:36:22,818 --> 01:36:24,028
+¿Puedo ayudarle?
+
+1075
+01:36:27,239 --> 01:36:28,574
+No, no puede.
+
+1076
+01:37:06,070 --> 01:37:07,363
+Aquí vienen.
+
+1077
+01:37:14,537 --> 01:37:16,247
+Es por ustedes, hermanos y hermanas.
+
+1078
+01:37:18,791 --> 01:37:19,834
+¿Raven?
+
+1079
+01:37:22,753 --> 01:37:23,754
+La tengo.
+
+1080
+01:37:24,255 --> 01:37:25,589
+Suéltame, Charles.
+
+1081
+01:37:27,716 --> 01:37:29,301
+Allá. ¿Lo ven?
+
+1082
+01:37:29,385 --> 01:37:31,679
+El guardia presidencial.
+A la izquierda del estrado.
+
+1083
+01:37:31,762 --> 01:37:32,763
+-Lo veo.
+-Vayan.
+
+1084
+01:37:53,659 --> 01:37:55,160
+¿Qué diablos hace?
+
+1085
+01:37:55,244 --> 01:37:56,787
+No le dije que los activara.
+
+1086
+01:37:56,871 --> 01:37:57,913
+Yo no lo hice.
+
+1087
+01:38:16,265 --> 01:38:18,726
+Raven, por favor, escúchame.
+
+1088
+01:38:18,809 --> 01:38:22,479
+Se nos dio una segunda oportunidad
+de definir quiénes somos.
+
+1089
+01:38:24,815 --> 01:38:26,317
+No lo hagas.
+
+1090
+01:38:29,778 --> 01:38:32,031
+Señores, no pueden
+pasar de este punto.
+
+1091
+01:38:39,622 --> 01:38:41,540
+No podemos detener a tantos.
+
+1092
+01:38:41,624 --> 01:38:44,293
+No, pero podemos retrasarlos.
+
+1093
+01:39:22,373 --> 01:39:24,208
+¡Erik!
+
+1094
+01:40:09,086 --> 01:40:10,254
+¡Storm!
+
+1095
+01:40:29,106 --> 01:40:30,566
+¡Rápido, rápido!
+
+1096
+01:40:46,582 --> 01:40:49,209
+-¡Rápido, rápido!
+-Alerta nivel 3.
+
+1097
+01:40:49,293 --> 01:40:51,920
+-Señor, código rojo.
+-¿Está lista la defensa aérea?
+
+1098
+01:40:52,004 --> 01:40:55,007
+-Todas las defensas listas.
+-¿Qué diablos pasó allá afuera?
+
+1099
+01:40:55,090 --> 01:40:57,176
+-Lo arreglaré.
+-Ya había dicho eso.
+
+1100
+01:40:57,259 --> 01:40:58,594
+Quería demostrar poder.
+
+1101
+01:40:58,677 --> 01:41:01,555
+Ahora todo el mundo sabe
+que no podemos protegerlos.
+
+1102
+01:41:01,638 --> 01:41:02,765
+Lo arreglaré.
+
+1103
+01:41:02,848 --> 01:41:04,099
+Más le vale.
+
+1104
+01:42:15,838 --> 01:42:16,922
+¡Charles!
+
+1105
+01:43:05,929 --> 01:43:07,556
+¿Todos están bien?
+
+1106
+01:43:41,131 --> 01:43:42,507
+¡No!
+
+1107
+01:43:46,261 --> 01:43:47,429
+¡Detrás de ustedes!
+
+1108
+01:44:32,015 --> 01:44:33,100
+¡Ahora!
+
+1109
+01:44:56,498 --> 01:44:59,418
+De seguro no debo
+preguntar algo así...
+
+1110
+01:44:59,501 --> 01:45:02,337
+...pero, en el futuro, ¿sobrevivo?
+
+1111
+01:45:02,879 --> 01:45:04,047
+No.
+
+1112
+01:45:05,757 --> 01:45:07,342
+Pero podemos cambiar eso.
+
+1113
+01:45:07,426 --> 01:45:08,593
+¿No es cierto?
+
+1114
+01:45:19,604 --> 01:45:21,273
+Cumplan su propósito.
+
+1115
+01:45:22,232 --> 01:45:23,567
+MUTANTE
+
+1116
+01:45:30,407 --> 01:45:31,908
+¿Dónde estás?
+
+1117
+01:45:49,092 --> 01:45:51,178
+¡Yo me encargo! ¡Vete!
+
+1118
+01:46:33,220 --> 01:46:34,805
+Dios mío, por favor, no.
+
+1119
+01:46:50,737 --> 01:46:52,948
+Sobreviviente, sí, cómo no.
+
+1120
+01:47:35,657 --> 01:47:37,033
+Uno de ellos está aquí.
+
+1121
+01:47:39,995 --> 01:47:41,705
+¡No, no, no!
+¡No lo maten!
+
+1122
+01:47:42,038 --> 01:47:43,039
+Lo necesito vivo.
+
+1123
+01:47:56,720 --> 01:47:58,013
+¿Qué diablos sucedió?
+
+1124
+01:49:06,081 --> 01:49:08,458
+Construyeron estas armas
+para destruirnos.
+
+1125
+01:49:09,376 --> 01:49:10,544
+¿Por qué?
+
+1126
+01:49:14,464 --> 01:49:17,467
+¿Porque le temen a nuestros poderes?
+
+1127
+01:49:18,134 --> 01:49:20,387
+Porque somos diferentes.
+
+1128
+01:49:21,763 --> 01:49:25,058
+La humanidad siempre
+ha temido a lo diferente.
+
+1129
+01:49:25,976 --> 01:49:27,352
+Estoy aquí para decirles...
+
+1130
+01:49:27,435 --> 01:49:28,812
+...para decirle al mundo...
+
+1131
+01:49:29,813 --> 01:49:32,065
+...que tienen razón al temernos.
+
+1132
+01:49:32,482 --> 01:49:34,150
+Nosotros somos el futuro.
+
+1133
+01:49:34,818 --> 01:49:37,571
+Nosotros heredaremos esta Tierra.
+
+1134
+01:49:37,654 --> 01:49:39,990
+Y quien se interponga
+en nuestro camino...
+
+1135
+01:49:40,073 --> 01:49:44,077
+...padecerá el mismo destino que estos
+hombres que tienen ante ustedes.
+
+1136
+01:49:50,917 --> 01:49:53,962
+Hoy debía ser una
+demostración de su poder.
+
+1137
+01:49:54,588 --> 01:49:56,756
+En vez de eso, les di un vistazo...
+
+1138
+01:49:56,840 --> 01:50:00,427
+...a la devastación que mi raza
+puede provocar a la suya.
+
+1139
+01:50:09,853 --> 01:50:11,855
+Que sea una advertencia al mundo.
+
+1140
+01:50:12,689 --> 01:50:15,275
+Y a mis hermanos y hermanas
+mutantes allá afuera...
+
+1141
+01:50:16,151 --> 01:50:17,527
+...les diré esto:
+
+1142
+01:50:18,194 --> 01:50:19,654
+Ya basta de ocultarnos.
+
+1143
+01:50:19,988 --> 01:50:21,990
+Ya basta de sufrir.
+
+1144
+01:50:22,657 --> 01:50:24,409
+Han vivido en las sombras...
+
+1145
+01:50:24,492 --> 01:50:27,495
+...avergonzados y con temor
+durante mucho tiempo.
+
+1146
+01:50:27,579 --> 01:50:28,872
+Salgan.
+
+1147
+01:50:29,205 --> 01:50:30,790
+Únanse a mí.
+
+1148
+01:50:30,874 --> 01:50:34,169
+Luchemos juntos en una
+hermandad de nuestra especie.
+
+1149
+01:50:34,836 --> 01:50:36,630
+Un nuevo mañana...
+
+1150
+01:50:37,839 --> 01:50:39,633
+...que comienza hoy.
+
+1151
+01:50:46,681 --> 01:50:48,892
+Tantos años desperdiciados...
+
+1152
+01:50:48,975 --> 01:50:51,019
+...peleando uno contra el otro, Charles.
+
+1153
+01:50:54,189 --> 01:50:57,651
+Poder recuperar
+un poco de tiempo valioso...
+
+1154
+01:51:36,606 --> 01:51:39,526
+-Señor Presidente.
+-Retírense. ¡Dije que se retiren!
+
+1155
+01:51:41,778 --> 01:51:43,613
+¿Quieres demostrar poder?
+
+1156
+01:51:43,697 --> 01:51:45,865
+Mátame. Está bien.
+
+1157
+01:51:45,949 --> 01:51:47,867
+Pero no lastimes a nadie más.
+
+1158
+01:52:00,422 --> 01:52:02,549
+Muy heroico, señor Presidente...
+
+1159
+01:52:03,133 --> 01:52:06,594
+...pero usted no pretendía perdonarnos
+la vida a ninguno de nosotros.
+
+1160
+01:52:06,970 --> 01:52:10,890
+El futuro de nuestra especie
+comienza ahora.
+
+1161
+01:52:15,145 --> 01:52:16,146
+MUTANTE
+
+1162
+01:52:19,941 --> 01:52:21,234
+MUTANTE MUTANTE
+
+1163
+01:52:45,842 --> 01:52:48,470
+-Solías tener mejor puntería.
+-Créeme, aún la tengo.
+
+1164
+01:53:02,108 --> 01:53:04,027
+¡Sal de mi cabeza, Charles!
+
+1165
+01:53:04,110 --> 01:53:05,111
+Raven.
+
+1166
+01:53:05,653 --> 01:53:07,781
+Por favor, no nos conviertas
+en el enemigo.
+
+1167
+01:53:07,864 --> 01:53:09,657
+Mira a tu alrededor.
+Ya lo somos.
+
+1168
+01:53:10,200 --> 01:53:12,118
+No todos.
+
+1169
+01:53:12,202 --> 01:53:16,790
+Hasta ahora no has hecho más que
+salvar la vida de estos hombres.
+
+1170
+01:53:17,707 --> 01:53:20,376
+Puedes mostrarles un camino mejor.
+
+1171
+01:53:23,880 --> 01:53:25,548
+Paralízala, Charles.
+
+1172
+01:53:27,509 --> 01:53:31,179
+He intentado controlarte
+desde el día que nos conocimos...
+
+1173
+01:53:31,513 --> 01:53:33,556
+...y mira a dónde nos ha llevado.
+
+1174
+01:53:35,683 --> 01:53:38,645
+Todo lo que suceda ahora...
+
+1175
+01:53:39,229 --> 01:53:40,897
+...está en tus manos.
+
+1176
+01:53:45,360 --> 01:53:48,404
+Tengo fe en ti, Raven.
+
+1177
+01:55:26,836 --> 01:55:29,172
+Es todo tuyo, Charles.
+
+1178
+01:55:56,658 --> 01:55:59,285
+Si permites que me capturen,
+estoy muerto.
+
+1179
+01:55:59,369 --> 01:56:00,495
+Lo sabes.
+
+1180
+01:56:01,371 --> 01:56:02,497
+Lo sé.
+
+1181
+01:56:05,041 --> 01:56:06,709
+Adiós, viejo amigo.
+
+1182
+01:56:09,295 --> 01:56:10,797
+Adiós, Erik.
+
+1183
+01:56:44,372 --> 01:56:46,749
+¿Estás seguro de que
+debes dejarlos ir?
+
+1184
+01:56:47,417 --> 01:56:48,459
+Sí.
+
+1185
+01:56:49,377 --> 01:56:51,337
+Tengo esperanzas en ellos.
+
+1186
+01:56:52,380 --> 01:56:56,217
+Llegará el día, Hank,
+en que estemos todos juntos.
+
+1187
+01:57:00,346 --> 01:57:01,848
+¿Qué hay de Logan?
+
+1188
+01:58:17,924 --> 01:58:21,511
+Buckminster Fuller es un
+gran ejemplo de un arquitecto...
+
+1189
+01:58:21,594 --> 01:58:25,848
+...cuyas ideas eran muy similares
+a las de un futuro utópico.
+
+1190
+01:58:31,813 --> 01:58:34,357
+Buenos días, Logan.
+Se te hizo tarde.
+
+1191
+01:58:44,659 --> 01:58:46,119
+Buen provecho.
+
+1192
+01:58:46,202 --> 01:58:47,453
+-Buen trabajo.
+-Gracias.
+
+1193
+01:58:47,537 --> 01:58:48,871
+Muy buen trabajo.
+
+1194
+01:58:49,872 --> 01:58:51,124
+Storm.
+
+1195
+01:59:22,572 --> 01:59:23,573
+Jean.
+
+1196
+01:59:25,032 --> 01:59:26,159
+Hola, Logan.
+
+1197
+01:59:27,034 --> 01:59:28,161
+Jean.
+
+1198
+01:59:28,703 --> 01:59:29,912
+¿Estás bien?
+
+1199
+01:59:32,248 --> 01:59:33,332
+Estás aquí.
+
+1200
+01:59:34,333 --> 01:59:35,918
+¿Dónde más podría estar?
+
+1201
+01:59:40,548 --> 01:59:41,757
+Tranquilo, amigo.
+
+1202
+01:59:44,051 --> 01:59:45,845
+Hay cosas que nunca cambian.
+
+1203
+01:59:47,763 --> 01:59:49,557
+Me da gusto verte, Scott.
+
+1204
+01:59:52,268 --> 01:59:53,853
+Te veo al rato, Jean.
+
+1205
+01:59:57,857 --> 01:59:58,900
+Profesor.
+
+1206
+01:59:59,775 --> 02:00:02,862
+Logan, ¿todo está bien?
+
+1207
+02:00:06,032 --> 02:00:07,074
+Sí.
+
+1208
+02:00:08,618 --> 02:00:10,411
+Sí, creo que sí.
+
+1209
+02:00:27,094 --> 02:00:28,471
+Lo hiciste.
+
+1210
+02:00:28,554 --> 02:00:29,680
+¿Qué cosa?
+
+1211
+02:00:29,764 --> 02:00:31,724
+Logan, ¿no tienes que ir
+a dar una clase?
+
+1212
+02:00:32,433 --> 02:00:34,060
+¿Dar una clase?
+
+1213
+02:00:34,977 --> 02:00:36,062
+Historia.
+
+1214
+02:00:36,729 --> 02:00:37,813
+¿Historia?
+
+1215
+02:00:38,940 --> 02:00:41,067
+En realidad, necesito ayuda con eso.
+
+1216
+02:00:41,150 --> 02:00:42,485
+¿Con qué?
+
+1217
+02:00:42,860 --> 02:00:46,656
+Con todo lo que ha sucedido desde 1973.
+
+1218
+02:00:51,327 --> 02:00:54,413
+Creo que la historia que conozco
+es un poco diferente.
+
+1219
+02:00:55,748 --> 02:00:57,333
+Bienvenido de vuelta.
+
+1220
+02:01:00,169 --> 02:01:01,837
+Me da gusto verte, Charles.
+
+1221
+02:01:03,172 --> 02:01:04,840
+Me da gusto verlos a todos.
+
+1222
+02:01:05,174 --> 02:01:06,217
+Pues...
+
+1223
+02:01:07,134 --> 02:01:09,470
+...tenía que cumplir mi promesa.
+
+1224
+02:01:10,513 --> 02:01:14,016
+Tú y yo tenemos
+que ponernos al día.
+
+1225
+02:01:14,642 --> 02:01:15,643
+Sí.
+
+1226
+02:01:19,855 --> 02:01:22,358
+¿Qué es lo último que recuerdas?
+
+1227
+02:01:27,029 --> 02:01:28,322
+Que me ahogo.
+
+1228
+02:01:37,498 --> 02:01:38,708
+El pasado.
+
+1229
+02:01:40,042 --> 02:01:41,127
+Un mundo nuevo...
+
+1230
+02:01:41,210 --> 02:01:43,170
+...e incierto.
+
+1231
+02:01:54,056 --> 02:01:56,058
+MUTANTE SALVA AL PRESIDENTE
+
+1232
+02:01:56,142 --> 02:01:57,310
+Un mundo de posibilidades inagotables.
+
+1233
+02:01:57,393 --> 02:01:58,394
+PROGRAMA CENTINELA CANCELADO
+
+1234
+02:01:58,477 --> 02:01:59,645
+TRASK ARRESTADO POR VENDER
+SECRETOS MILITARES
+
+1235
+02:01:59,729 --> 02:02:01,188
+E infinitos resultados.
+
+1236
+02:02:03,232 --> 02:02:05,568
+-No puede ser.
+-¡Está vivo!
+
+1237
+02:02:10,364 --> 02:02:13,159
+A nuestro futuro lo definen
+incontables decisiones.
+
+1238
+02:02:13,993 --> 02:02:16,454
+Cada decisión, cada momento...
+
+1239
+02:02:16,537 --> 02:02:19,332
+...una pequeña onda
+en el río del tiempo.
+
+1240
+02:02:19,415 --> 02:02:21,542
+¿Qué quiere que hagamos
+con él, mayor Stryker?
+
+1241
+02:02:22,084 --> 02:02:23,461
+Con suficientes ondas...
+
+1242
+02:02:23,919 --> 02:02:25,713
+...puedes cambiar la marea.
+
+1243
+02:02:26,297 --> 02:02:28,132
+Yo me encargo de él.
+
+1244
+02:02:28,215 --> 02:02:31,761
+Pues el futuro nunca está definido.
+
+1245
+02:11:32,134 --> 02:11:33,135
+Traducción: Bárbara Morelos-Zaragoza B.
+Jesús Vallejo
+
