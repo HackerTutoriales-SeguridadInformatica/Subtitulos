@@ -12,16 +12,16 @@ TREINTA NAVIDADES ATRÁS
 
 4
 00:01:10,458 --> 00:01:12,166
-{\an8}Todo va a estar bien.
+Todo va a estar bien.
 
 5
 00:01:23,500 --> 00:01:27,666
-{\an8}Hoy vamos a conocer
+Hoy vamos a conocer
 un nuevo alumno, Aubrey Flint.
 
 6
 00:01:27,750 --> 00:01:29,541
-{\an8}Vino de Francia.
+Vino de Francia.
 
 7
 00:01:56,375 --> 00:01:58,041
@@ -29,35 +29,35 @@ NAPOLEÓN
 
 8
 00:02:09,291 --> 00:02:10,416
-{\an8}Te amo.
+Te amo.
 
 9
 00:02:11,125 --> 00:02:12,000
-{\an8}Te amo.
+Te amo.
 
 10
 00:03:02,583 --> 00:03:04,666
-{\an8}Napoleón. ¡Qué genial!
+Napoleón. ¡Qué genial!
 
 11
 00:03:12,291 --> 00:03:13,625
-{\an8}¡Mamá! ¡Mira!
+¡Mamá! ¡Mira!
 
 12
 00:03:13,708 --> 00:03:15,083
-{\an8}¡Napoleón!
+¡Napoleón!
 
 13
 00:03:17,750 --> 00:03:18,625
-{\an8}¿Mamá?
+¿Mamá?
 
 14
 00:03:18,708 --> 00:03:20,291
-{\an8}¡Mamá, despierta!
+¡Mamá, despierta!
 
 15
 00:03:21,666 --> 00:03:23,708
-{\an8}¡Mamá! ¡Despierta!
+¡Mamá! ¡Despierta!
 
 16
 00:03:31,875 --> 00:03:33,500
@@ -87,7 +87,7 @@ calmarían los ánimos.
 
 22
 00:04:59,791 --> 00:05:02,250
-{\an8}Sigamos adelante, Pequeño Cabo.
+Sigamos adelante, Pequeño Cabo.
 
 23
 00:05:08,291 --> 00:05:09,125
@@ -866,7 +866,7 @@ Va a ser tranquilo.
 
 201
 00:16:43,083 --> 00:16:44,125
-{\an8}PROHIBIDOS LOS NIÑOS
+PROHIBIDOS LOS NIÑOS
 
 202
 00:16:52,541 --> 00:16:54,375
@@ -3595,7 +3595,7 @@ Grace, Leon, ¿les gustaría ayudar?
 
 825
 00:57:53,125 --> 00:57:55,375
-{\an8}CUENTO DE NAVIDAD
+CUENTO DE NAVIDAD
 24 DE DICIEMBRE, EN EL SALÓN
 
 826
