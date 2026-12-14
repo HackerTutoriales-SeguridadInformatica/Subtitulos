@@ -1,0 +1,7366 @@
+﻿1
+00:00:19,291 --> 00:00:20,208
+Bueno.
+
+2
+00:00:24,958 --> 00:00:27,833
+Quédate detrás de mí.
+Mantengan sus posiciones.
+
+3
+00:00:29,000 --> 00:00:31,874
+Joy, soy la detective Jackson,
+policía de Nueva York.
+
+4
+00:00:31,875 --> 00:00:34,332
+- ¡Oye, cuidadito!
+- ¿Qué? Perdón.
+
+5
+00:00:34,333 --> 00:00:37,583
+- Manos donde pueda verlas.
+- Mucho gusto, detective.
+
+6
+00:00:38,291 --> 00:00:39,500
+¿Tiene un buen día?
+
+7
+00:00:40,791 --> 00:00:41,916
+Podría mejorar.
+
+8
+00:00:42,791 --> 00:00:46,332
+Bueno, si en parte es por mi culpa,
+lo siento mucho.
+
+9
+00:00:46,333 --> 00:00:48,415
+En parte no. Es tu culpa.
+
+10
+00:00:48,416 --> 00:00:49,582
+Sí.
+
+11
+00:00:49,583 --> 00:00:52,041
+Levanta las manos y acércate despacio.
+
+12
+00:00:52,833 --> 00:00:54,166
+Disculpe, detective.
+
+13
+00:00:57,750 --> 00:00:59,500
+¡Joy! ¡No!
+
+14
+00:01:03,166 --> 00:01:07,250
+UN MAL DÍA
+
+15
+00:01:08,000 --> 00:01:11,375
+{\an8}8 HORAS ANTES
+
+16
+00:01:22,333 --> 00:01:25,333
+<i>Olvida lo que sea que te haya pasado ayer.</i>
+
+17
+00:01:25,833 --> 00:01:27,915
+<i>Concéntrate en el presente.</i>
+
+18
+00:01:27,916 --> 00:01:30,290
+{\an8}<i>Tienes que tomarte un momento</i>
+
+19
+00:01:30,291 --> 00:01:33,957
+{\an8}<i>para respirar y recordar
+que todo está bien.</i>
+
+20
+00:01:33,958 --> 00:01:36,125
+{\an8}<i>Todo está bien.</i>
+
+21
+00:01:36,958 --> 00:01:40,457
+<i>Ahora, "Los cinco grandes errores
+que cometes con tus hijos</i>
+
+22
+00:01:40,458 --> 00:01:42,499
+<i>y por qué el daño ya está hecho".</i>
+
+23
+00:01:42,500 --> 00:01:43,958
+<i>El pódcast de esta…</i>
+
+24
+00:01:48,791 --> 00:01:51,957
+- ¡Mamá! ¿Tienes mi cargador?
+- ¿Y mis medias?
+
+25
+00:01:51,958 --> 00:01:53,208
+¡Ya voy!
+
+26
+00:01:55,208 --> 00:02:00,082
+<i>Es una hermosa mañana en Nueva York.
+Brilla el sol y el día está perfecto.</i>
+
+27
+00:02:00,083 --> 00:02:01,290
+TIENE 83, SÉ AMABLE
+
+28
+00:02:01,291 --> 00:02:04,875
+<i>Cuidado, no llames a la desgracia.
+Algo podría salir mal.</i>
+
+29
+00:02:05,458 --> 00:02:06,457
+<i>¿Hola?</i>
+
+30
+00:02:06,458 --> 00:02:07,499
+Hola, abuelo.
+
+31
+00:02:07,500 --> 00:02:10,832
+- <i>¿Hola? ¿Joy?</i>
+- Es videollamada. No va en el oído.
+
+32
+00:02:10,833 --> 00:02:12,749
+<i>Cielos, ¿ahora cómo cuelgo?</i>
+
+33
+00:02:12,750 --> 00:02:16,832
+Solo te llamé para recordarte
+que Kristina te recogerá a las 10 a. m.
+
+34
+00:02:16,833 --> 00:02:20,040
+<i>No iré a ningún lado con esa espía rusa.</i>
+
+35
+00:02:20,041 --> 00:02:21,041
+<i>Hoy no.</i>
+
+36
+00:02:21,541 --> 00:02:24,415
+Es auxiliar médica y te lleva a diálisis.
+
+37
+00:02:24,416 --> 00:02:27,624
+<i>¿Por qué quieren que viva tanto tiempo?</i>
+
+38
+00:02:27,625 --> 00:02:30,916
+Así que vístete.
+Parte superior e inferior. Te quiero.
+
+39
+00:02:32,125 --> 00:02:33,458
+Hola. ¿Un licuado?
+
+40
+00:02:34,333 --> 00:02:36,124
+¿Hoy no preparas panqueques?
+
+41
+00:02:36,125 --> 00:02:39,915
+- Prefieres los licuados.
+- Así que fingirás que todo está bien.
+
+42
+00:02:39,916 --> 00:02:42,457
+No. Todo está realmente bien.
+
+43
+00:02:42,458 --> 00:02:45,165
+Y no digas nada
+que ponga mal a tu hermana.
+
+44
+00:02:45,166 --> 00:02:47,790
+- Claro.
+- ¿Por qué no enciende?
+
+45
+00:02:47,791 --> 00:02:49,832
+- ¡Mamá!
+- ¿Sí?
+
+46
+00:02:49,833 --> 00:02:51,332
+- ¿Qué?
+- Buenas noticias.
+
+47
+00:02:51,333 --> 00:02:53,874
+Cinco de mi equipo de fútbol
+tienen diarrea.
+
+48
+00:02:53,875 --> 00:02:55,999
+- ¡Dios mío! ¡Qué mal!
+- Qué asco.
+
+49
+00:02:56,000 --> 00:02:57,249
+No, es genial.
+
+50
+00:02:57,250 --> 00:02:59,915
+¿Ahora "diarrea" tiene otro significado?
+
+51
+00:02:59,916 --> 00:03:02,207
+- No…
+- ¡Significa que podré jugar!
+
+52
+00:03:02,208 --> 00:03:03,500
+¿Cómo dices?
+
+53
+00:03:04,041 --> 00:03:06,415
+- ¿Vas a jugar? ¿En el campo?
+- ¡Sí!
+
+54
+00:03:06,416 --> 00:03:09,499
+¡Fabuloso! ¡Qué orgullo, mi amor! ¿Viste?
+
+55
+00:03:09,500 --> 00:03:12,749
+Lo pusiste en tu tablero de sueños,
+te esforzaste
+
+56
+00:03:12,750 --> 00:03:14,957
+y, en dos años y medio, lo lograste.
+
+57
+00:03:14,958 --> 00:03:17,500
+- ¿Vendrás a verme?
+- Cariño, es que…
+
+58
+00:03:18,500 --> 00:03:23,165
+Tengo muchísimas ganas de ir a verte,
+pero hoy tengo que trabajar.
+
+59
+00:03:23,166 --> 00:03:25,582
+Pero ¿no es que la familia siempre está?
+
+60
+00:03:25,583 --> 00:03:30,541
+Sí, pero no puedo pedir más días libres
+o mi jefe me quitará turnos y…
+
+61
+00:03:33,291 --> 00:03:34,582
+Iré el próximo, ¿sí?
+
+62
+00:03:34,583 --> 00:03:37,957
+No volverá a pasar
+que toda la defensa tenga diarrea.
+
+63
+00:03:37,958 --> 00:03:39,250
+No lo sabes.
+
+64
+00:03:40,166 --> 00:03:43,499
+- Quizás tu hermana quiera ir.
+- Mamá, ¿y yo qué hice?
+
+65
+00:03:43,500 --> 00:03:44,874
+No.
+
+66
+00:03:44,875 --> 00:03:46,333
+Quiero que tú vengas.
+
+67
+00:03:47,833 --> 00:03:48,957
+Mi amor…
+
+68
+00:03:48,958 --> 00:03:51,583
+Papá siempre iba a todos mis partidos.
+
+69
+00:03:58,500 --> 00:03:59,457
+Bueno, iré.
+
+70
+00:03:59,458 --> 00:04:00,457
+¿En serio?
+
+71
+00:04:00,458 --> 00:04:02,332
+- Sí.
+- ¿Lo prometes?
+
+72
+00:04:02,333 --> 00:04:03,499
+Lo prometo.
+
+73
+00:04:03,500 --> 00:04:04,708
+¿Con el meñique?
+
+74
+00:04:06,458 --> 00:04:07,874
+Con el meñique.
+
+75
+00:04:07,875 --> 00:04:11,790
+- Espera. No sabes el saludo especial.
+- ¿Qué? ¿Hablas en serio?
+
+76
+00:04:11,791 --> 00:04:15,500
+Sí que lo sé. Era la más diestra
+con las manos en la uni.
+
+77
+00:04:16,083 --> 00:04:18,624
+- ¿Qué?
+- No seas mal pensada.
+
+78
+00:04:18,625 --> 00:04:19,832
+Claro.
+
+79
+00:04:19,833 --> 00:04:21,290
+- Iré por mis cosas.
+- Sí.
+
+80
+00:04:21,291 --> 00:04:24,666
+- ¿Tu uniforme está limpio?
+- Siempre.
+
+81
+00:04:25,875 --> 00:04:26,958
+¿Y tu jefe?
+
+82
+00:04:31,541 --> 00:04:34,165
+Bueno, trabajaré en la hora de almuerzo,
+
+83
+00:04:34,166 --> 00:04:38,332
+le rogaré a Roman que me dé la tarde libre
+y volveré en hora pico.
+
+84
+00:04:38,333 --> 00:04:39,916
+Ya lo resolviste todo.
+
+85
+00:04:43,625 --> 00:04:46,790
+Tienes razón. Todo está perfecto.
+
+86
+00:04:46,791 --> 00:04:49,333
+¿No quieres? Apenas se derramó…
+
+87
+00:04:53,125 --> 00:04:55,541
+¡Chicas! ¡Vamos a llegar tarde!
+
+88
+00:04:57,000 --> 00:04:59,124
+Claro. ¿Ahora qué?
+
+89
+00:04:59,125 --> 00:05:01,541
+Ninguna actualización.
+No quiero perder mis fotos.
+
+90
+00:05:10,375 --> 00:05:11,541
+¿Quién es?
+
+91
+00:05:12,125 --> 00:05:13,832
+- Casey.
+- ¿Quién es Casey?
+
+92
+00:05:13,833 --> 00:05:15,749
+Solo un amigo, mamá.
+
+93
+00:05:15,750 --> 00:05:16,916
+Fabuloso.
+
+94
+00:05:17,833 --> 00:05:20,290
+- Iré a conocerlo.
+- ¿A conocerlo? ¿Qué?
+
+95
+00:05:20,291 --> 00:05:21,540
+SEGURIDAD VIAL
+
+96
+00:05:21,541 --> 00:05:22,875
+No le des ese folleto…
+
+97
+00:05:29,750 --> 00:05:30,625
+Bueno.
+
+98
+00:05:36,750 --> 00:05:38,374
+Hola. ¿Casey?
+
+99
+00:05:38,375 --> 00:05:39,457
+- Hola.
+- Hola.
+
+100
+00:05:39,458 --> 00:05:41,916
+Soy Joy, la mamá de Bella. ¿Cómo estás?
+
+101
+00:05:42,708 --> 00:05:44,165
+Bien, aquí fluyendo.
+
+102
+00:05:44,166 --> 00:05:47,082
+Espero que fluyas
+dentro del límite de velocidad.
+
+103
+00:05:47,083 --> 00:05:48,749
+- ¿Me entiendes, bro?
+- Sí.
+
+104
+00:05:48,750 --> 00:05:51,457
+Te dije que no te estacionaras
+en la puerta.
+
+105
+00:05:51,458 --> 00:05:53,457
+Hola, Bella.
+
+106
+00:05:53,458 --> 00:05:56,915
+Según investigaciones,
+cuando un adolescente lleva a otro…
+
+107
+00:05:56,916 --> 00:06:00,040
+Escucha. El riesgo
+de accidentes fatales se duplica.
+
+108
+00:06:00,041 --> 00:06:01,499
+- Se duplica.
+- ¿Sabías?
+
+109
+00:06:01,500 --> 00:06:04,790
+- No.
+- Medítalo mientras conduces con mi hija.
+
+110
+00:06:04,791 --> 00:06:07,165
+- ¿Entendido?
+- No se preocupe, Sra. B.
+
+111
+00:06:07,166 --> 00:06:10,583
+Conduzco bien. No hubo heridos
+en ninguno de mis choques.
+
+112
+00:06:11,708 --> 00:06:13,040
+Está bromeando.
+
+113
+00:06:13,041 --> 00:06:14,207
+Qué gracioso.
+
+114
+00:06:14,208 --> 00:06:17,165
+Si no quieres que me lleven,
+¿por qué no me…?
+
+115
+00:06:17,166 --> 00:06:21,124
+Para conducir, debes distinguir
+una vía de acceso de una de salida.
+
+116
+00:06:21,125 --> 00:06:23,582
+- Solo me pasó una vez.
+- Una es mucho.
+
+117
+00:06:23,583 --> 00:06:26,999
+- Ya vámonos, Casey.
+- Espera. Oye… Bella, te quiero.
+
+118
+00:06:27,000 --> 00:06:28,458
+- Yo también.
+- Bueno.
+
+119
+00:06:31,583 --> 00:06:32,749
+{\an8}VE DESPACIO
+
+120
+00:06:32,750 --> 00:06:34,165
+¡Cuidado!
+
+121
+00:06:34,166 --> 00:06:35,125
+¡Upsi!
+
+122
+00:06:39,458 --> 00:06:42,624
+Ni te molestes.
+Los niños ya no le importan a nadie.
+
+123
+00:06:42,625 --> 00:06:45,374
+Solo piensan en sí mismos
+y sus novias de IA.
+
+124
+00:06:45,375 --> 00:06:48,665
+No sé. Prefiero pensar
+que la mayoría es buena gente.
+
+125
+00:06:48,666 --> 00:06:51,916
+Es que no usas apps de citas.
+No ves lo mismo que yo.
+
+126
+00:06:52,875 --> 00:06:53,958
+Da asco.
+
+127
+00:06:57,208 --> 00:06:59,957
+- ¿Es en serio?
+- Vaya… ¡Señor Crombie!
+
+128
+00:06:59,958 --> 00:07:03,915
+{\an8}¿Cómo puede ser?
+¿Una cara tan apuesta en el suelo?
+
+129
+00:07:03,916 --> 00:07:05,082
+¡Concejal!
+
+130
+00:07:05,083 --> 00:07:06,791
+No. Aborto misión.
+
+131
+00:07:07,375 --> 00:07:08,916
+¿Podría…?
+
+132
+00:07:10,125 --> 00:07:12,165
+Es un segundo. Solo quería…
+
+133
+00:07:12,166 --> 00:07:14,375
+- No…
+- Permítame ayudarlo.
+
+134
+00:07:15,125 --> 00:07:17,082
+¡Más despacio! Sr. Crombie…
+
+135
+00:07:17,083 --> 00:07:18,415
+- ¡Joy!
+- Hola.
+
+136
+00:07:18,416 --> 00:07:20,624
+Eras tú. Pensé que eran pájaros.
+
+137
+00:07:20,625 --> 00:07:23,082
+No, eran llantas chirriando
+a gran velocidad.
+
+138
+00:07:23,083 --> 00:07:26,540
+- Por cierto, ¿hay novedades de…?
+- La señal de pare.
+
+139
+00:07:26,541 --> 00:07:29,707
+Joy, no paro de pensar
+en la señal de pare.
+
+140
+00:07:29,708 --> 00:07:32,332
+Necesitaría una señal de pare
+en el cerebro.
+
+141
+00:07:32,333 --> 00:07:36,207
+No es la primera vez que me lo dice,
+pero no veo la señal.
+
+142
+00:07:36,208 --> 00:07:40,124
+Me encantaría que hubiera una señal,
+pero te hago una pregunta.
+
+143
+00:07:40,125 --> 00:07:43,416
+¿Realmente la necesitamos?
+No creo. Hablamos luego.
+
+144
+00:07:44,000 --> 00:07:46,874
+La necesitamos.
+Todos firmaron la petición.
+
+145
+00:07:46,875 --> 00:07:49,832
+Dime, ¿trabajaste en el gobierno?
+No, ¿verdad?
+
+146
+00:07:49,833 --> 00:07:52,541
+Crees que solo hay que cavar
+y poner una señal.
+
+147
+00:07:53,666 --> 00:07:55,290
+- ¿Y no es así?
+- ¿Qué?
+
+148
+00:07:55,291 --> 00:07:58,415
+- ¿No se hace así?
+- Sí, pero primero hay papeleo.
+
+149
+00:07:58,416 --> 00:07:59,332
+Claro.
+
+150
+00:07:59,333 --> 00:08:02,124
+Lleva tiempo llenarlo
+en horario gubernamental.
+
+151
+00:08:02,125 --> 00:08:04,041
+¿Cuál es ese horario?
+
+152
+00:08:04,708 --> 00:08:06,582
+Martes a jueves de diez a dos.
+
+153
+00:08:06,583 --> 00:08:08,249
+¿Solo eso trabaja?
+
+154
+00:08:08,250 --> 00:08:10,874
+Si realmente quieres ayudar, ¿sabes qué?
+
+155
+00:08:10,875 --> 00:08:12,832
+- Lo escucho.
+- Para.
+
+156
+00:08:12,833 --> 00:08:14,207
+Deja de preguntar.
+
+157
+00:08:14,208 --> 00:08:15,832
+Deja de preocuparte.
+
+158
+00:08:15,833 --> 00:08:19,707
+Y, sobre todo, deja de tocar
+mi nuevo auto de segunda mano.
+
+159
+00:08:19,708 --> 00:08:20,790
+Muchas gracias.
+
+160
+00:08:20,791 --> 00:08:22,583
+Genial. ¡Vota a Crombie!
+
+161
+00:08:23,666 --> 00:08:24,958
+¡No pienso parar!
+
+162
+00:08:26,875 --> 00:08:28,125
+Salvo en este cruce.
+
+163
+00:08:31,250 --> 00:08:32,666
+¡Por favor!
+
+164
+00:08:35,291 --> 00:08:37,500
+Sí. Vamos, rápido.
+
+165
+00:08:38,916 --> 00:08:40,500
+Llegamos a tiempo.
+
+166
+00:08:43,250 --> 00:08:44,458
+¡Se me acabó!
+
+167
+00:08:45,458 --> 00:08:49,749
+- No me dejarán jugar sin él.
+- Conseguiré más y te lo llevaré.
+
+168
+00:08:49,750 --> 00:08:51,499
+- Gracias, mamá.
+- Tranquila.
+
+169
+00:08:51,500 --> 00:08:53,625
+- Te quiero.
+- Te quiero, cariño.
+
+170
+00:08:54,250 --> 00:08:55,499
+¡Adiós, mi amor!
+
+171
+00:08:55,500 --> 00:08:57,790
+- Que tengas un buen día.
+- Nos vemos.
+
+172
+00:08:57,791 --> 00:09:02,208
+- Llegamos a tiempo. ¡Qué logro!
+- Y no necesitan bañarse a diario, ¿no?
+
+173
+00:09:04,291 --> 00:09:07,915
+Tienes un poco de brillantina o algo así.
+
+174
+00:09:07,916 --> 00:09:12,874
+Sí, daño colateral del proyecto de arte,
+pero gracias por avisarme.
+
+175
+00:09:12,875 --> 00:09:16,332
+El otro día fui a trabajar
+con una pegatina en la entrepierna.
+
+176
+00:09:16,333 --> 00:09:19,416
+- Nadie me avisó.
+- Imagino que sería muy pequeña.
+
+177
+00:09:20,375 --> 00:09:22,875
+Digo, para que nadie lo notara.
+
+178
+00:09:23,541 --> 00:09:25,750
+No debía ser tan llamativa.
+
+179
+00:09:26,375 --> 00:09:27,750
+Hablo de la pegatina.
+
+180
+00:09:28,958 --> 00:09:31,291
+Ahora tu entrepierna se ve genial.
+
+181
+00:09:32,958 --> 00:09:33,958
+Debo irme.
+
+182
+00:09:35,166 --> 00:09:36,541
+La vianda de almuerzo.
+
+183
+00:09:37,916 --> 00:09:40,624
+El comité de viandas de almuerzo.
+
+184
+00:09:40,625 --> 00:09:42,124
+Nos falta un voluntario.
+
+185
+00:09:42,125 --> 00:09:46,415
+Si te gustan los almuerzos
+y los chats grupales infinitos, únetenos.
+
+186
+00:09:46,416 --> 00:09:48,040
+Suena estupendo,
+
+187
+00:09:48,041 --> 00:09:51,499
+pero no creo estar lista
+para almorzar con otras personas
+
+188
+00:09:51,500 --> 00:09:53,332
+por el momento.
+
+189
+00:09:53,333 --> 00:09:56,040
+- Perdón.
+- Claro. No, te entiendo.
+
+190
+00:09:56,041 --> 00:10:00,249
+Después de divorciarme, tardé un año
+en volver a almorzar con gente,
+
+191
+00:10:00,250 --> 00:10:01,832
+así que no hay problema.
+
+192
+00:10:01,833 --> 00:10:04,916
+- Nos vemos aquí mañana.
+- Claro. Nos vemos.
+
+193
+00:10:05,708 --> 00:10:08,832
+Le dije: "No es una estafa piramidal.
+Es marketing multinivel".
+
+194
+00:10:08,833 --> 00:10:11,040
+- Ella ni sabía qué era.
+- Cielos…
+
+195
+00:10:11,041 --> 00:10:15,415
+¡Dios mío, Joy!
+Oí que vendrás a ver un partido.
+
+196
+00:10:15,416 --> 00:10:16,374
+Así es.
+
+197
+00:10:16,375 --> 00:10:19,665
+Mi hermana es madre soltera.
+Te pierdes de mucho.
+
+198
+00:10:19,666 --> 00:10:21,832
+Esta vez no. Hice una promesa de meñique.
+
+199
+00:10:21,833 --> 00:10:25,415
+Leí en un video
+que, si rompes una promesa de meñique,
+
+200
+00:10:25,416 --> 00:10:26,915
+los niños no lo superan.
+
+201
+00:10:26,916 --> 00:10:30,874
+Yo también lo leí. Les hace muy mal.
+Genera trauma generacional.
+
+202
+00:10:30,875 --> 00:10:32,958
+¿En serio? Bueno…
+
+203
+00:10:33,916 --> 00:10:35,375
+No la romperé.
+
+204
+00:10:36,458 --> 00:10:38,040
+- Espera, Joy.
+- ¿Sí?
+
+205
+00:10:38,041 --> 00:10:39,583
+Estamos bien, ¿no?
+
+206
+00:10:40,791 --> 00:10:43,665
+Viste mi historia,
+pero no le diste "me gusta".
+
+207
+00:10:43,666 --> 00:10:46,082
+La de los bolsillos
+en los pantalones de yoga.
+
+208
+00:10:46,083 --> 00:10:47,832
+Me gustó. Estuvo genial.
+
+209
+00:10:47,833 --> 00:10:50,207
+Sí, pero no le diste "me gusta".
+
+210
+00:10:50,208 --> 00:10:51,290
+Lo siento…
+
+211
+00:10:51,291 --> 00:10:54,415
+Yo siempre apoyo a las mujeres,
+pero no importa.
+
+212
+00:10:54,416 --> 00:10:56,040
+- ¡Selfi! Ya.
+- Debo irme…
+
+213
+00:10:56,041 --> 00:10:58,624
+- Sí, solo…
+- ¡Me encanta! Las etiquetaré.
+
+214
+00:10:58,625 --> 00:11:00,457
+- ¡Viva!
+- Envíamela a mí.
+
+215
+00:11:00,458 --> 00:11:02,582
+- Ya está.
+- ¿Les llegó a todos?
+
+216
+00:11:02,583 --> 00:11:05,208
+- Me voy a trabajar.
+- Que te diviertas.
+
+217
+00:11:06,041 --> 00:11:08,416
+Sabes que te toca traer bocadillos, ¿no?
+
+218
+00:11:09,458 --> 00:11:10,749
+¿Bocadillos?
+
+219
+00:11:10,750 --> 00:11:14,207
+Es el turno de la mamá de Holly,
+y Katie la reemplaza.
+
+220
+00:11:14,208 --> 00:11:16,083
+- Ahora te toca a ti.
+- ¡Viva!
+
+221
+00:11:16,708 --> 00:11:19,624
+Entonces, me ocuparé de los bocadillos.
+
+222
+00:11:19,625 --> 00:11:23,415
+Te enviaré los ingredientes prohibidos.
+Son solo unos 9 o 12.
+
+223
+00:11:23,416 --> 00:11:24,749
+Bueno. Adiós.
+
+224
+00:11:24,750 --> 00:11:26,208
+- ¡Adiós!
+- ¡Adiós!
+
+225
+00:11:30,500 --> 00:11:34,875
+- Dile a tu mamá que llegaste bien.
+- Ya debe estar investigando tus redes.
+
+226
+00:11:35,875 --> 00:11:36,958
+Hablo en serio.
+
+227
+00:11:37,875 --> 00:11:39,499
+Debería borrar algunas cosas.
+
+228
+00:11:39,500 --> 00:11:42,249
+No acepta que ahora está sola.
+
+229
+00:11:42,250 --> 00:11:45,708
+Es mentira que todo está bien.
+¿Por qué no lo admite?
+
+230
+00:11:46,541 --> 00:11:48,915
+- Necesita ayuda.
+- Sí, exacto.
+
+231
+00:11:48,916 --> 00:11:51,750
+Con mi abuela… Bueno, te cuento después.
+
+232
+00:12:01,125 --> 00:12:04,374
+- ¿Nos vemos en el almuerzo?
+- Quizá esté ocupado.
+
+233
+00:12:04,375 --> 00:12:06,166
+Bueno. Nos vemos, amigo.
+
+234
+00:12:08,083 --> 00:12:09,332
+"Amigo"…
+
+235
+00:12:09,333 --> 00:12:11,500
+PREPARATORIA ASTORIA HEIGHTS
+
+236
+00:12:16,916 --> 00:12:20,415
+Si te dejo salir antes,
+tengo que permitírselo a todos.
+
+237
+00:12:20,416 --> 00:12:23,624
+Pero siempre dices
+que somos como una familia.
+
+238
+00:12:23,625 --> 00:12:25,915
+- Y que nos apoyamos.
+- Sí, Joy.
+
+239
+00:12:25,916 --> 00:12:29,707
+Pero yo soy partidario
+de educar a los hijos con mano dura.
+
+240
+00:12:29,708 --> 00:12:33,582
+Papi debe enseñarles
+que las decisiones tienen consecuencias.
+
+241
+00:12:33,583 --> 00:12:36,000
+En este escenario, tú eres…
+
+242
+00:12:37,625 --> 00:12:38,790
+¿el papi?
+
+243
+00:12:38,791 --> 00:12:42,040
+Joy, no lo hagas incómodo, por favor.
+
+244
+00:12:42,041 --> 00:12:44,207
+- ¿A qué hora es el partido?
+- 4:30.
+
+245
+00:12:44,208 --> 00:12:45,707
+- ¿De la tarde?
+- Sí.
+
+246
+00:12:45,708 --> 00:12:49,083
+- Pero es en horario laboral, Joy.
+- Por eso pido permiso.
+
+247
+00:12:51,375 --> 00:12:53,875
+Está bien, puedes salir antes,
+
+248
+00:12:54,750 --> 00:12:58,624
+pero este finde reorganizarás el showroom
+sin cobrar horas extra.
+
+249
+00:12:58,625 --> 00:13:00,374
+Genial. Muchísimas gracias.
+
+250
+00:13:00,375 --> 00:13:04,332
+Joy, el auto verde es tuyo, ¿no?
+¿Sucio por dentro y por fuera?
+
+251
+00:13:04,333 --> 00:13:05,415
+Sí.
+
+252
+00:13:05,416 --> 00:13:06,665
+Lo están remolcando.
+
+253
+00:13:06,666 --> 00:13:08,208
+- ¿Qué?
+- Sí, lo siento.
+
+254
+00:13:12,791 --> 00:13:15,000
+Un minuto. ¡Espere, señor!
+
+255
+00:13:16,333 --> 00:13:18,832
+- Es mi auto.
+- Estacionó donde no debe.
+
+256
+00:13:18,833 --> 00:13:20,333
+¿Qué? ¿Dónde lo dice?
+
+257
+00:13:21,291 --> 00:13:23,125
+{\an8}ZONA DE REMOLQUE
+
+258
+00:13:24,375 --> 00:13:27,582
+- ¿Cómo iba a verlo?
+- Reggie es pésimo con las señales.
+
+259
+00:13:27,583 --> 00:13:31,207
+- Bueno. ¿Y si lo muevo?
+- No, ya lo reporté.
+
+260
+00:13:31,208 --> 00:13:34,290
+Se lo suplico.
+Tengo que ir al partido de mi hija.
+
+261
+00:13:34,291 --> 00:13:38,666
+¿Hay alguna forma de que lo deje pasar?
+Solo por esta vez. ¡Por favor!
+
+262
+00:13:41,041 --> 00:13:42,332
+Bueno, hagamos algo.
+
+263
+00:13:42,333 --> 00:13:46,124
+Si va a pagar la multa
+y vuelve en menos de una hora,
+
+264
+00:13:46,125 --> 00:13:48,040
+le ahorro el viaje al depósito.
+
+265
+00:13:48,041 --> 00:13:51,166
+- En una hora.
+- Una hora. Solo tengo seis descansos.
+
+266
+00:13:54,458 --> 00:13:56,749
+Bueno. Si el Sr. Roman pregunta…
+
+267
+00:13:56,750 --> 00:13:58,707
+Somos una familia, Joy.
+
+268
+00:13:58,708 --> 00:14:01,624
+Y a esta niñita
+le encanta mentirle a papi.
+
+269
+00:14:01,625 --> 00:14:02,958
+- Vete.
+- Gracias.
+
+270
+00:14:26,250 --> 00:14:31,499
+<i>Bienvenidos al Departamento de Transporte.
+El baño del primer piso está averiado.</i>
+
+271
+00:14:31,500 --> 00:14:34,791
+<i>Averiado. Dejen de usarlo.</i>
+
+272
+00:14:35,333 --> 00:14:37,458
+<i>A 47.</i>
+
+273
+00:14:38,125 --> 00:14:41,708
+SERVICIO AL CLIENTE
+
+274
+00:14:45,583 --> 00:14:47,832
+La tarifa de remolque es de 800.
+
+275
+00:14:47,833 --> 00:14:48,915
+¿800 dólares?
+
+276
+00:14:48,916 --> 00:14:51,625
+- Debe haber un error. Déjeme revisar.
+- Claro.
+
+277
+00:14:53,583 --> 00:14:54,666
+No, me equivoqué.
+
+278
+00:14:55,541 --> 00:14:57,040
+Casi me pongo a llorar.
+
+279
+00:14:57,041 --> 00:14:58,374
+Son 800 más 35.
+
+280
+00:14:58,375 --> 00:14:59,415
+¿Más?
+
+281
+00:14:59,416 --> 00:15:02,583
+- No. ¿Por qué más?
+- Por la tarifa de procesamiento.
+
+282
+00:15:03,416 --> 00:15:06,749
+Puede impugnarla,
+pero primero debe pagarla.
+
+283
+00:15:06,750 --> 00:15:11,040
+¿Es decir que debo pagar $835
+para no pagar $835?
+
+284
+00:15:11,041 --> 00:15:15,749
+Exacto, y la tarifa de procesamiento
+se paga solo en efectivo o cheque.
+
+285
+00:15:15,750 --> 00:15:17,332
+Bueno, está bien.
+
+286
+00:15:17,333 --> 00:15:20,665
+Solo tengo cinco dólares.
+¿No puedo pagarlo con tarjeta?
+
+287
+00:15:20,666 --> 00:15:24,000
+Sería más fácil,
+pero el sistema no funciona así.
+
+288
+00:15:32,291 --> 00:15:33,666
+BANCO FEDERAL
+
+289
+00:15:42,583 --> 00:15:43,541
+Bien.
+
+290
+00:15:44,958 --> 00:15:46,416
+<i>Inserte la tarjeta.</i>
+
+291
+00:15:47,916 --> 00:15:48,791
+FUERA DE SERVICIO
+
+292
+00:15:51,333 --> 00:15:52,583
+Bueno.
+
+293
+00:15:59,250 --> 00:16:01,540
+- Hola. Soy Brianna.
+- ¡Cielos!
+
+294
+00:16:01,541 --> 00:16:04,541
+¿Puedo ayudarte
+a cumplir tus metas financieras?
+
+295
+00:16:05,125 --> 00:16:07,207
+Mi tarjeta no funciona. Se…
+
+296
+00:16:07,208 --> 00:16:10,250
+Sí, el sistema está funcionando rarísimo.
+
+297
+00:16:12,708 --> 00:16:15,082
+- ¿Puedes ayudarme?
+- Claro. Sígueme.
+
+298
+00:16:15,083 --> 00:16:16,125
+Bueno.
+
+299
+00:16:17,083 --> 00:16:20,208
+Quédate de este lado.
+Pasaré a mi escritorio.
+
+300
+00:16:21,208 --> 00:16:23,082
+- Bueno…
+- No. Sobre el lector.
+
+301
+00:16:23,083 --> 00:16:24,874
+- Sí, genial. Listo.
+- Bueno.
+
+302
+00:16:24,875 --> 00:16:26,207
+ERROR DE LECTURA
+
+303
+00:16:26,208 --> 00:16:27,874
+Prueba del otro lado.
+
+304
+00:16:27,875 --> 00:16:28,708
+ERROR
+
+305
+00:16:29,333 --> 00:16:30,666
+Bueno, más despacio.
+
+306
+00:16:32,208 --> 00:16:34,916
+Y ahora… Intenta saliendo del perímetro.
+
+307
+00:16:36,291 --> 00:16:37,749
+Extiéndela sobre el…
+
+308
+00:16:37,750 --> 00:16:39,415
+Ahora, quítala.
+
+309
+00:16:39,416 --> 00:16:43,082
+Prueba moverla en círculos,
+como si fuera un ovni.
+
+310
+00:16:43,083 --> 00:16:45,125
+¿Viste que a veces se van de pronto?
+
+311
+00:16:47,125 --> 00:16:49,916
+Cielos, siempre pasa lo mismo.
+Mejor insértala.
+
+312
+00:16:54,166 --> 00:16:55,165
+ACEPTADA
+
+313
+00:16:55,166 --> 00:16:59,207
+- ¡Viva! Aprobada.
+- Deberían probar insertándola primero.
+
+314
+00:16:59,208 --> 00:17:02,207
+Sí, siempre funciona,
+pero acercarla es más fácil.
+
+315
+00:17:02,208 --> 00:17:05,957
+Recibirás un mensaje con un código
+para verificar tu identidad.
+
+316
+00:17:05,958 --> 00:17:07,749
+- Bueno.
+- Es por seguridad.
+
+317
+00:17:07,750 --> 00:17:09,707
+- Tarda un segundo.
+- Bueno.
+
+318
+00:17:09,708 --> 00:17:13,707
+Porque creo que tiene que subir
+y volver a bajar.
+
+319
+00:17:13,708 --> 00:17:15,790
+- ¿Sube? ¿Qué sube?
+- El código.
+
+320
+00:17:15,791 --> 00:17:18,249
+Así funciona.
+Mi ex trabajaba en Cricket Wireless.
+
+321
+00:17:18,250 --> 00:17:20,040
+- Así que sé todo de…
+- Claro.
+
+322
+00:17:20,041 --> 00:17:22,165
+Es que tengo mucha prisa.
+
+323
+00:17:22,166 --> 00:17:23,582
+¿Podrías abrir la app?
+
+324
+00:17:23,583 --> 00:17:25,666
+- No la tengo.
+- Puedes descargarla.
+
+325
+00:17:27,333 --> 00:17:29,374
+- Bueno.
+- Te facilitará la vida.
+
+326
+00:17:29,375 --> 00:17:30,999
+Banco Federal.
+
+327
+00:17:31,000 --> 00:17:31,957
+OBTENER
+
+328
+00:17:31,958 --> 00:17:33,750
+Listo, la estoy descargando.
+
+329
+00:17:35,208 --> 00:17:37,666
+- ¿Ya se descargó?
+- No. Está tardando.
+
+330
+00:17:39,500 --> 00:17:41,083
+Llegó el mensaje. ¡Viva!
+
+331
+00:17:41,666 --> 00:17:43,457
+No, es mi celular.
+
+332
+00:17:43,458 --> 00:17:44,666
+Dios mío.
+
+333
+00:17:45,541 --> 00:17:48,707
+- ¡Qué memes más graciosos!
+- Realmente tengo prisa.
+
+334
+00:17:48,708 --> 00:17:50,750
+Cielos, ¿por qué no me lo dijiste?
+
+335
+00:17:51,333 --> 00:17:54,707
+Según esto, se envió
+al número que termina en 8561.
+
+336
+00:17:54,708 --> 00:17:58,040
+Sí, ese es el celular de mi esposo.
+
+337
+00:17:58,041 --> 00:17:59,749
+Que te reenvíe el código.
+
+338
+00:17:59,750 --> 00:18:02,457
+- No puedo pedírselo.
+- ¿Algún drama?
+
+339
+00:18:02,458 --> 00:18:06,582
+¿Está todo bien por aquí, chicas?
+Soy Miles Thomas, el gerente.
+
+340
+00:18:06,583 --> 00:18:08,415
+- Un placer.
+- No tiene el código.
+
+341
+00:18:08,416 --> 00:18:10,040
+- Envíaselo.
+- Ya lo hice.
+
+342
+00:18:10,041 --> 00:18:14,082
+- Es complicado. No ten…
+- ¿Sabe qué? Le crearé un código temporal.
+
+343
+00:18:14,083 --> 00:18:17,707
+- Si funciona, genial.
+- Acompáñeme a la nave nodriza.
+
+344
+00:18:17,708 --> 00:18:19,999
+Solo él en el banco puede hacerlo.
+
+345
+00:18:20,000 --> 00:18:22,707
+Deberá responder
+unas preguntas de seguridad.
+
+346
+00:18:22,708 --> 00:18:25,832
+- Para verificar que sea quien dice.
+- Yo soy yo.
+
+347
+00:18:25,833 --> 00:18:27,874
+- Debemos asegurarnos.
+- Claro.
+
+348
+00:18:27,875 --> 00:18:29,457
+Es su dinero. Solo…
+
+349
+00:18:29,458 --> 00:18:31,207
+- Sí.
+- Queremos protegerlo.
+
+350
+00:18:31,208 --> 00:18:33,415
+- Gracias.
+- Bueno, aquí vamos.
+
+351
+00:18:33,416 --> 00:18:37,875
+Primera pregunta: ¿cuál es el saldo actual
+de su tarjeta de crédito azul?
+
+352
+00:18:38,583 --> 00:18:40,999
+Creo que es un poco más de $800.
+
+353
+00:18:41,000 --> 00:18:42,750
+Necesito el monto exacto.
+
+354
+00:18:44,208 --> 00:18:47,124
+Es que no tengo ese número en la cabeza.
+
+355
+00:18:47,125 --> 00:18:49,040
+Claro. Está bien.
+
+356
+00:18:49,041 --> 00:18:50,000
+Siguiente.
+
+357
+00:18:50,958 --> 00:18:52,540
+- Cielos.
+- Ay, no…
+
+358
+00:18:52,541 --> 00:18:56,207
+- Muchos intentos. Su cuenta se bloqueó.
+- ¿Qué? No.
+
+359
+00:18:56,208 --> 00:18:59,790
+- No hice nada. Fueron ustedes.
+- Pasaste mucho la tarjeta.
+
+360
+00:18:59,791 --> 00:19:03,249
+Por instrucción tuya.
+Deme la tarjeta. Iré a otro cajero.
+
+361
+00:19:03,250 --> 00:19:04,957
+Si está bloqueada, debo retenerla.
+
+362
+00:19:04,958 --> 00:19:08,207
+- Ahora es nuestra.
+- No. ¿Cómo terminó bloqueada?
+
+363
+00:19:08,208 --> 00:19:11,374
+¡Cálmese, señora!
+Se está poniendo histérica.
+
+364
+00:19:11,375 --> 00:19:14,624
+- ¿Perdón?
+- Le daré el número de fax…
+
+365
+00:19:14,625 --> 00:19:16,415
+- ¿Fax?
+- …de Seguridad de Cuentas.
+
+366
+00:19:16,416 --> 00:19:18,082
+¿Quiere que envíe un fax?
+
+367
+00:19:18,083 --> 00:19:20,207
+Aquí tiene el número.
+
+368
+00:19:20,208 --> 00:19:24,790
+¡No pienso enviar un maldito fax
+en el siglo XXI!
+
+369
+00:19:24,791 --> 00:19:29,582
+¿Entendió? Lo único que quería
+era cumplirle una promesa a mi hija.
+
+370
+00:19:29,583 --> 00:19:33,749
+Debería ser fácil, ¿no?
+Es como descargar una aplicación.
+
+371
+00:19:33,750 --> 00:19:35,707
+Sigue descargándose, Brianna.
+
+372
+00:19:35,708 --> 00:19:38,124
+Es que tiene que subir y bajar.
+
+373
+00:19:38,125 --> 00:19:41,624
+Siempre piden algo más.
+Un código, una contraseña…
+
+374
+00:19:41,625 --> 00:19:44,790
+Inventamos de todo
+para que la vida fuera más fácil,
+
+375
+00:19:44,791 --> 00:19:46,833
+pero igual sigue siendo imposible.
+
+376
+00:19:47,416 --> 00:19:51,665
+¿Cuándo decidimos
+hacer todo tan complicado?
+
+377
+00:19:51,666 --> 00:19:56,582
+Los reto a nombrarme una sola cosa
+que siga siendo fácil.
+
+378
+00:19:56,583 --> 00:19:59,165
+- ¿Las tiendas de yogur helado?
+- ¿Qué?
+
+379
+00:19:59,166 --> 00:20:03,207
+A menos que te toque detrás de esos
+que prueban todos los sabores.
+
+380
+00:20:03,208 --> 00:20:06,415
+¿A qué sabe el de chocolate? ¡A chocolate!
+
+381
+00:20:06,416 --> 00:20:08,582
+A veces tiene demasiado chocolate.
+
+382
+00:20:08,583 --> 00:20:11,415
+¿Por qué no les envía una queja por fax?
+
+383
+00:20:11,416 --> 00:20:13,707
+Bueno, señor. La invito a retirarse.
+
+384
+00:20:13,708 --> 00:20:15,249
+¿Y mi dinero?
+
+385
+00:20:15,250 --> 00:20:17,874
+Su cuenta está bloqueada.
+
+386
+00:20:17,875 --> 00:20:20,916
+El sistema está diseñado para protegerla.
+
+387
+00:20:21,708 --> 00:20:22,957
+¡El sistema!
+
+388
+00:20:22,958 --> 00:20:25,540
+Siempre pasa algo con el sistema.
+
+389
+00:20:25,541 --> 00:20:30,040
+"El sistema está caído". "Anda lento".
+"El sistema no funciona así".
+
+390
+00:20:30,041 --> 00:20:34,375
+¡Quizá el problema sea
+que el sistema no funciona en lo absoluto!
+
+391
+00:20:35,125 --> 00:20:36,499
+¿Qué tal un sistema
+
+392
+00:20:36,500 --> 00:20:39,582
+en el que entre al banco y pida mi dinero,
+
+393
+00:20:39,583 --> 00:20:44,000
+y usted vaya a su puesto
+y me dé mi dinero?
+
+394
+00:20:45,375 --> 00:20:46,874
+¿Qué insinúa?
+
+395
+00:20:46,875 --> 00:20:48,624
+Dios mío. Nos están robando.
+
+396
+00:20:48,625 --> 00:20:50,165
+- No…
+- ¡Seguridad!
+
+397
+00:20:50,166 --> 00:20:51,915
+¡No! ¡Esperen! No.
+
+398
+00:20:51,916 --> 00:20:54,500
+- No se resista.
+- No estoy haciendo…
+
+399
+00:21:02,541 --> 00:21:03,458
+¿Está bien?
+
+400
+00:21:04,125 --> 00:21:05,874
+Brianna, llama a la policía.
+
+401
+00:21:05,875 --> 00:21:08,707
+- ¡No! Brianna, por favor.
+- ¿Y seguridad?
+
+402
+00:21:08,708 --> 00:21:11,750
+- Te invito a comer yogur, pero no llames.
+- ¡Vamos!
+
+403
+00:21:13,291 --> 00:21:15,915
+¡Está evadiendo un arresto ciudadano!
+
+404
+00:21:15,916 --> 00:21:17,499
+No sé cómo llamar.
+
+405
+00:21:17,500 --> 00:21:19,415
+- ¡Marca el nueve!
+- ¡Suélteme!
+
+406
+00:21:19,416 --> 00:21:21,041
+- ¡Al fin!
+- ¡Quietos!
+
+407
+00:21:23,750 --> 00:21:25,290
+- ¡Átala!
+- ¿Qué?
+
+408
+00:21:25,291 --> 00:21:26,582
+Necesito mis lentes.
+
+409
+00:21:26,583 --> 00:21:28,541
+Dije que la ates. No que le leas.
+
+410
+00:21:29,333 --> 00:21:30,540
+¡Que me sueltes!
+
+411
+00:21:30,541 --> 00:21:31,500
+¡Basta!
+
+412
+00:21:42,041 --> 00:21:44,457
+¡Un arma! ¡Tiene un arma!
+
+413
+00:21:44,458 --> 00:21:47,707
+- ¿Qué?
+- ¡No dispares! Tengo cinco gatos.
+
+414
+00:21:47,708 --> 00:21:50,207
+- No es un arma.
+- Brianna, dale dinero.
+
+415
+00:21:50,208 --> 00:21:52,207
+- Sí.
+- No, Brianna. Está bien.
+
+416
+00:21:52,208 --> 00:21:54,207
+- Bomba de tinta.
+- Solo quiero $30.
+
+417
+00:21:54,208 --> 00:21:56,707
+- Claro.
+- Pero no lo estoy robando.
+
+418
+00:21:56,708 --> 00:21:58,499
+Lo quiero de mi cuenta.
+
+419
+00:21:58,500 --> 00:22:00,749
+¡Aquí! ¡Lo hice!
+
+420
+00:22:00,750 --> 00:22:01,915
+Genial.
+
+421
+00:22:01,916 --> 00:22:03,332
+Mira todo este dinero.
+
+422
+00:22:03,333 --> 00:22:06,666
+No, Brianna.
+Solo necesito $30 de mi propia cuenta.
+
+423
+00:22:07,833 --> 00:22:10,207
+- Qué bonito collar.
+- ¿Lo quieres?
+
+424
+00:22:10,208 --> 00:22:13,249
+- Dale el collar.
+- No. No quiero el collar.
+
+425
+00:22:13,250 --> 00:22:15,957
+No lo quiero. Quédate con tu collar, ¿sí?
+
+426
+00:22:15,958 --> 00:22:17,999
+Póntelo. ¿Quieres que nos maten?
+
+427
+00:22:18,000 --> 00:22:20,708
+- No.
+- Para que quede claro, no es un ar…
+
+428
+00:22:22,208 --> 00:22:23,291
+¡Al suelo!
+
+429
+00:22:27,625 --> 00:22:29,000
+¡Se escapa!
+
+430
+00:22:36,958 --> 00:22:39,041
+Por Dios santo…
+
+431
+00:22:41,166 --> 00:22:42,166
+¿Sra. Baker?
+
+432
+00:22:42,750 --> 00:22:43,791
+¿Casey?
+
+433
+00:22:44,625 --> 00:22:45,666
+Dios mío.
+
+434
+00:22:47,375 --> 00:22:49,250
+¿Está bien? ¡No la vi!
+
+435
+00:22:50,166 --> 00:22:52,207
+- Arranca.
+- ¿Qué?
+
+436
+00:22:52,208 --> 00:22:54,125
+- ¡Acelera!
+- ¡Está bien!
+
+437
+00:22:57,625 --> 00:22:58,916
+¡Deténganla!
+
+438
+00:22:59,458 --> 00:23:00,875
+Me entró en la boca.
+
+439
+00:23:03,375 --> 00:23:04,665
+¡Ten cuidado!
+
+440
+00:23:04,666 --> 00:23:08,290
+- Perdón. Cielos, ¿qué pasó?
+- No hice nada.
+
+441
+00:23:08,291 --> 00:23:10,499
+Porque es normal
+subirse al auto de un extraño.
+
+442
+00:23:10,500 --> 00:23:12,791
+No eres un extraño. Eres amigo de mi hija.
+
+443
+00:23:13,375 --> 00:23:14,665
+¿"Amigo"?
+
+444
+00:23:14,666 --> 00:23:17,040
+- Por Dios, ¿me llamó así?
+- ¿Qué?
+
+445
+00:23:17,041 --> 00:23:22,666
+¿Dijo: "Mamá, es un amigo"
+o "Ya basta, mamá, es como mi amigo"?
+
+446
+00:23:23,875 --> 00:23:27,166
+- ¿No deberías estar en clases?
+- Tengo una hora libre.
+
+447
+00:23:27,750 --> 00:23:31,541
+Entonces, ¿qué pasó?
+¿Acaso asaltó el banco?
+
+448
+00:23:34,291 --> 00:23:35,957
+¿Qué? ¿En serio lo asaltó?
+
+449
+00:23:35,958 --> 00:23:37,332
+No fue a propósito.
+
+450
+00:23:37,333 --> 00:23:39,999
+¿Cómo se asalta un banco sin querer?
+
+451
+00:23:40,000 --> 00:23:42,375
+Creyeron que llevaba un arma.
+
+452
+00:23:43,125 --> 00:23:44,457
+¿Esto parece un arma?
+
+453
+00:23:44,458 --> 00:23:45,500
+¿Qué?
+
+454
+00:23:46,583 --> 00:23:48,832
+¿Asaltó un banco con un inhalador?
+
+455
+00:23:48,833 --> 00:23:49,915
+No es gracioso.
+
+456
+00:23:49,916 --> 00:23:52,957
+Manos arriba
+o los ayudaré a respirar mejor.
+
+457
+00:23:52,958 --> 00:23:55,541
+- No fue así.
+- No. Tranquila.
+
+458
+00:23:56,125 --> 00:24:00,415
+- Me halaga que haya acudido a mí.
+- No acudí a ti.
+
+459
+00:24:00,416 --> 00:24:02,540
+Tú me atropellaste.
+
+460
+00:24:02,541 --> 00:24:05,165
+Si es su primer delito, no irá presa.
+
+461
+00:24:05,166 --> 00:24:07,833
+No se puede ir preso
+si es tu propio dinero.
+
+462
+00:24:09,041 --> 00:24:09,916
+¿O sí?
+
+463
+00:24:10,416 --> 00:24:11,415
+¿O sí?
+
+464
+00:24:11,416 --> 00:24:13,499
+No sé. Tengo 17 y falté a clases.
+
+465
+00:24:13,500 --> 00:24:17,457
+- ¿No tenías una hora libre?
+- Sí, mentí. Pero no robé un banco.
+
+466
+00:24:17,458 --> 00:24:18,541
+Por Dios santo.
+
+467
+00:24:20,166 --> 00:24:22,249
+No puedo ir a la cárcel.
+
+468
+00:24:22,250 --> 00:24:23,458
+Mis hijas…
+
+469
+00:24:25,375 --> 00:24:26,208
+¿Qué pasa?
+
+470
+00:24:27,208 --> 00:24:29,665
+¿Quiere vomitar? Por favor, aquí no.
+
+471
+00:24:29,666 --> 00:24:32,791
+Aunque no lo parezca, lo lavé.
+¡Aguante las ganas!
+
+472
+00:24:35,208 --> 00:24:36,250
+No son míos.
+
+473
+00:24:36,958 --> 00:24:39,582
+- ¿Estás teniendo sexo con mi hija?
+- Ojalá.
+
+474
+00:24:39,583 --> 00:24:43,416
+- ¿Qué?
+- No. Solo los tengo por si acaso.
+
+475
+00:24:44,000 --> 00:24:45,457
+Yo soy responsable.
+
+476
+00:24:45,458 --> 00:24:49,166
+Muchos chicos que nunca usan condón
+están detrás de Bella.
+
+477
+00:24:50,083 --> 00:24:51,166
+Me detendré.
+
+478
+00:25:01,833 --> 00:25:02,833
+Vomité.
+
+479
+00:25:06,375 --> 00:25:07,833
+¿En serio? ¿Vomitó?
+
+480
+00:25:17,041 --> 00:25:20,499
+Detective Jackson,
+me tomé la libertad de traerle un café.
+
+481
+00:25:20,500 --> 00:25:23,540
+¿Eres el nuevo?
+¿Vienes de Narcóticos? ¿Homicidios?
+
+482
+00:25:23,541 --> 00:25:24,790
+Tráfico.
+
+483
+00:25:24,791 --> 00:25:26,208
+Detective Madewell.
+
+484
+00:25:27,375 --> 00:25:31,582
+- Es el apellido de mi madre.
+- Me da igual. ¿Por qué tu café es rosa?
+
+485
+00:25:31,583 --> 00:25:34,874
+Si tomo cafeína después de las nueve,
+no puedo dormir,
+
+486
+00:25:34,875 --> 00:25:37,083
+así que elijo la limonada de fresa.
+
+487
+00:25:37,833 --> 00:25:39,290
+No me vas a caer bien.
+
+488
+00:25:39,291 --> 00:25:43,375
+Oye, ¿puedo decir algo
+antes de que estemos en plena acción?
+
+489
+00:25:44,125 --> 00:25:47,874
+Me entusiasma la oportunidad.
+¿En qué trabajamos, compañera?
+
+490
+00:25:47,875 --> 00:25:49,332
+No trabajamos en nada.
+
+491
+00:25:49,333 --> 00:25:52,457
+Intento averiguar
+qué es un "baby sprinkle".
+
+492
+00:25:52,458 --> 00:25:54,957
+¿Te invitaron a uno? Son divertidos.
+
+493
+00:25:54,958 --> 00:25:59,415
+Es como un baby shower menos importante,
+para el segundo o el tercer hijo.
+
+494
+00:25:59,416 --> 00:26:02,165
+En el último al que fui,
+decoramos mamelucos
+
+495
+00:26:02,166 --> 00:26:05,040
+con pintura en relieve,
+brillantina y brillitos.
+
+496
+00:26:05,041 --> 00:26:06,832
+Muy divertido. Te encantará.
+
+497
+00:26:06,833 --> 00:26:10,207
+Como si los baby showers
+no fueran suficiente tontería.
+
+498
+00:26:10,208 --> 00:26:13,166
+Felicitaciones, amigos. Tuvieron sexo.
+
+499
+00:26:14,000 --> 00:26:17,165
+Tuve sexo cinco veces la semana pasada.
+Dos esta mañana.
+
+500
+00:26:17,166 --> 00:26:20,249
+- ¿Me ves celebrándolo? No.
+- Deberías celebrarlo.
+
+501
+00:26:20,250 --> 00:26:22,624
+- No, es muy pronto.
+- Entendido.
+
+502
+00:26:22,625 --> 00:26:25,624
+Jackson, tenemos un 132.
+Una madre robó un banco.
+
+503
+00:26:25,625 --> 00:26:29,457
+No, ya tengo muchos casos.
+¿No puedes enviar a Jessop o Bellone?
+
+504
+00:26:29,458 --> 00:26:34,333
+¿Quieres que el juez desestime el caso
+porque otra vez llenaron mal el informe?
+
+505
+00:26:35,333 --> 00:26:36,332
+Capitán.
+
+506
+00:26:36,333 --> 00:26:39,291
+Necesito alguien que no cometa errores.
+O sea, tú.
+
+507
+00:26:40,750 --> 00:26:42,125
+¡Eso, reina!
+
+508
+00:26:43,708 --> 00:26:45,957
+No vas a durar ni un día.
+
+509
+00:26:45,958 --> 00:26:48,500
+Vas a renunciar o te van a disparar.
+
+510
+00:26:49,125 --> 00:26:52,874
+- Seguramente, yo jalaré el gatillo.
+- Aprenderás a quererme.
+
+511
+00:26:52,875 --> 00:26:53,708
+¡Kobe!
+
+512
+00:26:58,541 --> 00:27:00,249
+Lo siento mucho.
+
+513
+00:27:00,250 --> 00:27:01,540
+AUTOLAVADO
+
+514
+00:27:01,541 --> 00:27:05,165
+<i>¡Hola, mamita! Gracias por ofrecerte
+a traer los bocadillos.</i>
+
+515
+00:27:05,166 --> 00:27:08,457
+<i>Obviamente, nada de dulces
+ni comida chatarra.</i>
+
+516
+00:27:08,458 --> 00:27:10,207
+<i>Cuidado, tampoco fruta.</i>
+
+517
+00:27:10,208 --> 00:27:13,749
+<i>La mamá de Laney es dentista
+y te criticará en su pódcast.</i>
+
+518
+00:27:13,750 --> 00:27:16,082
+- <i>Si llevas naranjas…</i>
+- Todo está bien.
+
+519
+00:27:16,083 --> 00:27:18,832
+<i>- …pélalas y córtalas…</i>
+- Todo está bien.
+
+520
+00:27:18,833 --> 00:27:21,083
+- …<i>me da asco.</i>
+- ¿Sabes qué?
+
+521
+00:27:22,708 --> 00:27:24,040
+EMERGENCIAS
+
+522
+00:27:24,041 --> 00:27:25,499
+¿Qué está haciendo?
+
+523
+00:27:25,500 --> 00:27:27,166
+- Llamaré a la policía.
+- No.
+
+524
+00:27:28,291 --> 00:27:30,124
+- No, no lo haga.
+- ¡Oye!
+
+525
+00:27:30,125 --> 00:27:31,125
+Oye…
+
+526
+00:27:31,791 --> 00:27:35,790
+Todo se salió de control,
+pero debo arreglar el caos que causé.
+
+527
+00:27:35,791 --> 00:27:37,457
+Eso les diría a mis hijas.
+
+528
+00:27:37,458 --> 00:27:39,458
+¿Piensa decírselo desde la cárcel?
+
+529
+00:27:40,041 --> 00:27:42,499
+Sra. Baker, jamás hable con la policía.
+
+530
+00:27:42,500 --> 00:27:44,999
+Es delincuencia para principiantes.
+
+531
+00:27:45,000 --> 00:27:46,416
+No soy delincuente.
+
+532
+00:27:47,625 --> 00:27:48,999
+Pero asaltó un banco.
+
+533
+00:27:49,000 --> 00:27:51,500
+Para ellos, no para mí.
+Yo lo sé. Ellos no.
+
+534
+00:27:52,791 --> 00:27:54,165
+CUIDADORA DE ANCIANOS
+
+535
+00:27:54,166 --> 00:27:56,707
+¿Kristina? ¡No! ¿Qué hizo?
+
+536
+00:27:56,708 --> 00:27:59,165
+- ¿Kristina?
+- <i>Hola, señora Baker.</i>
+
+537
+00:27:59,166 --> 00:28:01,874
+Me dedico a esto hace casi 15 años
+
+538
+00:28:01,875 --> 00:28:04,374
+porque creo que los ancianos
+merecen respeto,
+
+539
+00:28:04,375 --> 00:28:08,290
+pero tiraría a Henry del Empire State
+sin remordimiento.
+
+540
+00:28:08,291 --> 00:28:10,457
+- Lo entiendo. Kristina…
+- Renuncio.
+
+541
+00:28:10,458 --> 00:28:12,499
+¡Saludos a Moscú!
+
+542
+00:28:12,500 --> 00:28:15,665
+- ¡Soy portuguesa! ¡Y lo sabes!
+- <i>No, por favor…</i>
+
+543
+00:28:15,666 --> 00:28:17,665
+<i>¡Das vedanya,</i> camarada!
+
+544
+00:28:17,666 --> 00:28:21,750
+Kristina, si no lo llevas a diálisis,
+se va a morir. No…
+
+545
+00:28:23,041 --> 00:28:25,624
+No, quiero volver a llamarla.
+
+546
+00:28:25,625 --> 00:28:27,749
+¡No te actualices! ¡No!
+
+547
+00:28:27,750 --> 00:28:32,290
+¿Cómo lo paro? Lo presioné por accidente.
+La última vez perdí mis fotos.
+
+548
+00:28:32,291 --> 00:28:34,624
+Una vez que empieza, ya está.
+
+549
+00:28:34,625 --> 00:28:36,333
+Puedo resolverlo, ¿sí?
+
+550
+00:28:36,916 --> 00:28:39,207
+Solo necesito ir por mi auto,
+
+551
+00:28:39,208 --> 00:28:43,124
+llevar al abuelo a diálisis
+y llegar a tiempo al partido de Katie.
+
+552
+00:28:43,125 --> 00:28:48,750
+Pero, después, le explicaré a la policía
+que no robé ese banco.
+
+553
+00:28:52,666 --> 00:28:55,082
+¡Espera! ¡No! ¡Ese es mi auto!
+
+554
+00:28:55,083 --> 00:28:56,625
+¡Alto! ¡Espera!
+
+555
+00:28:58,958 --> 00:29:00,000
+¿Qué?
+
+556
+00:29:11,416 --> 00:29:14,415
+Dayna, adivina.
+Mi mamá vendrá a ver el partido.
+
+557
+00:29:14,416 --> 00:29:15,790
+No quiero ser mala,
+
+558
+00:29:15,791 --> 00:29:19,540
+pero mi mamá dice que tu mamá
+está supersola y triste.
+
+559
+00:29:19,541 --> 00:29:21,999
+No está triste. Es genial.
+
+560
+00:29:22,000 --> 00:29:24,749
+No te compra ni brillo labial de Sephora.
+
+561
+00:29:24,750 --> 00:29:27,499
+Mi mamá dice que el de CVS
+es igual de bueno.
+
+562
+00:29:27,500 --> 00:29:29,832
+Solo una de segundo diría eso, ¿no?
+
+563
+00:29:29,833 --> 00:29:33,999
+Exacto. Hay que mantener
+los labios hidratados y brillantes.
+
+564
+00:29:34,000 --> 00:29:35,540
+Para eso sirve el ChapStick.
+
+565
+00:29:35,541 --> 00:29:37,790
+No me hagas reír.
+
+566
+00:29:37,791 --> 00:29:39,416
+Qué inmadura que eres.
+
+567
+00:29:40,875 --> 00:29:43,332
+ESCUELA PRIMARIA FOREST HILLS
+
+568
+00:29:43,333 --> 00:29:45,040
+RESIDENCIA PARA ANCIANOS
+
+569
+00:29:45,041 --> 00:29:46,999
+Hola, Leora. Soy Joy.
+
+570
+00:29:47,000 --> 00:29:50,540
+Oye, tuve un problemita personal.
+
+571
+00:29:50,541 --> 00:29:51,999
+¿Y sabes qué?
+
+572
+00:29:52,000 --> 00:29:55,874
+Me encantaría volver al trabajo,
+pero no sé cuándo podré hacerlo.
+
+573
+00:29:55,875 --> 00:29:58,457
+Tranqui, papi fue a la tienda de Brooklyn.
+
+574
+00:29:58,458 --> 00:30:00,707
+¿Te sientes cómoda llamándolo así?
+
+575
+00:30:00,708 --> 00:30:02,749
+- Olvídalo.
+- <i>No juzgues.</i>
+
+576
+00:30:02,750 --> 00:30:06,125
+Oye, gracias por cubrirme.
+Volveré lo antes posible.
+
+577
+00:30:06,708 --> 00:30:09,040
+Cielos, odio mentir.
+
+578
+00:30:09,041 --> 00:30:11,665
+Pero, si el abuelo de Bella pregunta,
+
+579
+00:30:11,666 --> 00:30:14,999
+mi auto está en el taller
+y todo está bien.
+
+580
+00:30:15,000 --> 00:30:16,083
+¿Y quién soy yo?
+
+581
+00:30:17,125 --> 00:30:19,249
+- ¿Qué?
+- ¿De dónde nos conocemos?
+
+582
+00:30:19,250 --> 00:30:21,125
+¿Qué tal del gimnasio?
+
+583
+00:30:22,041 --> 00:30:23,124
+No.
+
+584
+00:30:23,125 --> 00:30:24,790
+- Enseño karate.
+- No.
+
+585
+00:30:24,791 --> 00:30:26,499
+- Asesor financiero.
+- ¿Qué?
+
+586
+00:30:26,500 --> 00:30:29,332
+No somos amigos del gimnasio,
+pero me vio levantar 110 kg.
+
+587
+00:30:29,333 --> 00:30:32,333
+- Olvida lo del gimnasio.
+- Bueno, como diga.
+
+588
+00:30:33,375 --> 00:30:35,416
+Pero ¿le diría a Bella que hago ejercicio?
+
+589
+00:30:35,958 --> 00:30:37,458
+A ver, ¿qué tal…?
+
+590
+00:30:38,000 --> 00:30:40,832
+Me estás ayudando
+porque eres un buen chico.
+
+591
+00:30:40,833 --> 00:30:42,582
+¿Un buen chico para su hija?
+
+592
+00:30:42,583 --> 00:30:45,083
+No, pero sigue yendo por ese camino.
+
+593
+00:30:46,083 --> 00:30:48,041
+Soy un mimo que conoció en el parque.
+
+594
+00:30:48,625 --> 00:30:53,374
+Si lo traigo y le llegas a decir
+que eres un mimo que conocí en el parque,
+
+595
+00:30:53,375 --> 00:30:54,750
+verás lo que te espera…
+
+596
+00:30:55,291 --> 00:30:57,041
+Mejor no digas nada.
+
+597
+00:31:03,708 --> 00:31:04,750
+Bueno.
+
+598
+00:31:10,125 --> 00:31:11,541
+- Hola.
+- No.
+
+599
+00:31:12,416 --> 00:31:14,207
+Yo tampoco quiero estar aquí.
+
+600
+00:31:14,208 --> 00:31:16,332
+No tengo tiempo para visitas.
+
+601
+00:31:16,333 --> 00:31:19,165
+Estoy esperando
+que mi próstata me deje orinar.
+
+602
+00:31:19,166 --> 00:31:22,499
+- ¿Por qué no fuiste con Kristina?
+- Es una agente extranjera.
+
+603
+00:31:22,500 --> 00:31:26,749
+No, era cuidadora de la única agencia
+que no te puso en la lista negra.
+
+604
+00:31:26,750 --> 00:31:28,624
+¿Y no te parece sospechoso?
+
+605
+00:31:28,625 --> 00:31:32,749
+Vamos, por favor.
+Estoy teniendo una mañana difícil.
+
+606
+00:31:32,750 --> 00:31:34,665
+Mi mañana es más difícil.
+
+607
+00:31:34,666 --> 00:31:38,207
+Pero solo uno de nosotros morirá
+si falta a su turno.
+
+608
+00:31:38,208 --> 00:31:40,125
+"Solo uno de nosotros morirá…".
+
+609
+00:31:42,291 --> 00:31:44,125
+- Voy por mi bolso.
+- Gracias.
+
+610
+00:31:47,291 --> 00:31:49,290
+¡Oye!
+
+611
+00:31:49,291 --> 00:31:50,250
+¿Y ese idiota?
+
+612
+00:31:51,125 --> 00:31:54,290
+Es Casey, amigo de Bella.
+
+613
+00:31:54,291 --> 00:31:55,249
+Amigo cercano.
+
+614
+00:31:55,250 --> 00:31:57,874
+No pienso subirme a ese auto.
+
+615
+00:31:57,875 --> 00:31:59,665
+- Tenemos prisa.
+- ¿Qué tiene?
+
+616
+00:31:59,666 --> 00:32:02,749
+- No es estadounidense.
+- Tú tenías un Nissan.
+
+617
+00:32:02,750 --> 00:32:05,957
+- Como un Chevy.
+- ¿Las partes no se hacen en México?
+
+618
+00:32:05,958 --> 00:32:09,082
+- ¿Eres uno de los Pep Boys?
+- Debemos irnos.
+
+619
+00:32:09,083 --> 00:32:12,415
+- ¿Será por las buenas o por las malas?
+- No te atrevas.
+
+620
+00:32:12,416 --> 00:32:14,832
+- ¿Qué sería por las malas?
+- En autobús.
+
+621
+00:32:14,833 --> 00:32:16,083
+Sí, seguro.
+
+622
+00:32:16,750 --> 00:32:20,457
+- No suena tan malo.
+- Conduje un autobús 40 años.
+
+623
+00:32:20,458 --> 00:32:23,249
+No volveré a subirme a uno.
+Son todos bestias.
+
+624
+00:32:23,250 --> 00:32:24,874
+Llevaba niños al jardín.
+
+625
+00:32:24,875 --> 00:32:26,332
+Tú no estuviste ahí.
+
+626
+00:32:26,333 --> 00:32:28,375
+No viste lo mismo que yo.
+
+627
+00:32:31,916 --> 00:32:33,332
+Bueno, vámonos.
+
+628
+00:32:33,333 --> 00:32:36,874
+Se movía como un rayo
+y golpeaba como trueno.
+
+629
+00:32:36,875 --> 00:32:39,625
+Debe haber recibido entrenamiento táctico.
+
+630
+00:32:40,208 --> 00:32:42,874
+Quizá lo planearon desde adentro.
+
+631
+00:32:42,875 --> 00:32:45,875
+¿Un trabajo interno por 30 dólares?
+
+632
+00:32:49,916 --> 00:32:51,082
+Soy muy intuitiva.
+
+633
+00:32:51,083 --> 00:32:54,165
+Percibí una profunda tristeza
+en su interior,
+
+634
+00:32:54,166 --> 00:32:56,832
+como si hubiera vivido muchas vidas malas.
+
+635
+00:32:56,833 --> 00:32:59,083
+- Sí.
+- Especialmente, esta.
+
+636
+00:32:59,791 --> 00:33:03,083
+Me desperté creyendo
+que sería un día normal.
+
+637
+00:33:06,541 --> 00:33:09,374
+No imaginé que sería un infierno.
+
+638
+00:33:09,375 --> 00:33:12,040
+Intentó robarle el collar a Brianna.
+
+639
+00:33:12,041 --> 00:33:17,915
+Y le dije: "Si la tocas, te mataré".
+
+640
+00:33:17,916 --> 00:33:20,540
+- <i>Póntelo. ¿Quieres que nos maten?</i>
+- <i>No.</i>
+
+641
+00:33:20,541 --> 00:33:22,832
+- ¿Y eso?
+- Un video de él aterrado.
+
+642
+00:33:22,833 --> 00:33:25,415
+Es que está fuera de contexto.
+
+643
+00:33:25,416 --> 00:33:28,290
+¿Me lo enviarías? Es muy gracioso.
+
+644
+00:33:28,291 --> 00:33:29,290
+Gracias.
+
+645
+00:33:29,291 --> 00:33:31,332
+¿Qué se le cruzó por la cabeza?
+
+646
+00:33:31,333 --> 00:33:32,332
+¿Se despertó,
+
+647
+00:33:32,333 --> 00:33:35,166
+dejó a sus hijas en la escuela
+y asaltó un banco?
+
+648
+00:33:35,875 --> 00:33:40,124
+Una madre cuarentona sin antecedentes.
+No tiene sentido. ¿Por qué hoy?
+
+649
+00:33:40,125 --> 00:33:44,457
+- ¿Por qué solo 30 dólares?
+- Me da igual. Violó la ley.
+
+650
+00:33:44,458 --> 00:33:47,540
+Además, si la arresto,
+alcanzaría los cien este año.
+
+651
+00:33:47,541 --> 00:33:50,708
+Una buena cifra
+para mi solicitud de teniente.
+
+652
+00:33:51,500 --> 00:33:52,416
+¿Qué?
+
+653
+00:33:55,916 --> 00:33:58,540
+Eres una cebolla, y te pelo capa por capa.
+
+654
+00:33:58,541 --> 00:34:00,833
+Ya no puedes sentarte adelante.
+
+655
+00:34:01,958 --> 00:34:05,083
+{\an8}HOSPITAL COMUNITARIO DE QUEENS
+
+656
+00:34:09,583 --> 00:34:12,374
+Bueno, ¿el abuelo
+necesita una silla de ruedas?
+
+657
+00:34:12,375 --> 00:34:15,707
+Tu generación no duraría
+ni dos minutos en una guerra.
+
+658
+00:34:15,708 --> 00:34:18,290
+Dígaselo a mi puntuación en <i>Call of Duty</i>.
+
+659
+00:34:18,291 --> 00:34:20,999
+- ¿Sabe qué es un videojuego?
+- ¿Quieres un golpe?
+
+660
+00:34:21,000 --> 00:34:22,333
+Bueno, ya vamos.
+
+661
+00:34:26,000 --> 00:34:28,749
+Estaciona adentro.
+Te busco cuando terminemos.
+
+662
+00:34:28,750 --> 00:34:31,208
+Bueno. No se meta en problemas.
+
+663
+00:34:46,583 --> 00:34:50,374
+Muy bien. Todo está bien.
+Solo debo recordar comprar bocadillos.
+
+664
+00:34:50,375 --> 00:34:54,582
+Los dulces de Halloween están baratos.
+Tengo montones en casa.
+
+665
+00:34:54,583 --> 00:34:57,582
+Estás en diálisis,
+y eso es de la lista prohibida.
+
+666
+00:34:57,583 --> 00:34:59,332
+¿Qué? ¿Te golpeaste la cabeza?
+
+667
+00:34:59,333 --> 00:35:02,457
+No. Es del partido de Katie.
+Juega hoy. ¿Vendrás?
+
+668
+00:35:02,458 --> 00:35:06,415
+A ver… ¿Noventa minutos de caos
+y un marcador final de 0 a 0?
+
+669
+00:35:06,416 --> 00:35:08,082
+- No, gracias.
+- ¿En serio?
+
+670
+00:35:08,083 --> 00:35:12,041
+Quiero irme a casa, sentarme en mi silla
+y que me dejen en paz.
+
+671
+00:35:12,791 --> 00:35:15,790
+Hoy te lo dejo pasar,
+pero mañana lo hablaremos.
+
+672
+00:35:15,791 --> 00:35:18,415
+Bueno, pero no te dejaré nada de herencia.
+
+673
+00:35:18,416 --> 00:35:19,791
+Si no tienes nada.
+
+674
+00:35:20,375 --> 00:35:21,208
+Siéntate.
+
+675
+00:35:22,916 --> 00:35:24,540
+Hola.
+
+676
+00:35:24,541 --> 00:35:27,666
+Traigo a Henry Baker.
+Le encantan sus peces.
+
+677
+00:35:28,291 --> 00:35:29,500
+Hola, chicos.
+
+678
+00:35:32,250 --> 00:35:34,707
+La vida es más simple en el agua.
+
+679
+00:35:34,708 --> 00:35:38,457
+- Llena estos formularios.
+- No, ya lo hice en línea anoche.
+
+680
+00:35:38,458 --> 00:35:40,499
+¿En el portal o en el sitio web?
+
+681
+00:35:40,500 --> 00:35:42,374
+Si fue en el portal, es inmediato,
+
+682
+00:35:42,375 --> 00:35:45,958
+pero, si fue en la web,
+tarda 48 horas en cargarse, así que…
+
+683
+00:35:46,750 --> 00:35:49,124
+Por supuesto. Gracias.
+
+684
+00:35:49,125 --> 00:35:52,332
+- <i>Asaltaron un banco en Queens.</i>
+- ¿Eres tú?
+
+685
+00:35:52,333 --> 00:35:56,749
+<i>Recién nos llegó la noticia.
+Aún estamos recibiendo los detalles.</i>
+
+686
+00:35:56,750 --> 00:35:58,582
+No, no soy yo.
+
+687
+00:35:58,583 --> 00:36:00,000
+Se parece a ti.
+
+688
+00:36:00,583 --> 00:36:04,832
+<i>¡Quizá el problema sea
+que el sistema no funciona en lo absoluto!</i>
+
+689
+00:36:04,833 --> 00:36:06,582
+Eres tú. Ese es tu bolso.
+
+690
+00:36:06,583 --> 00:36:10,000
+Claro, veo el parecido, pero no soy yo.
+
+691
+00:36:10,708 --> 00:36:11,832
+Eres tú.
+
+692
+00:36:11,833 --> 00:36:13,374
+¿Qué estás haciendo?
+
+693
+00:36:13,375 --> 00:36:17,624
+Soy la madre de tus nietas. ¿Puedes parar?
+
+694
+00:36:17,625 --> 00:36:19,332
+¿Me estás escuchando?
+
+695
+00:36:19,333 --> 00:36:21,457
+- Irás a la cárcel.
+- Dios mío.
+
+696
+00:36:21,458 --> 00:36:25,040
+- ¿Asaltaste un banco?
+- Era mi dinero. No los asalté.
+
+697
+00:36:25,041 --> 00:36:26,624
+Sube el volumen.
+
+698
+00:36:26,625 --> 00:36:27,790
+No lo subas.
+
+699
+00:36:27,791 --> 00:36:29,125
+¡Apágalo!
+
+700
+00:36:29,625 --> 00:36:32,874
+- ¿Ahora quieres robarte la tele?
+- ¿Y los botones?
+
+701
+00:36:32,875 --> 00:36:36,457
+- No jales de eso.
+- ¿Saben qué? La desenchufaré.
+
+702
+00:36:36,458 --> 00:36:38,916
+- La romperás.
+- ¿Por qué eres tan soplón?
+
+703
+00:36:39,791 --> 00:36:41,125
+Carajo…
+
+704
+00:36:49,041 --> 00:36:50,291
+¿Mataste a los peces?
+
+705
+00:36:51,083 --> 00:36:52,999
+- ¡Asesina!
+- Fue un accidente.
+
+706
+00:36:53,000 --> 00:36:56,541
+- Díselo al juez.
+- Bueno, puedo solucionarlo.
+
+707
+00:36:57,250 --> 00:36:58,666
+Les diré lo que haré.
+
+708
+00:37:03,083 --> 00:37:05,500
+Abuelo, fíjate cómo volver a casa.
+
+709
+00:37:06,666 --> 00:37:07,583
+{\an8}Seguridad.
+
+710
+00:37:08,166 --> 00:37:11,416
+No puedo creerlo.
+
+711
+00:37:12,083 --> 00:37:13,999
+LADRONA IDENTIFICADA: JOY BAKER
+
+712
+00:37:14,000 --> 00:37:15,958
+¡Oye!
+
+713
+00:37:17,208 --> 00:37:19,415
+- Casey, enciende el auto.
+- ¿Qué?
+
+714
+00:37:19,416 --> 00:37:20,583
+Vamos.
+
+715
+00:37:22,541 --> 00:37:24,582
+¡No eres un auto compacto!
+
+716
+00:37:24,583 --> 00:37:26,208
+SOLO AUTOS COMPACTOS
+
+717
+00:37:27,125 --> 00:37:28,916
+- ¡Ahí está!
+- ¡Quieta ahí!
+
+718
+00:37:29,458 --> 00:37:31,165
+Cielos… ¡Debemos irnos!
+
+719
+00:37:31,166 --> 00:37:33,875
+- Por Dios. ¿Ahora qué hizo?
+- ¡No hice nada!
+
+720
+00:37:34,958 --> 00:37:36,166
+¡Ten cuidado!
+
+721
+00:37:40,000 --> 00:37:41,291
+¡Vas contramano!
+
+722
+00:37:43,333 --> 00:37:44,625
+¡Perdón!
+
+723
+00:37:50,250 --> 00:37:51,540
+¡Acelera!
+
+724
+00:37:51,541 --> 00:37:52,583
+Sí.
+
+725
+00:37:57,291 --> 00:37:58,583
+¡Quítense!
+
+726
+00:38:21,541 --> 00:38:23,915
+Es evidente que no leíste el folleto.
+
+727
+00:38:23,916 --> 00:38:26,416
+No explicaba cómo conducir en fuga.
+
+728
+00:38:30,958 --> 00:38:33,374
+- Apresúrate.
+- No encuentro el boleto.
+
+729
+00:38:33,375 --> 00:38:35,040
+- ¡Ni te bajaste!
+- Lo sé.
+
+730
+00:38:35,041 --> 00:38:37,540
+- ¿Cómo lo pierdes aquí dentro?
+- No sé.
+
+731
+00:38:37,541 --> 00:38:38,750
+¿Dónde está?
+
+732
+00:38:40,375 --> 00:38:43,041
+Bueno, acércate a la ventanilla.
+
+733
+00:38:43,666 --> 00:38:46,082
+Disculpe. Perdí mi boleto.
+
+734
+00:38:46,083 --> 00:38:47,707
+- Es un asalto.
+- ¿Qué?
+
+735
+00:38:47,708 --> 00:38:48,665
+- ¿Qué?
+- Sí.
+
+736
+00:38:48,666 --> 00:38:50,290
+¡Arriba las manos!
+
+737
+00:38:50,291 --> 00:38:51,958
+Bueno. Levanta la barrera.
+
+738
+00:38:52,541 --> 00:38:53,957
+¿Es un inhalador?
+
+739
+00:38:53,958 --> 00:38:55,040
+Lo usará.
+
+740
+00:38:55,041 --> 00:38:58,707
+- ¿Para qué?
+- ¡No sé! No sé qué hará con…
+
+741
+00:38:58,708 --> 00:39:03,249
+- Estaba sentado sobre el boleto.
+- Por Dios, ¿en serio? ¡Dáselo!
+
+742
+00:39:03,250 --> 00:39:04,458
+- Pero…
+- ¡Arranca!
+
+743
+00:39:05,500 --> 00:39:06,583
+Bueno.
+
+744
+00:39:07,166 --> 00:39:10,625
+¡Mañana te pagaré 16 dólares!
+¡El viernes a más tardar!
+
+745
+00:39:12,875 --> 00:39:15,250
+Pero si era gratis por una hora.
+
+746
+00:39:16,250 --> 00:39:18,124
+Por Dios… Qué locura.
+
+747
+00:39:18,125 --> 00:39:21,415
+- Es toda una forajida.
+- No. Y no me enorgullece.
+
+748
+00:39:21,416 --> 00:39:24,624
+Conflicto moral,
+un rasgo común entre los forajidos.
+
+749
+00:39:24,625 --> 00:39:26,540
+- Cielos, ¿esa soy yo?
+- ¿Qué?
+
+750
+00:39:26,541 --> 00:39:27,832
+¿Y esto?
+
+751
+00:39:27,833 --> 00:39:30,790
+Lo de "el sistema no funciona"
+se hace viral.
+
+752
+00:39:30,791 --> 00:39:32,874
+<i>¡El sistema no funciona!</i>
+
+753
+00:39:32,875 --> 00:39:34,749
+- Yo no soy así.
+- Ahora sí.
+
+754
+00:39:34,750 --> 00:39:36,124
+Mis hijas verán esto.
+
+755
+00:39:36,125 --> 00:39:37,165
+Claro que sí.
+
+756
+00:39:37,166 --> 00:39:40,915
+"Increíble que la hayan despedido
+con tan lindo T-R-A-S-E-R-O".
+
+757
+00:39:40,916 --> 00:39:42,250
+¿Emojis de durazno?
+
+758
+00:39:43,250 --> 00:39:44,416
+Me dijeron linda.
+
+759
+00:39:45,458 --> 00:39:49,290
+- Espera. ¿Me despidieron?
+- Sí, tu jefe lo publicó en Threads.
+
+760
+00:39:49,291 --> 00:39:50,999
+- ¿Qué es Threads?
+- Exacto.
+
+761
+00:39:51,000 --> 00:39:52,165
+Tendré que…
+
+762
+00:39:52,166 --> 00:39:53,915
+- ¿Qué hace?
+- Lo llamo.
+
+763
+00:39:53,916 --> 00:39:55,582
+- No llame…
+- Ya basta.
+
+764
+00:39:55,583 --> 00:39:58,333
+- Deja de molestar.
+- Vaya, qué fuerte que es.
+
+765
+00:40:02,083 --> 00:40:03,124
+EMPLEADA DEL MES
+
+766
+00:40:03,125 --> 00:40:04,374
+<i>Señor Roman.</i>
+
+767
+00:40:04,375 --> 00:40:06,874
+Joy, acabas de destruir nuestra marca.
+
+768
+00:40:06,875 --> 00:40:10,374
+Por favor, no me despida.
+Realmente necesito el trabajo.
+
+769
+00:40:10,375 --> 00:40:12,500
+Joy, papi no negocia con fugitivos.
+
+770
+00:40:14,458 --> 00:40:15,458
+¿Señor Roman?
+
+771
+00:40:16,875 --> 00:40:18,333
+¿Papi?
+
+772
+00:40:19,375 --> 00:40:22,915
+Solo intento cumplir una promesa.
+¿Y por eso estoy loca?
+
+773
+00:40:22,916 --> 00:40:24,332
+Bueno…
+
+774
+00:40:24,333 --> 00:40:25,290
+No.
+
+775
+00:40:25,291 --> 00:40:28,749
+Solo soy una madre soltera
+que hace lo mejor que puede
+
+776
+00:40:28,750 --> 00:40:33,290
+en un mundo donde decidieron
+que todo lo importante para los niños
+
+777
+00:40:33,291 --> 00:40:35,791
+solo puede ocurrir en horario laboral.
+
+778
+00:40:36,666 --> 00:40:38,375
+Quiero muchísimo a mis hijas.
+
+779
+00:40:38,958 --> 00:40:43,540
+Solo quiero que estén bien.
+Quiero que vuelvan a sentirse normales.
+
+780
+00:40:43,541 --> 00:40:45,625
+Nada ha sido normal desde que Mike…
+
+781
+00:40:48,541 --> 00:40:51,000
+- ¿Mike es su esposo?
+- Sí.
+
+782
+00:40:52,958 --> 00:40:55,041
+Debería haber hecho panqueques hoy.
+
+783
+00:40:56,291 --> 00:40:57,374
+¿Qué?
+
+784
+00:40:57,375 --> 00:40:59,582
+Era una tradición familiar.
+
+785
+00:40:59,583 --> 00:41:02,375
+En los días buenos,
+los malos, los cumpleaños…
+
+786
+00:41:03,833 --> 00:41:05,666
+Todo mejora con panqueques.
+
+787
+00:41:07,333 --> 00:41:10,041
+Mi hermano se mudó de estado por trabajo,
+
+788
+00:41:10,625 --> 00:41:13,041
+así que debo ocuparme solo de mi abuela.
+
+789
+00:41:14,250 --> 00:41:15,541
+Es una gran carga.
+
+790
+00:41:17,208 --> 00:41:18,458
+Sí, lo es.
+
+791
+00:41:23,416 --> 00:41:25,832
+Toma. Espera. ¿Qué entrega?
+
+792
+00:41:25,833 --> 00:41:27,999
+- No es nada.
+- Espera. ¿Y esto?
+
+793
+00:41:28,000 --> 00:41:31,208
+- No. No haga eso. Solo deslice.
+- Mira hacia adelante.
+
+794
+00:41:33,500 --> 00:41:35,291
+¿Qué es esto de la entrega?
+
+795
+00:41:38,375 --> 00:41:40,708
+Espera. ¿Por esto estabas en el centro?
+
+796
+00:41:41,250 --> 00:41:44,999
+- ¿Faltaste para hacer entregas?
+- No me pagan por ir a clases.
+
+797
+00:41:45,000 --> 00:41:46,915
+Casey, debes estudiar.
+
+798
+00:41:46,916 --> 00:41:50,082
+Solo será por unas semanas
+hasta que mi hermano envíe dinero.
+
+799
+00:41:50,083 --> 00:41:54,541
+- ¿Por qué no me dijiste?
+- Quería ayudarla para gustarle a Bella.
+
+800
+00:41:56,041 --> 00:41:57,332
+¿No le gustas?
+
+801
+00:41:57,333 --> 00:41:58,916
+No sé. No me doy cuenta.
+
+802
+00:41:59,416 --> 00:42:01,125
+Me llama mucho "amigo".
+
+803
+00:42:01,791 --> 00:42:05,250
+Nunca me responde con corazones.
+Solo con pulgares arriba.
+
+804
+00:42:05,750 --> 00:42:07,249
+¿Un pulgar arriba?
+
+805
+00:42:07,250 --> 00:42:08,665
+¿Acaso soy su médico?
+
+806
+00:42:08,666 --> 00:42:09,625
+Oye…
+
+807
+00:42:10,666 --> 00:42:13,665
+Sigue enojada por lo de su papá.
+
+808
+00:42:13,666 --> 00:42:17,291
+- Todas hacemos lo mejor.
+- Sí, dijo que usted necesita ayuda.
+
+809
+00:42:18,958 --> 00:42:21,374
+- No necesito ayuda.
+- Que no lo admite.
+
+810
+00:42:21,375 --> 00:42:23,499
+No, soy su mamá.
+
+811
+00:42:23,500 --> 00:42:27,040
+Debo demostrarles que puedo con esto
+y que todo está bien.
+
+812
+00:42:27,041 --> 00:42:28,541
+- Excepto hoy.
+- No.
+
+813
+00:42:29,166 --> 00:42:32,040
+Hoy no cuenta, ¿sí? Está bien.
+
+814
+00:42:32,041 --> 00:42:33,707
+Todo está bien.
+
+815
+00:42:33,708 --> 00:42:36,333
+A veces está bien que no todo esté bien.
+
+816
+00:42:38,750 --> 00:42:42,749
+Tenemos una entrega pendiente.
+No puedes perder tu trabajo como yo.
+
+817
+00:42:42,750 --> 00:42:46,707
+Aún falta para el partido de Katie,
+así que ocupémonos de esto.
+
+818
+00:42:46,708 --> 00:42:49,375
+¡Hasta llevas cosas congeladas!
+
+819
+00:42:53,041 --> 00:42:55,708
+Tu demora es mi culpa. Yo les explicaré.
+
+820
+00:43:05,833 --> 00:43:07,790
+SONRÍA, LO ESTAMOS GRABANDO
+
+821
+00:43:07,791 --> 00:43:11,999
+¡Hola! ¡Al fin llegó su compra!
+Es mi culpa, no del repartidor.
+
+822
+00:43:12,000 --> 00:43:15,958
+Déjele propina. Es un niño.
+Y pronto lo reemplazará un robot.
+
+823
+00:43:19,041 --> 00:43:21,666
+¿Pollo crudo
+junto a limpiador de inodoros?
+
+824
+00:43:23,416 --> 00:43:25,541
+<i>Con razón los niños tienen diarrea.</i>
+
+825
+00:43:29,041 --> 00:43:30,000
+Bueno.
+
+826
+00:43:30,625 --> 00:43:34,208
+Gracias por su comprensión.
+Que tenga un hermoso día.
+
+827
+00:43:39,333 --> 00:43:42,125
+Una zorra nos acaba de robar las compras.
+
+828
+00:43:42,708 --> 00:43:44,124
+- Sí.
+- <i>Entregado.</i>
+
+829
+00:43:44,125 --> 00:43:45,665
+Lo leí en Nextdoor.
+
+830
+00:43:45,666 --> 00:43:47,790
+Los narcos ahora venden comida.
+
+831
+00:43:47,791 --> 00:43:49,082
+¿Qué?
+
+832
+00:43:49,083 --> 00:43:50,041
+¿Por qué?
+
+833
+00:43:50,625 --> 00:43:54,082
+Por los precios.
+Los huevos valen más que la cocaína.
+
+834
+00:43:54,083 --> 00:43:55,375
+Tiene sentido.
+
+835
+00:43:56,750 --> 00:44:00,125
+¿Policía? Quiero denunciar
+un delito en pandilla.
+
+836
+00:44:01,833 --> 00:44:03,500
+Sí, soy yo otra vez.
+
+837
+00:44:04,916 --> 00:44:07,832
+¿Ves? Salvamos tu trabajo
+y nos sobró tiempo.
+
+838
+00:44:07,833 --> 00:44:10,166
+A mis hijas les encanta esta canción.
+
+839
+00:45:02,708 --> 00:45:05,540
+Mató a mis peces y huyó.
+No sé más que eso.
+
+840
+00:45:05,541 --> 00:45:07,415
+¿La notó diferente?
+
+841
+00:45:07,416 --> 00:45:10,540
+No, Joy es siempre igual.
+Demasiado alegre.
+
+842
+00:45:10,541 --> 00:45:12,832
+Jamás ha dicho una sola grosería.
+
+843
+00:45:12,833 --> 00:45:15,540
+En la residencia la llaman "Rayo de Sol",
+
+844
+00:45:15,541 --> 00:45:19,041
+porque siempre ve
+el lado positivo de las cosas.
+
+845
+00:45:19,791 --> 00:45:22,458
+- ¿Esto es sangre limpia?
+- No, es mi catéter.
+
+846
+00:45:23,333 --> 00:45:24,500
+¿Es orina?
+
+847
+00:45:26,000 --> 00:45:27,541
+¿Por qué no lo dijo antes?
+
+848
+00:45:28,541 --> 00:45:31,749
+- ¿Podemos volver a su hija?
+- Nuera. No es mi hija.
+
+849
+00:45:31,750 --> 00:45:33,957
+Yo no crie a una asesina de peces.
+
+850
+00:45:33,958 --> 00:45:36,582
+Me da igual. Solo quiero saber dónde está.
+
+851
+00:45:36,583 --> 00:45:38,499
+¿No la encuentran?
+
+852
+00:45:38,500 --> 00:45:41,207
+Es una madre de mediana edad.
+
+853
+00:45:41,208 --> 00:45:42,707
+No es Bin Laden.
+
+854
+00:45:42,708 --> 00:45:48,083
+Pues encontramos a Bin Laden, imbécil,
+y también encontraremos a Joy.
+
+855
+00:45:48,666 --> 00:45:50,625
+- Está en Brooklyn.
+- ¿Qué?
+
+856
+00:45:51,791 --> 00:45:53,874
+Una mujer igualita a Joy
+
+857
+00:45:53,875 --> 00:45:56,457
+fue captada por una cámara
+robando víveres.
+
+858
+00:45:56,458 --> 00:45:57,540
+Buen trabajo.
+
+859
+00:45:57,541 --> 00:45:59,290
+Enciérrenla unos días.
+
+860
+00:45:59,291 --> 00:46:00,790
+Así tendré paz.
+
+861
+00:46:00,791 --> 00:46:03,499
+Realmente no sabías dónde estaba, ¿no?
+
+862
+00:46:03,500 --> 00:46:07,207
+La madre de tus nietas está en problemas
+y no te pidió ayuda.
+
+863
+00:46:07,208 --> 00:46:10,708
+Supongo que no vio tu lado positivo.
+
+864
+00:46:22,166 --> 00:46:23,416
+¡Al fin!
+
+865
+00:46:24,000 --> 00:46:25,540
+Ya se actualizó.
+
+866
+00:46:25,541 --> 00:46:27,208
+- Felicitaciones.
+- Espera.
+
+867
+00:46:28,833 --> 00:46:31,333
+- Se me acabó la batería.
+- Yo lo resuelvo.
+
+868
+00:46:32,041 --> 00:46:33,250
+Aquí tiene.
+
+869
+00:46:34,500 --> 00:46:35,665
+Este no me sirve.
+
+870
+00:46:35,666 --> 00:46:37,707
+Dios, ¿necesita un Lightning?
+
+871
+00:46:37,708 --> 00:46:40,790
+- ¿Un qué?
+- El cable de hace cinco versiones atrás.
+
+872
+00:46:40,791 --> 00:46:44,290
+- Puede ser. Este no me sirve.
+- No podré cargarlo.
+
+873
+00:46:44,291 --> 00:46:46,207
+- Lo siento.
+- <i>Preciosa canción.</i>
+
+874
+00:46:46,208 --> 00:46:49,749
+<i>Últimas novedades
+sobre la madre soltera fugitiva.</i>
+
+875
+00:46:49,750 --> 00:46:50,665
+¿Habla de mí?
+
+876
+00:46:50,666 --> 00:46:54,457
+<i>La insólita estrella viral
+viaja con un joven secuaz.</i>
+
+877
+00:46:54,458 --> 00:46:56,374
+- ¿Qué?
+- ¡Cielos! ¡Habla de mí!
+
+878
+00:46:56,375 --> 00:46:58,457
+- ¡No!
+- Por Dios, soy famoso.
+
+879
+00:46:58,458 --> 00:46:59,999
+Eso no es bueno.
+
+880
+00:47:00,000 --> 00:47:01,624
+- Tampoco es malo.
+- Casey…
+
+881
+00:47:01,625 --> 00:47:03,957
+¿Joven secuaz? Buen nombre de rapero.
+
+882
+00:47:03,958 --> 00:47:06,999
+No, solo eres un niño.
+No te arrastraré conmigo.
+
+883
+00:47:07,000 --> 00:47:09,333
+<i>Joven secuaz, con su lengua salaz.</i>
+
+884
+00:47:09,916 --> 00:47:12,332
+<i>¿Cómo se puede ser tan audaz?</i>
+
+885
+00:47:12,333 --> 00:47:15,207
+<i>Vaya, el joven es tan capaz…</i>
+
+886
+00:47:15,208 --> 00:47:17,499
+- Detén el auto.
+- Lo improvisé.
+
+887
+00:47:17,500 --> 00:47:19,665
+Detente, joven secuaz.
+
+888
+00:47:19,666 --> 00:47:22,040
+Podría registrarlo y vender mercancía.
+
+889
+00:47:22,041 --> 00:47:25,207
+Debemos separarnos
+para que no te metas en problemas.
+
+890
+00:47:25,208 --> 00:47:26,540
+Vuelve a clases.
+
+891
+00:47:26,541 --> 00:47:27,957
+Puedo seguir sola.
+
+892
+00:47:27,958 --> 00:47:30,416
+¿Puede seguir sola? Espere.
+
+893
+00:47:31,250 --> 00:47:34,415
+¿Cómo llegará al partido?
+Es a kilómetros de aquí.
+
+894
+00:47:34,416 --> 00:47:37,541
+Ya lo pensaré. Caminaré un poco.
+
+895
+00:47:40,125 --> 00:47:42,333
+Si ves a Bella, ¿podrías darle esto?
+
+896
+00:47:43,250 --> 00:47:46,040
+- Ella lo entenderá.
+- Claro.
+
+897
+00:47:46,041 --> 00:47:49,625
+- ¿Por qué tiene una zanahoria?
+- Se cayó de la entrega.
+
+898
+00:47:50,625 --> 00:47:54,125
+¿Qué? Solo tomé una zanahoria.
+No asalté un banco.
+
+899
+00:47:57,333 --> 00:47:58,875
+Eres un buen chico, Casey.
+
+900
+00:47:59,791 --> 00:48:01,457
+Y usted es buena madre.
+
+901
+00:48:01,458 --> 00:48:03,083
+Ojalá mis hijas coincidan.
+
+902
+00:48:05,666 --> 00:48:08,416
+Espere. No puede irse así.
+Saben cómo viste.
+
+903
+00:48:40,458 --> 00:48:43,249
+¿Seguro que no llamaré más la atención?
+
+904
+00:48:43,250 --> 00:48:45,582
+Para nada. En esta ciudad, es normal.
+
+905
+00:48:45,583 --> 00:48:46,791
+Aquí tiene.
+
+906
+00:48:50,458 --> 00:48:51,625
+Buena suerte.
+
+907
+00:48:52,583 --> 00:48:53,916
+Igualmente, Casey.
+
+908
+00:48:55,875 --> 00:48:58,541
+Debo decir que me encantan estos shorts.
+
+909
+00:48:59,541 --> 00:49:02,125
+- Qué jean ajustado.
+- Gajes de ser mujer.
+
+910
+00:49:02,791 --> 00:49:04,625
+¿De qué sirven estos bolsillos?
+
+911
+00:49:05,583 --> 00:49:08,125
+<i>¿Pollo crudo
+junto a limpiador de inodoros?</i>
+
+912
+00:49:09,791 --> 00:49:10,708
+No sé.
+
+913
+00:49:11,458 --> 00:49:15,665
+Quizá sea por el té de hierbas,
+pero no le percibo alma de ladrona.
+
+914
+00:49:15,666 --> 00:49:18,249
+¿Tomaste el mismo té
+antes de hacerte ese corte?
+
+915
+00:49:18,250 --> 00:49:20,041
+Eso fue innecesario y cruel.
+
+916
+00:49:21,583 --> 00:49:22,666
+Oye…
+
+917
+00:49:23,208 --> 00:49:24,666
+Ya tenemos el vehículo.
+
+918
+00:49:32,083 --> 00:49:36,291
+Habla la detective Jackson.
+Pedido de captura para un Volvo rojo.
+
+919
+00:49:38,750 --> 00:49:39,958
+BIENVENIDOS A QUEENS
+
+920
+00:49:45,375 --> 00:49:48,457
+<i>Inventamos de todo
+para que la vida fuera más fácil,</i>
+
+921
+00:49:48,458 --> 00:49:50,708
+<i>pero igual sigue siendo imposible.</i>
+
+922
+00:49:51,291 --> 00:49:53,540
+- <i>Siempre piden algo más.</i>
+- Vamos.
+
+923
+00:49:53,541 --> 00:49:58,125
+<i>¿Cuándo decidimos
+hacer todo tan complicado?</i>
+
+924
+00:49:58,791 --> 00:50:00,832
+<i>Joy Baker está armada y es peligrosa.</i>
+
+925
+00:50:00,833 --> 00:50:04,165
+{\an8}<i>Si la ven, llamen a nuestra línea
+o envíen un mensaje.</i>
+
+926
+00:50:04,166 --> 00:50:06,415
+¿"Detén a Joy"? No.
+
+927
+00:50:06,416 --> 00:50:08,208
+No lo permitiré.
+
+928
+00:50:09,833 --> 00:50:11,207
+"Encuentra a Joy".
+
+929
+00:50:11,208 --> 00:50:15,124
+<i>Lo único que quería
+era cumplirle una promesa a mi hija.</i>
+
+930
+00:50:15,125 --> 00:50:17,000
+Claro, Joy. Te entiendo, amiga.
+
+931
+00:50:17,625 --> 00:50:19,332
+<i>Debería ser fácil, ¿no?</i>
+
+932
+00:50:19,333 --> 00:50:21,915
+<i>Es como descargar una aplicación.</i>
+
+933
+00:50:21,916 --> 00:50:23,749
+<i>Los reto a nombrarme una…</i>
+
+934
+00:50:23,750 --> 00:50:26,832
+- ¿Qué haces?
+- Nada. Solo apuesto para el domingo.
+
+935
+00:50:26,833 --> 00:50:29,499
+<i>Siempre pasa algo con el sistema.</i>
+
+936
+00:50:29,500 --> 00:50:33,665
+<i>"El sistema está caído". "Anda lento".
+"El sistema no funciona así".</i>
+
+937
+00:50:33,666 --> 00:50:35,082
+<i>Quizá el problema sea…</i>
+
+938
+00:50:35,083 --> 00:50:37,582
+- <i>Escuchen.</i>
+- <i>…que el sistema no funciona.</i>
+
+939
+00:50:37,583 --> 00:50:39,750
+¡Sí! ¡Así se habla, Joy!
+
+940
+00:50:45,041 --> 00:50:46,500
+#ENCUENTRAAJOY
+
+941
+00:50:50,125 --> 00:50:51,291
+Concejal Crombie.
+
+942
+00:50:52,041 --> 00:50:56,124
+Vaya, vaya.
+Al fin aceptaste tomar café conmigo.
+
+943
+00:50:56,125 --> 00:50:57,290
+¿Qué?
+
+944
+00:50:57,291 --> 00:50:58,999
+Lo siento. ¿En qué…? ¿Qué…?
+
+945
+00:50:59,000 --> 00:51:01,415
+Encontré una solicitud de Joy Baker.
+
+946
+00:51:01,416 --> 00:51:03,624
+Fantástico. Ansiaba ignorarla.
+
+947
+00:51:03,625 --> 00:51:06,624
+Pero es de #EncuentraAJoy, la mujer viral.
+
+948
+00:51:06,625 --> 00:51:07,750
+- ¿Qué?
+- Mira.
+
+949
+00:51:08,791 --> 00:51:10,624
+- Dios mío…
+- Bueno.
+
+950
+00:51:10,625 --> 00:51:13,124
+Qué buena noticia. Irá a la cárcel.
+
+951
+00:51:13,125 --> 00:51:16,332
+Debemos celebrar.
+¿Damos una vuelta en el Stang?
+
+952
+00:51:16,333 --> 00:51:19,165
+- ¿Stang?
+- Mustang. Usado, certificado, mío.
+
+953
+00:51:19,166 --> 00:51:21,665
+- Entendido.
+- Entonces, ¿quieres o no?
+
+954
+00:51:21,666 --> 00:51:22,790
+- No.
+- Bueno.
+
+955
+00:51:22,791 --> 00:51:24,332
+¿Qué hago con la señal?
+
+956
+00:51:24,333 --> 00:51:27,541
+Nada. ¿A quién le importa?
+Los conductores tienen derechos.
+
+957
+00:51:28,333 --> 00:51:30,374
+- Bueno.
+- Basta de tonterías.
+
+958
+00:51:30,375 --> 00:51:31,999
+¿Qué haremos con esto?
+
+959
+00:51:32,000 --> 00:51:33,124
+¿Con qué?
+
+960
+00:51:33,125 --> 00:51:34,582
+- Con nosotros.
+- ¿Qué?
+
+961
+00:51:34,583 --> 00:51:38,957
+Tenemos una química increíble.
+La gente se pregunta cuándo nos besaremos.
+
+962
+00:51:38,958 --> 00:51:43,207
+Eso estuvo fuera de lugar.
+Si lo repites, te reportaré a RR. HH.
+
+963
+00:51:43,208 --> 00:51:45,999
+Lo siento mucho. No se repetirá.
+
+964
+00:51:46,000 --> 00:51:46,999
+- Bueno.
+- ¿Sí?
+
+965
+00:51:47,000 --> 00:51:48,000
+Más te vale.
+
+966
+00:51:48,916 --> 00:51:50,540
+Vaya, vaya. Al fin acep…
+
+967
+00:51:50,541 --> 00:51:51,666
+- No.
+- Sí.
+
+968
+00:52:02,750 --> 00:52:04,833
+- Tu mamá es genial.
+- Encuentra a Joy.
+
+969
+00:52:06,958 --> 00:52:08,625
+Bueno…
+
+970
+00:52:14,583 --> 00:52:17,415
+{\an8}¡LA SEÑORA QUE HABLA DEL SISTEMA
+TIENE RAZÓN!
+
+971
+00:52:17,416 --> 00:52:18,458
+{\an8}¡MAMÁ SENSUAL!
+
+972
+00:52:19,041 --> 00:52:20,332
+Oye…
+
+973
+00:52:20,333 --> 00:52:23,916
+Nunca lo había notado,
+pero tu mamá es bastante sexy.
+
+974
+00:52:26,875 --> 00:52:28,166
+Qué asco.
+
+975
+00:52:29,041 --> 00:52:30,291
+Era un cumplido.
+
+976
+00:52:38,000 --> 00:52:40,332
+FARMACIA VALUE MART
+
+977
+00:52:40,333 --> 00:52:42,874
+<i>Gracias por elegir nuestra farmacia.</i>
+
+978
+00:52:42,875 --> 00:52:47,125
+<i>¿Sabía que en la aplicación
+hay ofertas exclusivas?</i>
+
+979
+00:52:47,750 --> 00:52:48,750
+Una recarga.
+
+980
+00:52:49,375 --> 00:52:50,374
+¿Disculpe?
+
+981
+00:52:50,375 --> 00:52:52,499
+Sí, necesito una recarga.
+
+982
+00:52:52,500 --> 00:52:53,707
+No le entiendo.
+
+983
+00:52:53,708 --> 00:52:55,750
+Lo siento, necesito una recarga.
+
+984
+00:53:00,416 --> 00:53:02,125
+¿Tiene la app de la farmacia?
+
+985
+00:53:02,833 --> 00:53:05,249
+No, no la tengo.
+
+986
+00:53:05,250 --> 00:53:08,541
+Y no pienso descargarla jamás, así que…
+
+987
+00:53:09,625 --> 00:53:10,666
+Gracias.
+
+988
+00:53:11,750 --> 00:53:14,583
+- Demorará diez minutos.
+- Iré por bocadillos.
+
+989
+00:53:15,541 --> 00:53:16,875
+Como guste, señora.
+
+990
+00:53:18,208 --> 00:53:21,000
+<i>Se necesita ayuda en el pasillo tres.</i>
+
+991
+00:53:21,500 --> 00:53:24,750
+<i>Descargue nuestra aplicación hoy.</i>
+
+992
+00:53:25,333 --> 00:53:27,957
+- Hola. ¿Esta?
+- Sí, esa. Gracias.
+
+993
+00:53:27,958 --> 00:53:28,915
+De nada.
+
+994
+00:53:28,916 --> 00:53:33,166
+- ¿Ahora hasta la granola está bajo llave?
+- Sí, para no pagar seguridad.
+
+995
+00:53:34,666 --> 00:53:38,207
+¿No te dan ganas
+de abrir todos los estantes
+
+996
+00:53:38,208 --> 00:53:41,083
+y simplemente salir de la tienda?
+
+997
+00:53:43,208 --> 00:53:44,750
+Todos los días.
+
+998
+00:53:45,583 --> 00:53:46,625
+Sí.
+
+999
+00:53:47,666 --> 00:53:48,750
+Bueno.
+
+1000
+00:53:53,875 --> 00:53:56,499
+<i>Tenemos un pedido listo para Baker.</i>
+
+1001
+00:53:56,500 --> 00:53:57,708
+<i>Vuelva a escanear.</i>
+
+1002
+00:53:59,041 --> 00:54:00,250
+<i>Vuelva a escanear.</i>
+
+1003
+00:54:04,125 --> 00:54:07,125
+<i>Código de barras no reconocido.
+Espere ayuda.</i>
+
+1004
+00:54:08,458 --> 00:54:11,583
+<i>Descargue nuestra aplicación hoy.</i>
+
+1005
+00:54:15,750 --> 00:54:16,750
+¿Ella?
+
+1006
+00:54:17,291 --> 00:54:18,332
+¡Señora!
+
+1007
+00:54:18,333 --> 00:54:19,666
+¿Puede venir?
+
+1008
+00:54:21,083 --> 00:54:22,208
+Señora.
+
+1009
+00:54:22,708 --> 00:54:25,208
+¡Espere! ¡Deténgase! ¡No se vaya!
+
+1010
+00:54:26,666 --> 00:54:28,208
+Me persiguen.
+
+1011
+00:54:29,083 --> 00:54:30,250
+¡Oiga, no corra!
+
+1012
+00:54:30,875 --> 00:54:31,875
+¡Pare!
+
+1013
+00:54:37,500 --> 00:54:39,374
+- ¿Es Joy Baker?
+- Lo siento.
+
+1014
+00:54:39,375 --> 00:54:43,041
+- Solo quiero ir al partido de mi hija.
+- No está en problemas.
+
+1015
+00:54:43,583 --> 00:54:44,666
+Olvidó esto.
+
+1016
+00:54:46,750 --> 00:54:48,415
+Mi medicamento.
+
+1017
+00:54:48,416 --> 00:54:51,625
+Solo quería darme mi medicamento.
+
+1018
+00:54:52,458 --> 00:54:54,166
+- Gracias.
+- De nada.
+
+1019
+00:54:54,791 --> 00:54:56,291
+Que tenga un buen día.
+
+1020
+00:54:57,250 --> 00:54:58,500
+Igualmente.
+
+1021
+00:54:59,291 --> 00:55:00,291
+Gracias.
+
+1022
+00:55:02,583 --> 00:55:04,457
+<i>Atención a todas las unidades.</i>
+
+1023
+00:55:04,458 --> 00:55:07,790
+<i>Estén alertas
+a la sospechosa de robo Joy Baker.</i>
+
+1024
+00:55:07,791 --> 00:55:12,291
+<i>Rubia, 1.75 m.
+Se cree que está en el área de Ridgewood.</i>
+
+1025
+00:55:24,583 --> 00:55:26,250
+¡Abran paso!
+
+1026
+00:55:28,083 --> 00:55:30,707
+¡Oigan! ¡Atrapen a esa mujer!
+
+1027
+00:55:30,708 --> 00:55:31,791
+¡Vamos! ¡Detente!
+
+1028
+00:55:38,541 --> 00:55:39,790
+¡Que te detengas!
+
+1029
+00:55:39,791 --> 00:55:41,708
+YOGA EN EL PARQUE
+
+1030
+00:55:42,291 --> 00:55:43,832
+¡Abran paso!
+
+1031
+00:55:43,833 --> 00:55:46,249
+Disculpen. Perdón. Ayúdala.
+
+1032
+00:55:46,250 --> 00:55:48,665
+¡A un lado! ¡Apártense! ¡Oye!
+
+1033
+00:55:48,666 --> 00:55:50,374
+Disculpen. Namasté.
+
+1034
+00:55:50,375 --> 00:55:52,125
+¡Oye! ¡Detente!
+
+1035
+00:55:55,458 --> 00:55:56,916
+¡Que te detengas!
+
+1036
+00:56:04,625 --> 00:56:06,458
+Ya quítate de la cancha.
+
+1037
+00:56:20,833 --> 00:56:22,416
+JACKSON HIGHTS
+
+1038
+00:56:23,916 --> 00:56:27,415
+<i>Damas y caballeros,
+este tren está fuera de servicio.</i>
+
+1039
+00:56:27,416 --> 00:56:32,333
+<i>Todos los pasajeros deben descender.
+Esta línea está cerrada hasta nuevo aviso.</i>
+
+1040
+00:56:39,666 --> 00:56:42,749
+- ¿Cuándo se restablecerá el servicio?
+- No se sabe.
+
+1041
+00:56:42,750 --> 00:56:45,582
+Cielos, debo estar
+en Randall's Island a las 4:30.
+
+1042
+00:56:45,583 --> 00:56:47,124
+- ¿Randall's Island?
+- Sí.
+
+1043
+00:56:47,125 --> 00:56:48,833
+Pide algo imposible.
+
+1044
+00:56:50,500 --> 00:56:52,124
+No voy a llegar.
+
+1045
+00:56:52,125 --> 00:56:54,250
+Le prometí a mi hija que iría.
+
+1046
+00:56:55,416 --> 00:56:56,625
+Cielos…
+
+1047
+00:57:00,041 --> 00:57:02,083
+Lo siento mucho, mi pequeña Katie.
+
+1048
+00:57:08,541 --> 00:57:09,666
+Habla Madewell.
+
+1049
+00:57:10,375 --> 00:57:13,540
+Tiene una pista sobre Joy Baker. Bueno.
+
+1050
+00:57:13,541 --> 00:57:15,207
+¡Jackson!
+
+1051
+00:57:15,208 --> 00:57:16,415
+Ven.
+
+1052
+00:57:16,416 --> 00:57:18,624
+¿Está seguro de su paradero?
+
+1053
+00:57:18,625 --> 00:57:20,375
+Y está…
+
+1054
+00:57:21,625 --> 00:57:22,874
+en mi trasero.
+
+1055
+00:57:22,875 --> 00:57:25,624
+¿Sabe qué más tengo en el trasero?
+
+1056
+00:57:25,625 --> 00:57:28,791
+Mi puño, y pienso usarlo para… Colgó.
+
+1057
+00:57:30,166 --> 00:57:31,916
+No me dejó terminar. Iba a…
+
+1058
+00:57:35,375 --> 00:57:36,832
+Te está afectando, ¿no?
+
+1059
+00:57:36,833 --> 00:57:38,665
+Me está haciendo quedar mal.
+
+1060
+00:57:38,666 --> 00:57:40,458
+¡Jackson! A mi oficina.
+
+1061
+00:57:41,041 --> 00:57:42,457
+- Voy.
+- Tú no.
+
+1062
+00:57:42,458 --> 00:57:43,832
+Papá…
+
+1063
+00:57:43,833 --> 00:57:47,165
+- No me llames así en el trabajo.
+- Ahora tiene sentido.
+
+1064
+00:57:47,166 --> 00:57:49,832
+¿Porque mi papá es el capitán?
+
+1065
+00:57:49,833 --> 00:57:53,332
+Para que todos sepan,
+sí, mi papá es el capitán,
+
+1066
+00:57:53,333 --> 00:57:56,082
+pero conseguí mi puesto igual que ustedes.
+
+1067
+00:57:56,083 --> 00:57:58,999
+Trabajé duro
+y fue parte de mi regalo de Navidad.
+
+1068
+00:57:59,000 --> 00:58:01,665
+Mira esto. Está volviendo locos a todos.
+
+1069
+00:58:01,666 --> 00:58:06,333
+<i>¿Por qué la lavadora tiene una app?
+No quiero lavar la ropa con el celular.</i>
+
+1070
+00:58:06,916 --> 00:58:11,082
+<i>¿Qué es la declaración de impuestos
+y por qué debo enviarla?</i>
+
+1071
+00:58:11,083 --> 00:58:15,208
+<i>¿Los líquidos son peligrosos
+o solo quieren que compre un agua de $12?</i>
+
+1072
+00:58:15,833 --> 00:58:16,832
+Buen punto.
+
+1073
+00:58:16,833 --> 00:58:20,249
+Hay protestas en el banco,
+caos en los aeropuertos.
+
+1074
+00:58:20,250 --> 00:58:22,457
+Un chico dejó todo abierto
+en una farmacia.
+
+1075
+00:58:22,458 --> 00:58:24,915
+Eso no es para tanto. Es muy molesto.
+
+1076
+00:58:24,916 --> 00:58:26,250
+Empezó un movimiento.
+
+1077
+00:58:26,958 --> 00:58:28,999
+Hay dos oficiales de tránsito
+
+1078
+00:58:29,000 --> 00:58:32,290
+encerradas en una patrulla
+exigiendo igualdad salarial.
+
+1079
+00:58:32,291 --> 00:58:35,416
+- ¿No había igualdad?
+- Estamos en eso. Es un proceso.
+
+1080
+00:58:36,000 --> 00:58:40,290
+Es ver cuánto les pagan a los hombres
+y pagarles lo mismo a las mujeres.
+
+1081
+00:58:40,291 --> 00:58:45,207
+Nos enfocamos en lo que podemos controlar.
+Joy se está propagando como un virus.
+
+1082
+00:58:45,208 --> 00:58:48,375
+Si quieres que te recomiende
+como teniente, detenla.
+
+1083
+00:58:49,916 --> 00:58:51,125
+Entendido.
+
+1084
+00:58:52,958 --> 00:58:54,124
+Lo resolveré.
+
+1085
+00:58:54,125 --> 00:58:56,375
+CAFETERÍA COLONIAL
+
+1086
+00:59:01,208 --> 00:59:03,833
+Señora, ya se cargó su celular.
+
+1087
+00:59:04,833 --> 00:59:05,749
+Gracias.
+
+1088
+00:59:05,750 --> 00:59:07,916
+¿Por qué su esposo ya no viene?
+
+1089
+00:59:09,791 --> 00:59:12,416
+Oye, ¿qué estás haciendo ahí atrás?
+
+1090
+00:59:12,958 --> 00:59:14,165
+¡Oye!
+
+1091
+00:59:14,166 --> 00:59:16,083
+- ¡Ricardo!
+- Porque está muerto.
+
+1092
+00:59:17,125 --> 00:59:18,166
+¡Oye!
+
+1093
+00:59:19,958 --> 00:59:22,333
+Es un tipo fuerte y divertido, ¿no?
+
+1094
+00:59:22,916 --> 00:59:25,541
+- Sí.
+- Dígale que venga. Lo extrañamos.
+
+1095
+00:59:30,541 --> 00:59:31,791
+Yo también.
+
+1096
+00:59:33,083 --> 00:59:35,957
+- Papá dijo que a la vuelta manejo yo.
+- Felicidades.
+
+1097
+00:59:35,958 --> 00:59:37,290
+- ¿Mamá?
+- ¿Sí?
+
+1098
+00:59:37,291 --> 00:59:39,749
+- ¿Podemos volver a pie?
+- No seas mala.
+
+1099
+00:59:39,750 --> 00:59:42,250
+Y, si tienes suerte,
+jugaré fútbol contigo.
+
+1100
+00:59:43,291 --> 00:59:45,291
+- ¡Papá!
+- Hola, linda.
+
+1101
+00:59:47,500 --> 00:59:48,500
+- Hola.
+- Hola.
+
+1102
+00:59:49,458 --> 00:59:51,957
+- ¿Qué les sirvo?
+- Cuatro panqueques.
+
+1103
+00:59:51,958 --> 00:59:54,041
+Sí. Con crema batida, por favor.
+
+1104
+00:59:59,833 --> 01:00:02,250
+Los panqueques no hacen su magia, Mike.
+
+1105
+01:00:04,833 --> 01:00:06,291
+Porque faltas tú.
+
+1106
+01:00:09,500 --> 01:00:14,083
+Ojalá estuvieras aquí,
+con tu tonta sonrisa, para…
+
+1107
+01:00:15,750 --> 01:00:19,125
+para hacerme sentir
+que puedo lograr lo que desee.
+
+1108
+01:00:24,625 --> 01:00:26,291
+Feliz cumpleaños, mi amor.
+
+1109
+01:00:29,000 --> 01:00:30,375
+RECUERDO
+UN DÍA COMO HOY
+
+1110
+01:00:37,208 --> 01:00:39,750
+UN DÍA COMO HOY
+
+1111
+01:00:51,291 --> 01:00:52,458
+Gracias, Mike.
+
+1112
+01:00:59,500 --> 01:01:00,583
+Lo lograré.
+
+1113
+01:01:01,666 --> 01:01:03,874
+Llegaré a tiempo para el partido.
+
+1114
+01:01:03,875 --> 01:01:06,957
+No sé cómo,
+pero llegaré al partido de fútbol.
+
+1115
+01:01:06,958 --> 01:01:08,374
+Podemos con todo.
+
+1116
+01:01:08,375 --> 01:01:12,165
+Acabo de actualizar mi teléfono
+y no perdí ninguna foto.
+
+1117
+01:01:12,166 --> 01:01:13,540
+¡Puedo lograrlo!
+
+1118
+01:01:13,541 --> 01:01:17,207
+Convertí mi licencia de conducir
+en REAL ID en un intento.
+
+1119
+01:01:17,208 --> 01:01:19,000
+Increíble. Eso es genial.
+
+1120
+01:01:19,583 --> 01:01:22,290
+Declaré mis impuestos
+y solo mentí dos veces.
+
+1121
+01:01:22,291 --> 01:01:23,790
+Genial. ¿Quién más?
+
+1122
+01:01:23,791 --> 01:01:26,749
+Me di de baja
+de los correos de Pottery Barn.
+
+1123
+01:01:26,750 --> 01:01:30,083
+Mi contraseña se filtró
+y me tomé el tiempo de cambiarla.
+
+1124
+01:01:31,125 --> 01:01:34,958
+Me despidieron y bañé
+la computadora de mi jefe en vodka.
+
+1125
+01:01:36,875 --> 01:01:39,290
+Ese no es el ejemplo que buscamos…
+
+1126
+01:01:39,291 --> 01:01:42,500
+Robé la identidad de mi novia
+para pagar mis préstamos.
+
+1127
+01:01:44,750 --> 01:01:46,874
+Bueno. Gracias por compartir.
+
+1128
+01:01:46,875 --> 01:01:51,582
+Y, aunque es hora pico, llegaré
+al partido de mi hija en Randall's Island.
+
+1129
+01:01:51,583 --> 01:01:53,000
+¿Quién me lleva?
+
+1130
+01:01:56,291 --> 01:01:57,250
+No hay problema.
+
+1131
+01:01:58,083 --> 01:01:59,416
+Me las arreglaré.
+
+1132
+01:02:20,916 --> 01:02:22,957
+Es muy eficiente.
+
+1133
+01:02:22,958 --> 01:02:25,000
+Debería usarlo a diario.
+
+1134
+01:02:26,375 --> 01:02:31,374
+Sé que todos son hombres,
+pero deben pensar como una madre.
+
+1135
+01:02:31,375 --> 01:02:35,540
+Debemos revisar cada estudio
+de yoga, de pilates y de zumba.
+
+1136
+01:02:35,541 --> 01:02:39,915
+¿Vieron esos enormes vasos Stanley?
+Búsquenla donde los venden.
+
+1137
+01:02:39,916 --> 01:02:41,541
+¿Adónde se dirige?
+
+1138
+01:02:43,333 --> 01:02:45,750
+Debemos pensar como madres. ¡Me iluminé!
+
+1139
+01:02:46,333 --> 01:02:50,415
+Ayer, en mi clase de improvisación,
+interpreté a una madre.
+
+1140
+01:02:50,416 --> 01:02:54,624
+Decía: "El único cardio que hago
+es correr a comprar vino".
+
+1141
+01:02:54,625 --> 01:02:56,000
+- Contra la pared.
+- Sí.
+
+1142
+01:02:56,666 --> 01:03:00,083
+Las mamás no son espontáneas.
+Siguen un cronograma.
+
+1143
+01:03:01,083 --> 01:03:03,791
+Donde va una madre van más madres.
+
+1144
+01:03:04,708 --> 01:03:07,249
+Busquen a sus amigas en las redes.
+
+1145
+01:03:07,250 --> 01:03:08,625
+Creo que encontré algo.
+
+1146
+01:03:10,000 --> 01:03:11,833
+- ¿Puedo darme vuelta?
+- No.
+
+1147
+01:03:12,333 --> 01:03:13,750
+{\an8}SUPERMAMÁS FUTBOLERAS
+
+1148
+01:03:14,375 --> 01:03:16,457
+- Con razón se volvió loca.
+- Sí.
+
+1149
+01:03:16,458 --> 01:03:17,291
+Pásalas.
+
+1150
+01:03:18,500 --> 01:03:19,500
+Vuelve.
+
+1151
+01:03:20,000 --> 01:03:22,458
+TORNEO TRIBOROUGH
+
+1152
+01:03:23,458 --> 01:03:24,708
+La tenemos.
+
+1153
+01:03:25,208 --> 01:03:27,791
+- Pide apoyo aéreo.
+- ¿Un helicóptero?
+
+1154
+01:03:36,291 --> 01:03:38,915
+- ¿Podemos pasar por un baño?
+- ¡No!
+
+1155
+01:03:38,916 --> 01:03:40,415
+Es que…
+
+1156
+01:03:40,416 --> 01:03:43,040
+¿Tienes una botella?
+Debe ser de boca ancha.
+
+1157
+01:03:43,041 --> 01:03:46,041
+- ¿Es en serio?
+- No, me basta con una lata pequeña.
+
+1158
+01:03:53,375 --> 01:03:57,166
+{\an8}LOS BAKER TE DESEAN FELICES FIESTAS
+
+1159
+01:03:58,041 --> 01:03:59,541
+Es una adulta.
+
+1160
+01:04:00,375 --> 01:04:02,125
+Puede cuidarse sola.
+
+1161
+01:04:03,083 --> 01:04:06,707
+{\an8}<i>…dividió la ciudad,
+pero ahora que intensifican la búsqueda,</i>
+
+1162
+01:04:06,708 --> 01:04:10,165
+{\an8}<i>¿será que lograrán acorralar a Joy Baker?</i>
+
+1163
+01:04:10,166 --> 01:04:12,665
+<i>Vamos con el móvil en vivo.</i>
+
+1164
+01:04:12,666 --> 01:04:16,040
+<i>El video desde dentro del banco
+es extraordinario.</i>
+
+1165
+01:04:16,041 --> 01:04:17,500
+<i>Muestra a la acusada…</i>
+
+1166
+01:04:18,083 --> 01:04:19,624
+{\an8}<i>Después de la pausa,</i>
+
+1167
+01:04:19,625 --> 01:04:23,707
+{\an8}<i>hablaremos de todo aquello
+que es como un rayo de sol en la adultez.</i>
+
+1168
+01:04:23,708 --> 01:04:26,790
+<i>También compartiremos
+el pronóstico del tiempo.</i>
+
+1169
+01:04:26,791 --> 01:04:27,958
+Está bien, Mike.
+
+1170
+01:04:41,416 --> 01:04:42,541
+Por Dios…
+
+1171
+01:04:47,958 --> 01:04:49,125
+Por Dios…
+
+1172
+01:04:52,500 --> 01:04:54,957
+Por Dios…
+
+1173
+01:04:54,958 --> 01:04:56,375
+¡Por Dios!
+
+1174
+01:05:01,375 --> 01:05:02,625
+¿Se encuentra bien?
+
+1175
+01:05:03,958 --> 01:05:05,582
+Estoy mal de los riñones.
+
+1176
+01:05:05,583 --> 01:05:08,540
+- Mis pastillas están adentro.
+- Iré por ayuda.
+
+1177
+01:05:08,541 --> 01:05:10,666
+- No se mueva.
+- Gracias.
+
+1178
+01:05:14,333 --> 01:05:15,833
+Error de novato.
+
+1179
+01:05:38,166 --> 01:05:40,791
+Carajo, es el segundo autobús que pierdo.
+
+1180
+01:05:52,875 --> 01:05:54,707
+Oye, ¿viste a Bella?
+
+1181
+01:05:54,708 --> 01:05:57,291
+Sí. Se encerró en el baño hace una hora.
+
+1182
+01:05:57,875 --> 01:06:00,958
+Pensé en decírselo a la profe,
+pero no soy un soplón.
+
+1183
+01:06:02,000 --> 01:06:03,208
+Eres todo un héroe.
+
+1184
+01:06:24,666 --> 01:06:25,750
+¿Bella?
+
+1185
+01:06:27,000 --> 01:06:28,000
+¿Casey?
+
+1186
+01:06:28,833 --> 01:06:29,874
+Sí. ¿Estás bien?
+
+1187
+01:06:29,875 --> 01:06:33,291
+No, no estoy bien. Mi mamá se volvió loca.
+
+1188
+01:06:34,250 --> 01:06:37,165
+Hay mucha gente que la apoya.
+
+1189
+01:06:37,166 --> 01:06:40,499
+Creen que dice lo que todos sienten.
+
+1190
+01:06:40,500 --> 01:06:42,000
+Sí, bueno…
+
+1191
+01:06:42,833 --> 01:06:45,040
+Le importa poco lo que yo siento.
+
+1192
+01:06:45,041 --> 01:06:46,791
+Vamos, no seas injusta.
+
+1193
+01:06:47,916 --> 01:06:50,041
+Tu mamá se preocupa mucho por ti.
+
+1194
+01:06:50,583 --> 01:06:51,624
+¿En serio?
+
+1195
+01:06:51,625 --> 01:06:55,125
+Hoy era el cumpleaños de mi papá
+y no dijo nada al respecto.
+
+1196
+01:06:55,708 --> 01:06:57,624
+Como si ya lo hubiera olvidado.
+
+1197
+01:06:57,625 --> 01:06:59,708
+Vaya, era el cumpleaños de tu papá…
+
+1198
+01:07:04,333 --> 01:07:09,124
+- ¿No será por eso que se volvió loca?
+- No sé. Siempre finge que todo está bien.
+
+1199
+01:07:09,125 --> 01:07:12,207
+- Se volvió loca hace mucho.
+- Hace lo que puede.
+
+1200
+01:07:12,208 --> 01:07:13,582
+¿De qué lado estás?
+
+1201
+01:07:13,583 --> 01:07:14,750
+Del tuyo, pero…
+
+1202
+01:07:16,500 --> 01:07:18,500
+también del de tu mamá.
+
+1203
+01:07:19,958 --> 01:07:22,208
+Mira, te diré lo que pienso, ¿sí?
+
+1204
+01:07:24,041 --> 01:07:25,415
+Eres sexy.
+
+1205
+01:07:25,416 --> 01:07:28,374
+O sea, eres muy sexy.
+
+1206
+01:07:28,375 --> 01:07:31,832
+Y sé que tuviste un año muy difícil,
+
+1207
+01:07:31,833 --> 01:07:34,541
+pero tu mamá también, así que…
+
+1208
+01:07:35,958 --> 01:07:39,790
+No dejes de ser sexy,
+pero ¿por qué no le das un respiro?
+
+1209
+01:07:39,791 --> 01:07:43,624
+Quiere demostrarles a ti y a Katie
+que puede cuidarlas,
+
+1210
+01:07:43,625 --> 01:07:46,207
+que comerán suficientes frutas y verduras.
+
+1211
+01:07:46,208 --> 01:07:47,957
+Oye, ¿de qué hablas?
+
+1212
+01:07:47,958 --> 01:07:51,207
+No estoy seguro de lo último,
+pero venía bien.
+
+1213
+01:07:51,208 --> 01:07:52,333
+Me dio esta…
+
+1214
+01:07:52,875 --> 01:07:55,999
+- Es que la atropellé con mi auto.
+- ¿Qué? ¿A mamá?
+
+1215
+01:07:56,000 --> 01:07:57,707
+No te enfoques en eso.
+
+1216
+01:07:57,708 --> 01:08:00,000
+Lo importante es que me pidió que…
+
+1217
+01:08:00,583 --> 01:08:01,583
+Bueno…
+
+1218
+01:08:02,125 --> 01:08:03,208
+O sea…
+
+1219
+01:08:06,083 --> 01:08:08,875
+Me pidió que te diera esto.
+
+1220
+01:08:13,916 --> 01:08:15,291
+Tú misma lo dijiste.
+
+1221
+01:08:16,333 --> 01:08:20,166
+Tu mamá necesita ayuda.
+¿Y, en el momento clave, tú te encierras?
+
+1222
+01:08:34,750 --> 01:08:36,041
+Casey, espera.
+
+1223
+01:08:38,791 --> 01:08:41,625
+Mi papá siempre me daba
+una zanahoria en su cumpleaños
+
+1224
+01:08:42,625 --> 01:08:46,208
+para que hiciera un gesto de Bugs Bunny
+que hacía de niña.
+
+1225
+01:08:52,000 --> 01:08:52,916
+Qué dulce.
+
+1226
+01:08:53,583 --> 01:08:55,958
+No, era una tontería, pero…
+
+1227
+01:08:57,541 --> 01:08:58,791
+él se ponía feliz.
+
+1228
+01:09:00,291 --> 01:09:01,916
+Cielos, la familia…
+
+1229
+01:09:02,583 --> 01:09:04,166
+Te atrapan con amor.
+
+1230
+01:09:05,041 --> 01:09:07,915
+La policía persigue a esa mamá
+con helicópteros.
+
+1231
+01:09:07,916 --> 01:09:10,291
+- Imagina a tu mamá presa.
+- Cállate.
+
+1232
+01:09:12,333 --> 01:09:13,666
+¿Me llevarías?
+
+1233
+01:09:14,583 --> 01:09:16,375
+Esa mujer necesita ayuda.
+
+1234
+01:09:17,625 --> 01:09:20,000
+- Sí, hagámoslo.
+- Bueno.
+
+1235
+01:09:20,666 --> 01:09:23,416
+¿Qué te pusiste?
+¿Te disfrazaste de profesor?
+
+1236
+01:09:30,000 --> 01:09:31,124
+Huele a vómito.
+
+1237
+01:09:31,125 --> 01:09:32,749
+¿Por qué vino la policía?
+
+1238
+01:09:32,750 --> 01:09:34,416
+Porque soy el joven secuaz.
+
+1239
+01:09:35,375 --> 01:09:36,624
+¿Qué?
+
+1240
+01:09:36,625 --> 01:09:38,333
+FUERA DE SERVICIO
+
+1241
+01:09:42,000 --> 01:09:44,791
+- ¿Abuelo?
+- Vamos por tu mamá. Súbete.
+
+1242
+01:09:45,375 --> 01:09:46,416
+Vamos.
+
+1243
+01:09:49,291 --> 01:09:51,958
+- ¿Sabe manejar esto?
+- Con los ojos cerrados.
+
+1244
+01:09:53,458 --> 01:09:55,000
+Por favor, no los cierres.
+
+1245
+01:09:58,541 --> 01:10:00,083
+Bien, niñas, 15 minutos.
+
+1246
+01:10:00,875 --> 01:10:02,249
+¿Y Katie?
+
+1247
+01:10:02,250 --> 01:10:06,249
+- No te puedo dejar jugar sin inhalador.
+- Lo traerá mi mamá.
+
+1248
+01:10:06,250 --> 01:10:07,416
+Eso espero.
+
+1249
+01:10:08,000 --> 01:10:09,541
+Muy bien. No se enfríen.
+
+1250
+01:10:25,625 --> 01:10:27,125
+¡Caracoles!
+
+1251
+01:10:35,833 --> 01:10:37,415
+¡No!
+
+1252
+01:10:37,416 --> 01:10:39,625
+¡Espera!
+
+1253
+01:10:41,791 --> 01:10:44,541
+No puedo subirme a la autopista.
+¡Qué diablos!
+
+1254
+01:10:45,416 --> 01:10:47,000
+¡Por Dios, no!
+
+1255
+01:10:47,833 --> 01:10:49,416
+Sí, tú sigue. Vamos…
+
+1256
+01:10:54,083 --> 01:10:58,165
+La sospechosa va al oeste
+por la Van Wyck en un scooter.
+
+1257
+01:10:58,166 --> 01:10:59,707
+Eso es ilegal, ¿no?
+
+1258
+01:10:59,708 --> 01:11:02,374
+Dime que al menos fuiste a la academia.
+
+1259
+01:11:02,375 --> 01:11:04,415
+Oye, en la casa en donde me crie,
+
+1260
+01:11:04,416 --> 01:11:07,165
+todos los días
+eran como estar en la academia.
+
+1261
+01:11:07,166 --> 01:11:10,041
+Pero, técnicamente, no.
+Papá firmó unos papeles.
+
+1262
+01:11:11,583 --> 01:11:14,375
+Aguanta hasta la próxima salida.
+¡Dios mío!
+
+1263
+01:11:16,833 --> 01:11:18,250
+¡Dios mío!
+
+1264
+01:11:20,833 --> 01:11:22,125
+¡No!
+
+1265
+01:11:26,375 --> 01:11:28,166
+¡No! ¡Estoy atrapada!
+
+1266
+01:11:29,875 --> 01:11:32,500
+¡Tranquila! ¡Todo está bien!
+
+1267
+01:11:52,625 --> 01:11:54,708
+¡No uses el celular al volante!
+
+1268
+01:12:01,083 --> 01:12:02,291
+Así está mejor.
+
+1269
+01:12:13,583 --> 01:12:15,290
+Mantengan distancia.
+
+1270
+01:12:15,291 --> 01:12:19,083
+La sospechosa está armada.
+Repito, la sospechosa está armada.
+
+1271
+01:12:24,166 --> 01:12:25,708
+PERSECUCIÓN EN VIVO
+
+1272
+01:12:26,541 --> 01:12:28,165
+¿Se les escapa un scooter?
+
+1273
+01:12:28,166 --> 01:12:30,499
+Todos hablan de lo mismo en internet.
+
+1274
+01:12:30,500 --> 01:12:33,540
+¿Están viendo esta persecución
+de bajas emisiones?
+
+1275
+01:12:33,541 --> 01:12:36,707
+Acelera ese scooter, nena. Tú puedes.
+
+1276
+01:12:36,708 --> 01:12:38,915
+Atrápenla, muchachos.
+
+1277
+01:12:38,916 --> 01:12:40,207
+¿Dónde está?
+
+1278
+01:12:40,208 --> 01:12:43,999
+- Bajó de la autopista.
+- Creo que mi mamá es una chica ruda.
+
+1279
+01:12:44,000 --> 01:12:45,375
+Disculpen…
+
+1280
+01:12:48,375 --> 01:12:50,499
+¿Pararemos en Union Street?
+
+1281
+01:12:50,500 --> 01:12:55,291
+- ¿Estuvo aquí todo el tiempo?
+- Vino con el autobús. No molesta a nadie.
+
+1282
+01:13:05,125 --> 01:13:06,040
+¿Qué?
+
+1283
+01:13:06,041 --> 01:13:07,457
+POCA BATERÍA
+
+1284
+01:13:07,458 --> 01:13:10,375
+¿Qué? ¡No!
+
+1285
+01:13:27,500 --> 01:13:28,500
+Está bien.
+
+1286
+01:13:32,291 --> 01:13:33,624
+Nos acercamos.
+
+1287
+01:13:33,625 --> 01:13:36,624
+- ¡No! Se detuvo.
+- ¿Cómo que se detuvo?
+
+1288
+01:13:36,625 --> 01:13:38,125
+Quizá le dispararon.
+
+1289
+01:13:38,708 --> 01:13:39,916
+No le dispararon.
+
+1290
+01:13:40,500 --> 01:13:42,000
+Bueno, quizá no.
+
+1291
+01:13:44,458 --> 01:13:47,291
+Quédate detrás de mí.
+Mantengan sus posiciones.
+
+1292
+01:13:48,833 --> 01:13:51,625
+Joy, soy la detective Jackson,
+policía de Nueva York.
+
+1293
+01:13:52,208 --> 01:13:55,165
+¡Oye, cuidadito! Manos donde pueda verlas.
+
+1294
+01:13:55,166 --> 01:13:56,749
+Mucho gusto, detective.
+
+1295
+01:13:56,750 --> 01:13:58,083
+¿Tiene un buen día?
+
+1296
+01:13:59,291 --> 01:14:00,250
+Podría mejorar.
+
+1297
+01:14:01,083 --> 01:14:04,707
+Bueno, si en parte es por mi culpa,
+lo siento mucho.
+
+1298
+01:14:04,708 --> 01:14:06,874
+En parte no. Es tu culpa.
+
+1299
+01:14:06,875 --> 01:14:09,625
+Levanta las manos y acércate despacio.
+
+1300
+01:14:10,416 --> 01:14:12,207
+¿Tiene hijos, detective?
+
+1301
+01:14:12,208 --> 01:14:13,290
+No.
+
+1302
+01:14:13,291 --> 01:14:15,624
+Pero tiene muchísimo sexo.
+
+1303
+01:14:15,625 --> 01:14:16,583
+Eso es cierto.
+
+1304
+01:14:17,166 --> 01:14:21,875
+Entonces, quizá haya un ser querido
+por el que usted haría lo que fuera.
+
+1305
+01:14:23,291 --> 01:14:26,166
+- Veo que sí.
+- Esto no se trata de mí.
+
+1306
+01:14:27,625 --> 01:14:30,625
+Le prometí a mi hija
+que la vería jugar al fútbol.
+
+1307
+01:14:32,833 --> 01:14:35,708
+Su papá iba a todos sus partidos y…
+
+1308
+01:14:36,791 --> 01:14:38,333
+falleció el año pasado.
+
+1309
+01:14:39,500 --> 01:14:40,541
+Tuvo un infarto.
+
+1310
+01:14:41,083 --> 01:14:43,291
+Se despidió antes de irse a trabajar…
+
+1311
+01:14:44,750 --> 01:14:46,249
+y no lo volví a ver.
+
+1312
+01:14:46,250 --> 01:14:47,875
+¿Por eso haces todo esto?
+
+1313
+01:14:48,500 --> 01:14:51,083
+No, quiero demostrarles a mis hijas…
+
+1314
+01:14:52,583 --> 01:14:54,416
+que habrá días terribles,
+
+1315
+01:14:55,916 --> 01:14:59,916
+días horribles e insoportables sin él,
+
+1316
+01:15:00,750 --> 01:15:03,207
+pero que aún podemos ser una familia
+
+1317
+01:15:03,208 --> 01:15:06,624
+que ve partidos de fútbol
+y celebra cumpleaños,
+
+1318
+01:15:06,625 --> 01:15:08,250
+que lo superaremos
+
+1319
+01:15:09,250 --> 01:15:11,500
+y volveremos a tener días buenos.
+
+1320
+01:15:14,083 --> 01:15:15,290
+Me parece bien.
+
+1321
+01:15:15,291 --> 01:15:17,041
+Así que si tan solo pudiera…
+
+1322
+01:15:17,833 --> 01:15:20,750
+hacerme el gran favor de quizá…
+
+1323
+01:15:22,125 --> 01:15:24,415
+pasar por al lado del campo de fútbol
+
+1324
+01:15:24,416 --> 01:15:27,250
+para que pueda ver un poco del partido,
+
+1325
+01:15:28,250 --> 01:15:30,000
+para que sepa que fui…
+
+1326
+01:15:31,041 --> 01:15:32,249
+Claro que se puede.
+
+1327
+01:15:32,250 --> 01:15:36,040
+- No funciona así, Joy.
+- Imposible. Tengo las manos atadas.
+
+1328
+01:15:36,041 --> 01:15:37,499
+Ahora debes entregarte.
+
+1329
+01:15:37,500 --> 01:15:39,124
+Si se lo suplicas al juez,
+
+1330
+01:15:39,125 --> 01:15:43,291
+tienes una diminuta posibilidad
+de recuperar tu vida.
+
+1331
+01:15:48,958 --> 01:15:50,708
+Disculpe, detective.
+
+1332
+01:15:52,875 --> 01:15:54,791
+Hice una promesa de meñique.
+
+1333
+01:15:57,000 --> 01:15:59,000
+¡Joy! ¡No!
+
+1334
+01:15:59,583 --> 01:16:01,041
+¡No!
+
+1335
+01:16:06,375 --> 01:16:08,541
+Dolió más de lo que creí.
+
+1336
+01:16:09,041 --> 01:16:09,999
+Caramba.
+
+1337
+01:16:10,000 --> 01:16:11,833
+- ¡Joy, no te muevas!
+- ¡Oye!
+
+1338
+01:16:12,416 --> 01:16:13,874
+Deja de retorcerte.
+
+1339
+01:16:13,875 --> 01:16:15,083
+¡Relájate!
+
+1340
+01:16:16,083 --> 01:16:18,790
+- ¡Quedas arrestada! ¡Alto ahí!
+- ¡No!
+
+1341
+01:16:18,791 --> 01:16:19,833
+¡Va a saltar!
+
+1342
+01:16:20,750 --> 01:16:22,041
+¡No lo hagas!
+
+1343
+01:16:22,791 --> 01:16:23,957
+Dios mío…
+
+1344
+01:16:23,958 --> 01:16:26,041
+- ¡Alto!
+- No saltes en la ensalada.
+
+1345
+01:16:28,041 --> 01:16:28,957
+¿Mamá?
+
+1346
+01:16:28,958 --> 01:16:30,000
+Dios mío.
+
+1347
+01:16:38,208 --> 01:16:40,082
+Estoy bien.
+
+1348
+01:16:40,083 --> 01:16:42,250
+- ¡Eso, reina!
+- ¡Deja de decir eso!
+
+1349
+01:16:45,125 --> 01:16:47,249
+¡Mamá!
+
+1350
+01:16:47,250 --> 01:16:48,665
+- ¿Bella?
+- ¡Sí!
+
+1351
+01:16:48,666 --> 01:16:50,374
+¡Pensé que había muerto!
+
+1352
+01:16:50,375 --> 01:16:52,332
+- ¡Hola!
+- ¡Sube al autobús!
+
+1353
+01:16:52,333 --> 01:16:53,875
+Bueno, espérenme.
+
+1354
+01:16:59,125 --> 01:17:00,625
+Hola, cariño. Bueno.
+
+1355
+01:17:03,333 --> 01:17:05,457
+Miren quién se subió a un autobús.
+
+1356
+01:17:05,458 --> 01:17:07,333
+Ya me arrepentí. Súbete.
+
+1357
+01:17:09,291 --> 01:17:10,415
+Dios mío…
+
+1358
+01:17:10,416 --> 01:17:12,416
+- Creí que lo habías olvidado.
+- Jamás.
+
+1359
+01:17:20,333 --> 01:17:21,625
+¿Adónde fue?
+
+1360
+01:17:22,208 --> 01:17:24,832
+Bueno, chicos. Ganó esta mano.
+
+1361
+01:17:24,833 --> 01:17:27,458
+- Volveremos a intentarlo mañana…
+- ¡Cállate!
+
+1362
+01:17:35,833 --> 01:17:38,333
+¿Por qué un autobús B32 va al oeste?
+
+1363
+01:17:39,541 --> 01:17:42,666
+¿Me preguntas a mí?
+¿Qué es un autobús B32?
+
+1364
+01:17:47,083 --> 01:17:51,665
+Habla la detective Jackson.
+Solicito captura de un B32 rumbo al oeste.
+
+1365
+01:17:51,666 --> 01:17:53,375
+La fugitiva va a bordo.
+
+1366
+01:17:55,916 --> 01:17:58,375
+Este día no terminará bien para ella.
+
+1367
+01:18:00,416 --> 01:18:02,624
+- ¿Nos quitamos la chaqueta?
+- ¡Sube!
+
+1368
+01:18:02,625 --> 01:18:03,625
+Sí.
+
+1369
+01:18:12,416 --> 01:18:14,124
+Muy bien. ¡Cinco minutos!
+
+1370
+01:18:14,125 --> 01:18:16,374
+- ¡Esperen! Bloqueador.
+- Bloqueador.
+
+1371
+01:18:16,375 --> 01:18:18,040
+Esperen.
+
+1372
+01:18:18,041 --> 01:18:20,290
+- Pónganse de 30 y 50.
+- Bueno…
+
+1373
+01:18:20,291 --> 01:18:22,457
+Está bien. Diez minutos.
+
+1374
+01:18:22,458 --> 01:18:25,750
+Genial. Mamá no quiere
+que te salgan arrugas, ¿sí?
+
+1375
+01:18:30,708 --> 01:18:33,124
+- ¿Quién es ella?
+- Vino con el autobús.
+
+1376
+01:18:33,125 --> 01:18:34,750
+Es el mejor día de mi vida.
+
+1377
+01:18:35,291 --> 01:18:39,040
+- Te dije que volvieras a clases.
+- Porque usted lo resolvería.
+
+1378
+01:18:39,041 --> 01:18:40,083
+Estoy en eso.
+
+1379
+01:18:45,125 --> 01:18:47,499
+¡Es la policía! ¡Apresúrense!
+
+1380
+01:18:47,500 --> 01:18:48,833
+¡Acelera, abuelo!
+
+1381
+01:18:57,166 --> 01:18:59,000
+¡Vienen con todo! ¡Sujétense!
+
+1382
+01:19:05,250 --> 01:19:06,416
+¿Eso es todo?
+
+1383
+01:19:11,125 --> 01:19:12,416
+¡Cielos!
+
+1384
+01:19:14,333 --> 01:19:15,333
+¡Sujétense!
+
+1385
+01:19:25,000 --> 01:19:26,583
+A los polis les gustan las donas.
+
+1386
+01:19:40,458 --> 01:19:42,374
+- ¡A la derecha!
+- Es para allá.
+
+1387
+01:19:42,375 --> 01:19:43,582
+Hazme caso.
+
+1388
+01:19:43,583 --> 01:19:46,333
+Pase lo que pase,
+gracias por haber venido.
+
+1389
+01:19:48,166 --> 01:19:49,666
+Yo también lo extraño.
+
+1390
+01:20:00,000 --> 01:20:02,374
+Por nuestra calle. Crucen los dedos.
+
+1391
+01:20:02,375 --> 01:20:03,790
+¿Para qué?
+
+1392
+01:20:03,791 --> 01:20:06,125
+{\an8}VE DESPACIO
+
+1393
+01:20:11,083 --> 01:20:12,207
+No frenes.
+
+1394
+01:20:12,208 --> 01:20:13,457
+¡Mamá, no!
+
+1395
+01:20:13,458 --> 01:20:14,333
+Entendido.
+
+1396
+01:20:15,583 --> 01:20:17,040
+¡Ajústense los cinturones!
+
+1397
+01:20:17,041 --> 01:20:19,041
+- ¿Qué?
+- ¡No hay cinturones!
+
+1398
+01:20:47,208 --> 01:20:48,166
+¡Sí!
+
+1399
+01:20:48,833 --> 01:20:51,958
+¡Por eso necesitamos
+una señal de pare, carajo!
+
+1400
+01:20:56,208 --> 01:20:57,041
+¿Joy?
+
+1401
+01:21:01,208 --> 01:21:02,041
+Cielos…
+
+1402
+01:21:04,500 --> 01:21:05,415
+¡Oigan!
+
+1403
+01:21:05,416 --> 01:21:06,832
+¿Qué diablos pasó?
+
+1404
+01:21:06,833 --> 01:21:08,749
+- ¿Qué diablos pasó?
+- Basta.
+
+1405
+01:21:08,750 --> 01:21:11,207
+No fue nuestra culpa. ¡Salió de la nada!
+
+1406
+01:21:11,208 --> 01:21:13,457
+¿Ninguno de los nueve sabe manejar?
+
+1407
+01:21:13,458 --> 01:21:14,540
+¿Ninguno?
+
+1408
+01:21:14,541 --> 01:21:16,624
+Guarda el arma.
+
+1409
+01:21:16,625 --> 01:21:17,582
+¡Guárdala!
+
+1410
+01:21:17,583 --> 01:21:19,415
+No iba a dispararle a nadie.
+
+1411
+01:21:19,416 --> 01:21:21,208
+Disculpen, ¿podrían ayudarme?
+
+1412
+01:21:22,541 --> 01:21:24,832
+Madewell, sube al auto. Retrocedan.
+
+1413
+01:21:24,833 --> 01:21:25,749
+Retrocedan.
+
+1414
+01:21:25,750 --> 01:21:28,916
+- Ya deja de repetir mis palabras.
+- Perdón.
+
+1415
+01:21:40,416 --> 01:21:41,708
+Vamos, mamá.
+
+1416
+01:22:08,208 --> 01:22:10,791
+- Llámame.
+- Soy un furor entre las mayores.
+
+1417
+01:22:15,666 --> 01:22:18,415
+- ¿Cuántos partidos hay?
+- Hay mil niños.
+
+1418
+01:22:18,416 --> 01:22:20,749
+Lleva camiseta blanca y shorts azules.
+
+1419
+01:22:20,750 --> 01:22:23,124
+Como la mitad de los niños.
+
+1420
+01:22:23,125 --> 01:22:26,415
+Mejor dividámonos.
+Ustedes vayan por allá. Tú por allá.
+
+1421
+01:22:26,416 --> 01:22:28,000
+Yo iré por aquí.
+
+1422
+01:22:28,750 --> 01:22:31,999
+¡Cariño! ¿Alguien sabe
+dónde están las Peacocks?
+
+1423
+01:22:32,000 --> 01:22:34,999
+- Descríbemela.
+- Baja, de pelo largo.
+
+1424
+01:22:35,000 --> 01:22:36,583
+Es pésima jugando fútbol.
+
+1425
+01:22:37,375 --> 01:22:39,707
+No son pantalones para hombres.
+
+1426
+01:22:39,708 --> 01:22:41,915
+Vamos, júntense. Sonrían.
+
+1427
+01:22:41,916 --> 01:22:44,040
+Júntense. Mírenme.
+
+1428
+01:22:44,041 --> 01:22:45,290
+Miren aquí.
+
+1429
+01:22:45,291 --> 01:22:47,540
+- ¿Les tomo una foto?
+- Gracias.
+
+1430
+01:22:47,541 --> 01:22:49,540
+Ve. Digan: "No asalté el banco".
+
+1431
+01:22:49,541 --> 01:22:50,957
+No asalté…
+
+1432
+01:22:50,958 --> 01:22:53,040
+Perdón, estaba en video. Déjenme…
+
+1433
+01:22:53,041 --> 01:22:55,791
+Listo. Si alguien pregunta,
+¡nunca me vieron!
+
+1434
+01:22:56,708 --> 01:22:57,916
+¡Katie!
+
+1435
+01:23:00,916 --> 01:23:02,040
+¡Katie!
+
+1436
+01:23:02,041 --> 01:23:03,250
+¡Te encontré!
+
+1437
+01:23:03,916 --> 01:23:05,124
+No eres Katie.
+
+1438
+01:23:05,125 --> 01:23:07,166
+- ¡Un extraño me tocó!
+- ¿Qué?
+
+1439
+01:23:08,333 --> 01:23:09,457
+¡Mamá!
+
+1440
+01:23:09,458 --> 01:23:12,083
+¡Imposible anotar goles
+con tan débil patada!
+
+1441
+01:23:13,416 --> 01:23:16,624
+¿Alguien sabe en qué campo
+juegan las Peacocks?
+
+1442
+01:23:16,625 --> 01:23:18,500
+Perdón. Disculpa.
+
+1443
+01:23:19,750 --> 01:23:20,958
+¡Detrás de la línea!
+
+1444
+01:23:21,541 --> 01:23:24,582
+- ¡Perdón! Busco a las Peacocks.
+- ¿Las de la diarrea?
+
+1445
+01:23:24,583 --> 01:23:27,040
+- ¡Por allá! ¡Campo siete!
+- ¡Genial!
+
+1446
+01:23:27,041 --> 01:23:28,999
+- ¡Sin cruzar la línea!
+- Sí…
+
+1447
+01:23:29,000 --> 01:23:30,208
+¡Oye!
+
+1448
+01:23:32,375 --> 01:23:33,750
+Estas madres…
+
+1449
+01:23:35,875 --> 01:23:36,958
+¡Katie!
+
+1450
+01:23:46,291 --> 01:23:47,208
+¡Katie!
+
+1451
+01:23:48,500 --> 01:23:49,707
+¡Mamá!
+
+1452
+01:23:49,708 --> 01:23:50,583
+¡Katie!
+
+1453
+01:23:51,291 --> 01:23:52,708
+Llegué, cariño.
+
+1454
+01:23:54,875 --> 01:23:56,833
+- Llegaste.
+- Sí. Estoy aquí.
+
+1455
+01:23:57,583 --> 01:23:59,832
+- ¿Tienes mi inhalador?
+- Sí, aquí.
+
+1456
+01:23:59,833 --> 01:24:02,041
+¡Entrenador! Puede jugar.
+
+1457
+01:24:02,541 --> 01:24:03,875
+¡Katie!
+
+1458
+01:24:04,833 --> 01:24:07,916
+- ¿Qué pasa?
+- Tranquila. Todo está bien.
+
+1459
+01:24:08,666 --> 01:24:09,541
+No, cariño.
+
+1460
+01:24:10,666 --> 01:24:12,041
+No está todo bien.
+
+1461
+01:24:14,041 --> 01:24:15,250
+No estamos bien.
+
+1462
+01:24:19,791 --> 01:24:21,208
+Pero lo estaremos.
+
+1463
+01:24:21,708 --> 01:24:22,958
+¿Sí? Lo prometo.
+
+1464
+01:24:24,750 --> 01:24:26,000
+Vengan aquí.
+
+1465
+01:24:26,541 --> 01:24:28,583
+Las quiero muchísimo.
+
+1466
+01:24:36,291 --> 01:24:38,290
+Tu papá estaría orgulloso de ti.
+
+1467
+01:24:38,291 --> 01:24:39,750
+Y de ti también.
+
+1468
+01:24:40,333 --> 01:24:41,583
+Gracias, cariño.
+
+1469
+01:24:43,083 --> 01:24:44,832
+- ¡Ve!
+- ¡Vamos, Katie!
+
+1470
+01:24:44,833 --> 01:24:46,208
+- Te quiero.
+- ¡Yo a ti!
+
+1471
+01:24:49,750 --> 01:24:51,333
+Te quiero, mi amor.
+
+1472
+01:24:52,250 --> 01:24:53,333
+Hagámoslo.
+
+1473
+01:24:54,333 --> 01:24:55,458
+Vamos.
+
+1474
+01:25:02,333 --> 01:25:06,583
+¡Tú puedes, Katie! ¡Vamos, Peacocks!
+
+1475
+01:25:07,416 --> 01:25:09,999
+- Cielos, mira quién llegó.
+- ¿Qué se puso?
+
+1476
+01:25:10,000 --> 01:25:11,791
+¡Joy! ¡Hola!
+
+1477
+01:25:12,541 --> 01:25:14,290
+¿Y bien?
+
+1478
+01:25:14,291 --> 01:25:16,000
+¿Trajiste los bocadillos?
+
+1479
+01:25:17,416 --> 01:25:18,708
+Los bocadillos.
+
+1480
+01:25:21,375 --> 01:25:25,790
+¿Sabes qué, Sandy?
+Fue un día tan loco que olvidé…
+
+1481
+01:25:25,791 --> 01:25:28,291
+¡Olvidaste los bocadillos en el autobús!
+
+1482
+01:25:30,666 --> 01:25:31,750
+Toma.
+
+1483
+01:25:32,583 --> 01:25:34,540
+No puedo darles esto.
+
+1484
+01:25:34,541 --> 01:25:36,375
+Se los van a devorar.
+
+1485
+01:25:40,916 --> 01:25:43,374
+De hecho, aquí están los bocadillos.
+
+1486
+01:25:43,375 --> 01:25:44,916
+¡Viva!
+
+1487
+01:25:47,166 --> 01:25:48,333
+¡Dulces!
+
+1488
+01:25:49,708 --> 01:25:51,875
+- ¡No!
+- ¡No!
+
+1489
+01:25:56,583 --> 01:25:57,624
+Por favor…
+
+1490
+01:25:57,625 --> 01:26:00,749
+- Katie, tu mamá es genial.
+- Lo sé.
+
+1491
+01:26:00,750 --> 01:26:03,416
+- ¿Qué hacen? ¡Escúpanlos!
+- ¿Ves? Bestias.
+
+1492
+01:26:04,000 --> 01:26:05,999
+No son palomas en el parque.
+
+1493
+01:26:06,000 --> 01:26:07,290
+- ¡Aquí!
+- ¡Aquí!
+
+1494
+01:26:07,291 --> 01:26:10,208
+Son baratos
+porque llevan colorantes prohibidos.
+
+1495
+01:26:10,791 --> 01:26:12,082
+- ¿Qué?
+- ¿Una selfi?
+
+1496
+01:26:12,083 --> 01:26:14,290
+¡Miren! Qué bien que salí.
+
+1497
+01:26:14,291 --> 01:26:16,582
+- Por favor, no.
+- La publicaré.
+
+1498
+01:26:16,583 --> 01:26:18,999
+¿Qué? ¿Tengo 60 000 seguidores nuevos?
+
+1499
+01:26:19,000 --> 01:26:22,666
+- ¿Qué?
+- No olviden darle "me gusta", ¿sí?
+
+1500
+01:26:24,041 --> 01:26:25,958
+- Por Dios.
+- ¿Qué?
+
+1501
+01:26:32,458 --> 01:26:33,916
+¡Eso, Katie!
+
+1502
+01:26:40,500 --> 01:26:41,750
+Jasper.
+
+1503
+01:26:46,250 --> 01:26:49,041
+Haría lo que fuera por Jasper.
+
+1504
+01:26:50,750 --> 01:26:52,583
+Era el mejor amigo del mundo.
+
+1505
+01:26:53,916 --> 01:26:56,458
+El único con el que quería acurrucarme.
+
+1506
+01:26:57,333 --> 01:26:58,958
+Falleció hace seis meses.
+
+1507
+01:26:59,958 --> 01:27:01,208
+Lo siento mucho.
+
+1508
+01:27:01,875 --> 01:27:03,041
+Estaba viejo.
+
+1509
+01:27:03,625 --> 01:27:04,666
+Tenía 17 años.
+
+1510
+01:27:06,208 --> 01:27:07,916
+Le fallaban las caderas.
+
+1511
+01:27:08,416 --> 01:27:10,500
+Persiguió demasiadas ardillas.
+
+1512
+01:27:11,083 --> 01:27:12,333
+Jasper era un perro.
+
+1513
+01:27:13,500 --> 01:27:17,583
+En su honor,
+te dejaré disfrutar de tu ardilla.
+
+1514
+01:27:18,708 --> 01:27:20,250
+Antes de arrestarte.
+
+1515
+01:27:23,083 --> 01:27:24,250
+Gracias.
+
+1516
+01:27:25,333 --> 01:27:26,875
+Ojalá haya valido la pena.
+
+1517
+01:27:28,083 --> 01:27:29,208
+Por supuesto.
+
+1518
+01:27:34,666 --> 01:27:36,290
+¿Cuál es tu hija?
+
+1519
+01:27:36,291 --> 01:27:38,166
+Esa de allí.
+
+1520
+01:27:39,250 --> 01:27:40,624
+Carajo…
+
+1521
+01:27:40,625 --> 01:27:43,083
+- ¿Estás bien?
+- ¡Estoy bien!
+
+1522
+01:27:44,083 --> 01:27:45,540
+¡Estoy orgullosa de ti!
+
+1523
+01:27:45,541 --> 01:27:46,875
+¡Eso estuvo increíble!
+
+1524
+01:27:48,791 --> 01:27:51,250
+¿Este partido no podías perderte?
+
+1525
+01:27:52,375 --> 01:27:53,500
+Sí.
+
+1526
+01:27:57,000 --> 01:28:00,833
+¡Oye, abuelo! Quedas a cargo.
+Y alguien debe recoger mi auto.
+
+1527
+01:28:01,541 --> 01:28:02,832
+Nosotros lo hacemos.
+
+1528
+01:28:02,833 --> 01:28:05,165
+- ¿"Nosotros"?
+- Si quieres.
+
+1529
+01:28:05,166 --> 01:28:08,375
+Por supuesto que quiero, amiga.
+
+1530
+01:28:09,250 --> 01:28:10,165
+¿Amiga?
+
+1531
+01:28:10,166 --> 01:28:13,541
+No le enseñes malos hábitos.
+Pronto obtendrá su licencia.
+
+1532
+01:28:14,458 --> 01:28:15,791
+¿Lo dices en serio?
+
+1533
+01:28:18,458 --> 01:28:22,040
+Comprobé que las vías de salida
+pueden tomarte por sorpresa.
+
+1534
+01:28:22,041 --> 01:28:23,165
+Ya vamos, Baker.
+
+1535
+01:28:23,166 --> 01:28:24,707
+¡La están incriminando!
+
+1536
+01:28:24,708 --> 01:28:28,208
+- No me hagas volver por ti.
+- Como si pudieras encontrarme.
+
+1537
+01:28:30,416 --> 01:28:31,708
+¡Madewell!
+
+1538
+01:28:32,625 --> 01:28:35,874
+- ¿Qué?
+- Me avergüenzas. Eso es para los niños.
+
+1539
+01:28:35,875 --> 01:28:38,500
+- ¡Muero de hambre!
+- ¡Sal de la fila!
+
+1540
+01:28:39,083 --> 01:28:42,332
+A ver, niñas.
+Es un asunto policial. Por favor…
+
+1541
+01:28:42,333 --> 01:28:44,750
+Debo requisar este helado. Gracias.
+
+1542
+01:28:45,375 --> 01:28:48,874
+- Abuelo, ¿adónde va mamá?
+- A la cárcel.
+
+1543
+01:28:48,875 --> 01:28:49,790
+¿Qué?
+
+1544
+01:28:49,791 --> 01:28:51,708
+- Vamos por un helado.
+- Bueno.
+
+1545
+01:28:59,916 --> 01:29:04,249
+<i>A veces parece que el universo
+conspira en tu contra.</i>
+
+1546
+01:29:04,250 --> 01:29:09,290
+<i>Sí, cometí muchos errores ese día,
+pero ¿no nos pasa a todos?</i>
+
+1547
+01:29:09,291 --> 01:29:11,165
+¿No es eso lo que nos hace humanos
+
+1548
+01:29:11,166 --> 01:29:14,249
+en un mundo que no siempre
+nos trata con humanidad?
+
+1549
+01:29:14,250 --> 01:29:17,540
+Yo no soy especial.
+Solo puedo dar lo mejor de mí.
+
+1550
+01:29:17,541 --> 01:29:20,290
+Y, si eso me lleva a la cárcel, está bien.
+
+1551
+01:29:20,291 --> 01:29:22,624
+No está bien.
+
+1552
+01:29:22,625 --> 01:29:23,624
+¿Abogado?
+
+1553
+01:29:23,625 --> 01:29:26,541
+Su señoría, lo lamento mucho.
+
+1554
+01:29:27,166 --> 01:29:31,416
+Asumo toda la responsabilidad.
+No le pido al tribunal que me excuse.
+
+1555
+01:29:32,000 --> 01:29:37,541
+Pero quizá deberíamos admitir
+que el sistema tampoco es perfecto.
+
+1556
+01:29:39,375 --> 01:29:40,290
+¡Sí!
+
+1557
+01:29:40,291 --> 01:29:42,458
+#ENCUENTRAAJOY
+
+1558
+01:29:46,166 --> 01:29:49,290
+Señora Baker, quiero ser muy clara.
+
+1559
+01:29:49,291 --> 01:29:53,249
+La evasión del arresto,
+la imprudencia temeraria y el hurto mayor
+
+1560
+01:29:53,250 --> 01:29:55,332
+son delitos graves,
+
+1561
+01:29:55,333 --> 01:29:59,250
+y este tribunal no tolera
+a quienes infringen la ley.
+
+1562
+01:30:01,291 --> 01:30:03,708
+Sin embargo, está en lo cierto.
+
+1563
+01:30:04,500 --> 01:30:06,458
+Nuestro sistema es imperfecto.
+
+1564
+01:30:07,000 --> 01:30:10,625
+De hecho, no puedo continuar
+con este juicio.
+
+1565
+01:30:11,333 --> 01:30:14,625
+Debido a la asombrosa incompetencia
+de la policía,
+
+1566
+01:30:15,333 --> 01:30:17,790
+su informe de arresto carece de validez.
+
+1567
+01:30:17,791 --> 01:30:21,332
+Porque alguien
+escribió el nombre equivocado
+
+1568
+01:30:21,333 --> 01:30:23,541
+en su informe de arresto.
+
+1569
+01:30:26,916 --> 01:30:31,833
+Solo puedo sentenciarla
+a 500 horas de servicio comunitario.
+
+1570
+01:30:32,541 --> 01:30:35,958
+¿Servicio comunitario?
+¡Me encanta el servicio comunitario!
+
+1571
+01:30:43,458 --> 01:30:45,875
+No lo esperaba. Es mi primera victoria.
+
+1572
+01:30:49,916 --> 01:30:51,125
+Entonces…
+
+1573
+01:31:08,750 --> 01:31:12,291
+"Nos vemos mañana, compañero. Lee esto".
+
+1574
+01:31:14,333 --> 01:31:16,958
+CÓMO CONVERTIRSE EN POLICÍA
+
+1575
+01:31:17,833 --> 01:31:20,708
+¡Jackson! ¡Olvídate del cargo de teniente!
+
+1576
+01:31:21,625 --> 01:31:24,291
+Oye, ¿dónde diablos se metió?
+
+1577
+01:31:25,833 --> 01:31:27,875
+Creo que encontró su rayo de sol.
+
+1578
+01:31:29,166 --> 01:31:31,000
+¡ADOPTA UNA MASCOTA!
+
+1579
+01:31:41,958 --> 01:31:43,208
+No está mal.
+
+1580
+01:31:49,750 --> 01:31:51,625
+{\an8}PRINCIPIANTE
+TENGA PACIENCIA
+
+1581
+01:31:56,958 --> 01:31:58,333
+¿Estás lista, Katie?
+
+1582
+01:32:07,916 --> 01:32:09,457
+- ¿Listas?
+- Sí.
+
+1583
+01:32:09,458 --> 01:32:10,958
+Uno, dos, tres.
+
+1584
+01:32:11,791 --> 01:32:14,750
+- Feliz cumpleaños, papá.
+- Feliz cumpleaños, papá.
+
+1585
+01:32:15,541 --> 01:32:17,875
+{\an8}VOTA POR JOY
+POR UN SISTEMA QUE FUNCIONE
+
+1586
+01:32:22,041 --> 01:32:24,625
+PARE
+
+1587
+01:32:30,250 --> 01:32:32,540
+- Juego de pies.
+- Vamos, Katie.
+
+1588
+01:32:32,541 --> 01:32:35,790
+Así se hace. Muy bien. Excelente.
+
+1589
+01:32:35,791 --> 01:32:37,415
+¡Buen tiro, cariño!
+
+1590
+01:32:37,416 --> 01:32:39,249
+¡Mamá! ¿Vienes a jugar?
+
+1591
+01:32:39,250 --> 01:32:42,790
+Sí. En una hora y 43 minutos.
+
+1592
+01:32:42,791 --> 01:32:43,833
+Bueno.
+
+1593
+01:32:46,333 --> 01:32:48,208
+Hoy será un buen día.
+
+1594
+01:32:51,250 --> 01:32:55,374
+¡Vean esto! Lo estamos logrando.
+Estoy orgullosa de nosotros.
+
+1595
+01:32:55,375 --> 01:32:58,166
+Ted, suelta esa cerveza.
+Estás en libertad condicional.
+
+1596
+01:32:58,708 --> 01:33:01,582
+Susan, bonitos audífonos. ¿Qué escuchas?
+
+1597
+01:33:01,583 --> 01:33:02,790
+¡A Joven Secuaz!
+
+1598
+01:33:02,791 --> 01:33:04,125
+¿Qué? ¿Cómo dices?
+
+1599
+01:33:24,375 --> 01:33:26,832
+¿Cuál es el último débito de su cuenta?
+
+1600
+01:33:26,833 --> 01:33:28,624
+- ¿Quién sabe eso?
+- Yo.
+
+1601
+01:33:28,625 --> 01:33:31,749
+Gasté $27.95
+en una waflera de Hello Kitty.
+
+1602
+01:33:31,750 --> 01:33:33,915
+$8.95 por una galleta de TikTok.
+
+1603
+01:33:33,916 --> 01:33:36,415
+$89.95 por un trasplante de cejas.
+
+1604
+01:33:36,416 --> 01:33:38,125
+$8.95 por Paramount+.
+
+1605
+01:33:38,916 --> 01:33:40,041
+No me encantó.
+
+1606
+01:33:43,333 --> 01:33:44,458
+Lo siento.
+
+1607
+01:33:46,416 --> 01:33:50,207
+Tranquila. Solo tuve un accidente
+por ir a gran velocidad.
+
+1608
+01:33:50,208 --> 01:33:52,749
+Tranquila. Conduzco muy bien al teléfono.
+
+1609
+01:33:52,750 --> 01:33:54,499
+Tranquila, señora B.
+
+1610
+01:33:54,500 --> 01:33:57,125
+Nunca tuve grandes accidentes.
+Solo pequeños.
+
+1611
+01:34:01,083 --> 01:34:03,166
+¿Sabes qué? No es tu pedo. Pedo…
+
+1612
+01:34:06,541 --> 01:34:07,541
+¿Sí?
+
+1613
+01:34:08,583 --> 01:34:11,707
+Oriné en el jardín de mi ex
+y no me atraparon.
+
+1614
+01:34:11,708 --> 01:34:13,082
+Tengo pies palmeados.
+
+1615
+01:34:13,083 --> 01:34:15,250
+El hijo de mi mejor amigo es mío.
+
+1616
+01:34:15,833 --> 01:34:17,500
+No se lo digan a nadie.
+
+1617
+01:34:26,208 --> 01:34:28,999
+¡Fría! ¡Está fría!
+
+1618
+01:34:29,000 --> 01:34:30,790
+Estoy lista para irme.
+
+1619
+01:34:30,791 --> 01:34:34,124
+Debe haber una forma
+de retirar 30 dólares de mi cuenta.
+
+1620
+01:34:34,125 --> 01:34:37,582
+Propóngase un presupuesto.
+Yo hago mi propio Gatorade.
+
+1621
+01:34:37,583 --> 01:34:40,832
+Corto mi propia avena.
+Preparo mi propia salsa.
+
+1622
+01:34:40,833 --> 01:34:43,458
+Hago mi propio jabón. Huélalas.
+
+1623
+01:34:45,750 --> 01:34:48,458
+Permítanme decir esta (…) línea.
+
+1624
+01:34:49,791 --> 01:34:51,457
+- Perdón.
+- Tranquila.
+
+1625
+01:34:51,458 --> 01:34:53,833
+- Es una niña…
+- Mi papá lo dice siempre.
+
+1626
+01:34:59,500 --> 01:35:02,415
+<i>Llegó el joven, ya está aquí.</i>
+
+1627
+01:35:02,416 --> 01:35:04,832
+<i>Bella, siempre me tendrás a mí.</i>
+
+1628
+01:35:04,833 --> 01:35:07,415
+<i>Llevo a tu abuelo al médico
+si me lo pides.</i>
+
+1629
+01:35:07,416 --> 01:35:10,499
+<i>Pero un simple amigo no lo haría.
+¿Me sigues?</i>
+
+1630
+01:35:10,500 --> 01:35:12,040
+<i>Te ayudo en un apuro.</i>
+
+1631
+01:35:12,041 --> 01:35:14,582
+<i>Tengo 17, pero soy muy maduro.</i>
+
+1632
+01:35:14,583 --> 01:35:17,165
+<i>No olvides que fui secuaz
+de tu mamá en el atraco</i>
+
+1633
+01:35:17,166 --> 01:35:20,875
+<i>y que hasta limpié su vómito con un trapo.</i>
+
+1634
+01:35:21,708 --> 01:35:23,707
+<i>Con eso sumo puntos, ¿no?</i>
+
+1635
+01:35:23,708 --> 01:35:25,457
+<i>Joven secuaz.</i>
+
+1636
+01:35:25,458 --> 01:35:29,207
+<i>Dame una oportunidad.
+Con jeans ajustados hui por la ciudad.</i>
+
+1637
+01:35:29,208 --> 01:35:30,749
+<i>Joven secuaz.</i>
+
+1638
+01:35:30,750 --> 01:35:34,332
+<i>Canto agudo y desafinado,
+pero me entrego al ritmo confiado.</i>
+
+1639
+01:35:34,333 --> 01:35:35,832
+<i>Joven secuaz.</i>
+
+1640
+01:35:35,833 --> 01:35:37,749
+<i>Podría ser tu hombre quizás.</i>
+
+1641
+01:35:37,750 --> 01:35:40,332
+<i>Si se te cruzó por la mente, tú sabrás.</i>
+
+1642
+01:35:40,333 --> 01:35:42,499
+<i>Qué buena estás, me quedé pensando.</i>
+
+1643
+01:35:42,500 --> 01:35:45,374
+<i>¿Hace calor o los pantalones
+me están afectando?</i>
+
+1644
+01:35:45,375 --> 01:35:47,499
+<i>Creo que no me explico bien.</i>
+
+1645
+01:35:47,500 --> 01:35:50,082
+<i>Deseo que tu madre robe otro banco o cien.</i>
+
+1646
+01:35:50,083 --> 01:35:52,374
+<i>En fin, ya se me acaba el tiempo.</i>
+
+1647
+01:35:52,375 --> 01:35:54,958
+<i>¿Puedo tirarte onda? ¿Ya es momento?</i>
+
+1648
+01:35:56,625 --> 01:35:58,124
+<i>Estaba bromeando, claro.</i>
+
+1649
+01:35:58,125 --> 01:36:00,832
+<i>Salvo que no lo consideres descaro.</i>
+
+1650
+01:36:00,833 --> 01:36:04,582
+<i>Dame una oportunidad.
+Con jeans ajustados hui por la ciudad.</i>
+
+1651
+01:36:04,583 --> 01:36:06,124
+<i>Joven secuaz.</i>
+
+1652
+01:36:06,125 --> 01:36:09,707
+<i>Canto agudo y desafinado,
+pero me entrego al ritmo confiado.</i>
+
+1653
+01:36:09,708 --> 01:36:11,124
+<i>Joven secuaz.</i>
+
+1654
+01:36:11,125 --> 01:36:14,707
+<i>Dame una oportunidad.
+Con jeans ajustados hui por la ciudad.</i>
+
+1655
+01:36:14,708 --> 01:36:16,207
+<i>Joven secuaz.</i>
+
+1656
+01:36:16,208 --> 01:36:19,790
+<i>Canto agudo y desafinado,
+pero me entrego al ritmo confiado.</i>
+
+1657
+01:36:19,791 --> 01:36:20,874
+<i>Joven secuaz.</i>
+
+1658
+01:36:20,875 --> 01:36:22,749
+<i>Temes que se me suba la fama.</i>
+
+1659
+01:36:22,750 --> 01:36:26,040
+<i>Me rodearé de modelos y actrices,
+pero eso no es drama.</i>
+
+1660
+01:36:26,041 --> 01:36:29,332
+<i>Aunque me viralice más
+que tu mamá en el banco,</i>
+
+1661
+01:36:29,333 --> 01:36:30,790
+<i>seguiré siendo franco.</i>
+
+1662
+01:36:30,791 --> 01:36:32,999
+<i>Mis rimas fluyen, y lo sabes.</i>
+
+1663
+01:36:33,000 --> 01:36:34,999
+<i>Surcan el agua como naves.</i>
+
+1664
+01:36:35,000 --> 01:36:37,665
+<i>Como nutrias y pececitos…
+¿Me das un besito?</i>
+
+1665
+01:36:37,666 --> 01:36:40,125
+<i>Bueno… Espera, no…</i>
+
+1666
+01:36:40,791 --> 01:36:42,457
+<i>Disculpa, ¿podríamos…?</i>
+
+1667
+01:36:42,458 --> 01:36:46,415
+<i>¿Podemos volver a grabar esa parte?
+No quería ser tan directo.</i>
+
+1668
+01:36:46,416 --> 01:36:49,750
+<i>Le resultará incómodo
+si se lo pregunto así, sin rodeos.</i>
+
+1669
+01:36:50,916 --> 01:36:52,040
+<i>¿Esto funciona?</i>
+
+1670
+01:36:52,041 --> 01:36:53,625
+<i>¿Me oyen?</i>
+
+1671
+01:36:54,708 --> 01:36:56,832
+<i>Dejen de grabar.</i>
+
+1672
+01:36:56,833 --> 01:36:59,416
+<i>Creo que nadie… No sé si me oyen.</i>
+
+1673
+01:37:00,375 --> 01:37:01,874
+<i>¿Hay alguien ahí?</i>
+
+1674
+01:37:01,875 --> 01:37:05,790
+<i>Creo que nadie me oye
+porque la música no se detiene.</i>
+
+1675
+01:37:05,791 --> 01:37:08,416
+<i>¿Acaso estuve…? ¿Estábamos grabando o no?</i>
+
+1676
+01:37:09,000 --> 01:37:11,124
+<i>Estoy solo. Mejor me voy.</i>
+
+1677
+01:37:11,125 --> 01:37:14,208
+<i>Bueno. Grabaremos mañana. Sí, mejor.</i>
+
+1678
+01:40:17,708 --> 01:40:22,708
+Subtítulos: Alejandra Garbarello
+
