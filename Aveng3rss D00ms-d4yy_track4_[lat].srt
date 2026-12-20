@@ -2900,7 +2900,19 @@ Ben, Yancey Street entre Blue y Grand.
 Dulce.
 
 681
-00:55:02,000 --> 00:55:10,00
+00:55:04,320 --> 00:55:06,570
+<h1>MovieManiaHD.com</h1>
+
+682
+00:55:06,620 --> 00:55:08,290
+<h1>MovieManiaHD.com</h1>
+
+683
+00:55:08,340 --> 00:55:10,210
+<h1>MovieManiaHD.com</h1>
+
+684
+00:55:10,260 --> 00:55:11,830
 <h1>MovieManiaHD.com</h1>
 
 685
