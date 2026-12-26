@@ -1,0 +1,5272 @@
+﻿1
+00:00:29,601 --> 00:00:31,961
+<i>Si hubiera sabido todo
+lo que iba a pasar,</i>
+
+2
+00:00:32,121 --> 00:00:34,041
+<i>habría hecho todo
+de forma diferente.</i>
+
+3
+00:00:40,841 --> 00:00:43,241
+<i>Seguiría siendo invisible.</i>
+
+4
+00:00:43,401 --> 00:00:45,321
+<i>Un Don Nadie.</i>
+
+5
+00:00:49,801 --> 00:00:52,401
+<i>Pero ya no soy más un Don Nadie.</i>
+
+6
+00:00:52,681 --> 00:00:55,801
+<i>Soy uno de los hackers más
+buscados del mundo.</i>
+
+7
+00:01:25,481 --> 00:01:28,041
+<i>¿Y quién soy? Me llamo Benjamin.</i>
+
+8
+00:01:28,201 --> 00:01:30,761
+<i>Y ésta es mi historia.</i>
+
+9
+00:01:59,477 --> 00:02:02,637
+WHOAMI: NINGÚN SISTEMA ES SEGURO
+
+10
+00:02:05,201 --> 00:02:06,721
+Se entregó hace una hora.
+
+11
+00:02:06,881 --> 00:02:08,601
+Dice que es el hacker WHOAMI.
+
+12
+00:02:08,761 --> 00:02:11,801
+Dice que nos puede guiar a Fr13nds
+y a la Cyber-mafia rusa.
+
+13
+00:02:11,961 --> 00:02:14,161
+Pero sólo quiere hablar contigo.
+
+14
+00:02:18,961 --> 00:02:21,881
+Así que eres... ¿WHOAMI?
+
+15
+00:02:25,121 --> 00:02:27,401
+Hay una razón por la que estás aquí.
+
+16
+00:02:28,761 --> 00:02:32,761
+Y una razón por la que estoy aquí...
+¿Así que...?
+
+17
+00:02:33,681 --> 00:02:35,601
+<i>Todo está conectado de alguna forma.</i>
+
+18
+00:02:35,761 --> 00:02:39,001
+<i>No es sólo un hilo que tenga
+un principio y un final.</i>
+
+19
+00:02:39,281 --> 00:02:41,401
+<i>Es una red de hilos.</i>
+
+20
+00:02:41,561 --> 00:02:43,601
+<i>Y yo cuelgo en el medio de todos
+ellos.</i>
+
+21
+00:02:45,201 --> 00:02:46,961
+<i>Tilo, Moritz, Schlecker.</i>
+
+22
+00:02:47,281 --> 00:02:48,601
+Thomas.
+
+23
+00:02:48,761 --> 00:02:50,481
+<i>Siempre quise ser un superhéroe.</i>
+
+24
+00:02:50,641 --> 00:02:52,161
+<i>Con superpoderes.</i>
+
+25
+00:02:52,321 --> 00:02:55,361
+<i>Quería hacer cosas que nadie
+pudiera hacer.</i>
+
+26
+00:02:55,521 --> 00:02:57,801
+<i>En la realidad,
+ya tenía un superpoder.</i>
+
+27
+00:02:58,241 --> 00:02:59,961
+<i>Era invisible.</i>
+
+28
+00:03:00,121 --> 00:03:02,081
+<i>Y también tenía mi traje de
+superhéroe.</i>
+
+29
+00:03:02,241 --> 00:03:04,681
+¡Pizza Del Paraíso:
+La Punta Final Del Arco Iris!
+
+30
+00:03:04,841 --> 00:03:07,881
+<i>Todo superhéroe necesita una
+trágica historia familiar.</i>
+
+31
+00:03:08,041 --> 00:03:09,401
+<i>Los padres del Hombre-araña...</i>
+
+32
+00:03:09,881 --> 00:03:11,841
+<i>Muertos...
+Los padres de Batman...</i>
+
+33
+00:03:12,121 --> 00:03:13,441
+<i>Asesinados.</i>
+
+34
+00:03:13,601 --> 00:03:16,201
+<i>Los padres de Superman...
+Reventados.</i>
+
+35
+00:03:16,361 --> 00:03:19,401
+<i>Realmente tenía los mejores
+prerrequisitos.</i>
+
+36
+00:03:19,561 --> 00:03:23,161
+<i>Mi padre huyó a Francia cuando nací.</i>
+
+37
+00:03:23,321 --> 00:03:24,961
+<i>Nunca lo conocí.</i>
+
+38
+00:03:25,121 --> 00:03:28,281
+<i>Algo que comparto con mi abuela.</i>
+
+39
+00:03:28,441 --> 00:03:30,361
+<i>Su padre cayó en la
+Segunda Guerra Mundial.</i>
+
+40
+00:03:31,641 --> 00:03:33,801
+<i>La única memoria que tiene de él,</i>
+
+41
+00:03:33,961 --> 00:03:35,841
+<i>son tres casquillos
+que un camarada...</i>
+
+42
+00:03:36,001 --> 00:03:37,881
+le trajo de Rusia.
+
+43
+00:03:45,542 --> 00:03:48,495
+<i>Mi madre se suicidó cuando tenía 8.</i>
+
+44
+00:03:49,001 --> 00:03:52,241
+<i>El mejor material para
+la historia de un héroe.</i>
+
+45
+00:03:53,241 --> 00:03:55,041
+<i>Mi abuela se hizo cargo de mí...</i>
+
+46
+00:03:55,201 --> 00:03:56,521
+<i>y después, yo de ella.</i>
+
+47
+00:03:58,321 --> 00:03:59,721
+No soy psicóloga.
+
+48
+00:04:00,161 --> 00:04:02,081
+No me importan tus traumas.
+
+49
+00:04:02,241 --> 00:04:04,081
+¿Qué sabes acerca de CLAY?
+
+50
+00:04:04,241 --> 00:04:06,041
+¿Acerca de tu conexión con Fr13nds?
+
+51
+00:04:08,841 --> 00:04:11,041
+Todo lo que quieras saber.
+
+52
+00:04:17,494 --> 00:04:20,294
+Pero cada detalle es importante.
+
+53
+00:04:24,841 --> 00:04:26,921
+<i>Ser hacker es como ser mago.</i>
+
+54
+00:04:28,521 --> 00:04:30,761
+<i>Ambos engañan a los demás.</i>
+
+55
+00:04:33,001 --> 00:04:36,441
+<i>Desde que cumplí los 14, me la pasé
+delante de una computadora.</i>
+
+56
+00:04:36,601 --> 00:04:38,401
+<i>Aprendí a programarlas y...</i>
+
+57
+00:04:38,561 --> 00:04:40,881
+<i>muy pronto saboteé un sistema.</i>
+
+58
+00:04:41,041 --> 00:04:43,281
+<i>Un universo de posibilidades infinitas.</i>
+
+59
+00:04:43,921 --> 00:04:45,921
+<i>Y por primera vez, tuve la sensación...</i>
+
+60
+00:04:46,081 --> 00:04:47,481
+<i>de que era bueno en algo.</i>
+
+61
+00:04:47,881 --> 00:04:50,201
+<i>En la vida real era menos que
+un cero a la izquierda.</i>
+
+62
+00:04:50,361 --> 00:04:53,681
+<i>Un enajenado. Un perdedor.
+Un aparato.</i>
+
+63
+00:04:53,841 --> 00:04:56,521
+<i>Pero en la red me sentía
+parte integrante.</i>
+
+64
+00:04:59,400 --> 00:05:02,080
+- El opio de la gente.
+- Los medios sociales apestan.
+
+65
+00:05:02,081 --> 00:05:04,521
+<i>Un lugar de encuentro
+para gente como yo.</i>
+
+66
+00:05:04,681 --> 00:05:07,057
+<i>Mientras que todos perdían el
+tiempo en la World Wide Web,</i>
+
+67
+00:05:07,081 --> 00:05:10,001
+<i>nosotros nos encontrábamos en las
+Darknets, como suelen llamarse.</i>
+
+68
+00:05:10,161 --> 00:05:11,801
+<i>Las redes dentro de la red.</i>
+
+69
+00:05:11,961 --> 00:05:13,801
+<i>Ahí podía ser quien quisiera.</i>
+
+70
+00:05:16,041 --> 00:05:18,441
+<i>Me la pasaba días y noches
+frente a la computadora.</i>
+
+71
+00:05:18,881 --> 00:05:22,041
+<i>Reponía sueño en el mundo real.</i>
+
+72
+00:05:22,201 --> 00:05:23,881
+<i>Pero había un antídoto.</i>
+
+73
+00:05:24,241 --> 00:05:26,601
+La idea me la dio mi ídolo.
+
+74
+00:05:27,481 --> 00:05:29,321
+<i>Hay un montón de buenos
+hackers ahí afuera.</i>
+
+75
+00:05:29,801 --> 00:05:31,681
+<i>Pero sólo había un héroe
+verdadero para mí.</i>
+
+76
+00:05:32,841 --> 00:05:35,441
+<i>Se hacía llamar MRX.</i>
+
+77
+00:05:35,601 --> 00:05:38,121
+<i>Había aparecido de la nada.
+Nadie sabía quién era.</i>
+
+78
+00:05:38,281 --> 00:05:39,761
+<i>Podía entrar en cualquier sistema.</i>
+
+79
+00:05:39,921 --> 00:05:41,361
+<i>Era la estrella de la red.</i>
+
+80
+00:05:41,521 --> 00:05:43,721
+<i>Uno de sus más famosos
+trabajos fue...</i>
+
+81
+00:05:43,881 --> 00:05:45,961
+<i>el ataque a una red social.</i>
+
+82
+00:05:46,121 --> 00:05:48,481
+<i>No le importaba nada ni nadie.</i>
+
+83
+00:05:48,641 --> 00:05:50,961
+<i>Era el superhéroe entre los hackers.</i>
+
+84
+00:05:51,361 --> 00:05:52,721
+<i>Y yo quería ser como él.</i>
+
+85
+00:05:53,281 --> 00:05:55,201
+<i>También nos brindó la información...</i>
+
+86
+00:05:55,361 --> 00:05:58,041
+<i>de cómo manipular farmacias en
+línea para conseguir Ritalin.</i>
+
+87
+00:05:58,801 --> 00:06:00,681
+<i>El estimulante entre los hackers.</i>
+
+88
+00:06:01,361 --> 00:06:02,961
+MRX tenía tres reglas...
+
+89
+00:06:03,287 --> 00:06:05,522
+Primero: Ningún sistema es seguro.
+
+90
+00:06:05,523 --> 00:06:07,791
+Segundo: La audacia da sus frutos.
+
+91
+00:06:07,792 --> 00:06:08,792
+Tercero:
+
+92
+00:06:08,841 --> 00:06:11,276
+Divertirse tanto en el ciberespacio
+como en la vida real.
+
+93
+00:06:11,401 --> 00:06:12,721
+En otras palabras,
+
+94
+00:06:12,881 --> 00:06:16,081
+no limites tu diversión
+sólo al mundo virtual.
+
+95
+00:06:16,561 --> 00:06:18,857
+<i>Pero la verdadera razón
+por la que estoy sentado aquí,</i>
+
+96
+00:06:18,881 --> 00:06:20,881
+<i>de por qué pasó todo lo que pasó,
+es por Marie.</i>
+
+97
+00:06:22,801 --> 00:06:24,121
+¡Oye!
+
+98
+00:06:24,281 --> 00:06:25,880
+Dormir sobre los libros
+nunca ayudó a nadie.
+
+99
+00:06:25,881 --> 00:06:29,641
+La esperanza es el arco iris sobre
+el río en cascada de la vida.
+
+100
+00:06:30,401 --> 00:06:32,228
+¿Cuántas veces quieres reprobar el examen?
+
+101
+00:06:32,281 --> 00:06:33,601
+Podrías probar estudiando.
+
+102
+00:06:33,761 --> 00:06:37,041
+¿O esperas que alguien robe
+las preguntas del examen para ti?
+
+103
+00:06:37,042 --> 00:06:38,881
+Lo llamé a Superman, pero no tiene tiempo.
+
+104
+00:06:39,921 --> 00:06:41,361
+¡Cállate tú!
+
+105
+00:06:42,161 --> 00:06:44,001
+¡Retardado!
+
+106
+00:06:45,121 --> 00:06:47,761
+- ¿Qué clase de pájaro eres?
+- Pizza Del Paraíso...
+
+107
+00:06:47,921 --> 00:06:50,521
+La Punta Final del Arco Iris.
+
+108
+00:06:50,681 --> 00:06:53,721
+<i>En la escuela estaba perdidamente
+enamorado de Marie.</i>
+
+109
+00:06:53,881 --> 00:06:55,201
+<i>Pero después de 10 años,</i>
+
+110
+00:06:55,361 --> 00:06:58,081
+<i>nadie recordaría al aparato
+que estaba en la última fila.</i>
+
+111
+00:06:58,801 --> 00:07:00,601
+¡Sí, para hoy!
+
+112
+00:07:02,281 --> 00:07:04,673
+- ¡Hagan lugar en la mesa!
+- ¡Por fin, alguien racional!
+
+113
+00:07:04,761 --> 00:07:07,001
+Tengo salame.
+
+114
+00:07:08,681 --> 00:07:10,961
+Son 34,80...
+
+115
+00:07:11,121 --> 00:07:13,521
+¡Oye, cerebro de pájaro!
+¡Dije sin anchoas!
+
+116
+00:07:13,681 --> 00:07:16,029
+- ¡No pienso pagar la cuenta!
+- ¡No seas tarado, Oskar!
+
+117
+00:07:16,161 --> 00:07:18,031
+Siempre hace lo mismo.
+El cambio es para ti.
+
+118
+00:07:18,721 --> 00:07:20,241
+¿Qué? ¿Estás loca?
+
+119
+00:07:20,401 --> 00:07:22,041
+Y Señor Anchoas, te daré 100 más,
+
+120
+00:07:22,201 --> 00:07:23,897
+si me consigues las preguntas del examen.
+
+121
+00:07:23,921 --> 00:07:26,321
+Jurisprudencia. Licenciatura.
+
+122
+00:07:27,561 --> 00:07:29,281
+El mundo no necesita un salvador,
+
+123
+00:07:29,441 --> 00:07:31,881
+pero diariamente oigo a la gente
+llamar a uno.
+
+124
+00:07:33,241 --> 00:07:36,241
+- ¿Qué?
+- Es de Superman.
+
+125
+00:07:41,881 --> 00:07:43,241
+Bueno, listo.
+
+126
+00:07:43,401 --> 00:07:44,841
+Gracias.
+
+127
+00:07:46,121 --> 00:07:49,801
+- ¡Eres tan idiota!
+- ¡Por Dios! ¿Qué aparato?
+
+128
+00:07:49,961 --> 00:07:52,241
+<i>Finalmente podía ser un superhéroe.</i>
+
+129
+00:07:52,401 --> 00:07:55,201
+<i>Marie tenía un problema.
+Y yo podía solucionárselo.</i>
+
+130
+00:07:55,361 --> 00:07:58,561
+<i>Solo tenía que conseguirle
+las preguntas del examen.</i>
+
+131
+00:07:58,721 --> 00:08:00,841
+<i>Y me recordaría.
+Nos enamoraríamos.</i>
+
+132
+00:08:01,001 --> 00:08:02,841
+<i>Nos casaríamos. Tendríamos niños.</i>
+
+133
+00:08:03,001 --> 00:08:05,121
+<i>Seríamos felices. Bingo.</i>
+
+134
+00:08:10,321 --> 00:08:12,830
+<i>Las preguntas para el
+examen de jurisprudencia...</i>
+
+135
+00:08:12,855 --> 00:08:15,865
+<i>están almacenadas en el servidor
+central de la universidad.</i>
+
+136
+00:08:16,241 --> 00:08:18,641
+<i>Sólo necesitaba una terminal.</i>
+
+137
+00:08:19,081 --> 00:08:21,321
+<i>Era tan fácil.</i>
+
+138
+00:08:22,401 --> 00:08:25,241
+<i>La mayoría de los hackers
+sólo entran.</i>
+
+139
+00:08:25,841 --> 00:08:27,481
+<i>Miran en el sistema,</i>
+
+140
+00:08:27,641 --> 00:08:29,441
+<i>pero no cambian nada.</i>
+
+141
+00:08:29,601 --> 00:08:31,361
+<i>Otros dejan un indicio.</i>
+
+142
+00:08:32,161 --> 00:08:34,001
+<i>Y muchos se llevan algún recuerdo.</i>
+
+143
+00:08:36,073 --> 00:08:37,769
+EXAMEN DE LICENCIATURA
+EN JURISPRUDENCIA
+
+144
+00:08:40,845 --> 00:08:41,840
+COMPLETO
+
+145
+00:08:41,841 --> 00:08:43,281
+<i>Era Superman.</i>
+
+146
+00:08:43,441 --> 00:08:45,681
+<i>El Hombre-araña. Batman.</i>
+
+147
+00:08:46,441 --> 00:08:49,881
+- ¿Qué estás haciendo aquí?
+- <i>Era un idiota.</i>
+
+148
+00:08:50,121 --> 00:08:53,401
+Sin detenciones ni delitos previos.
+
+149
+00:08:54,521 --> 00:08:57,361
+50 horas de servicio comunitario.
+Haz algo con tu vida.
+
+150
+00:08:57,521 --> 00:08:59,681
+Todo está en tus manos.
+
+151
+00:09:08,281 --> 00:09:11,122
+<i>50 horas de servicio comunitario
+significaba que tenía que...</i>
+
+152
+00:09:11,147 --> 00:09:13,345
+<i>limpiar una ciudad que
+ni siquiera me percibía.</i>
+
+153
+00:09:15,721 --> 00:09:17,561
+<i>No podía ser peor.</i>
+
+154
+00:09:18,761 --> 00:09:21,561
+<i>Ni siquiera el Ritalin
+funcionaba más.</i>
+
+155
+00:09:24,001 --> 00:09:27,081
+<i>Pero todo iba a cambiar de golpe.</i>
+
+156
+00:09:40,561 --> 00:09:42,201
+¿Qué hiciste?
+
+157
+00:09:46,041 --> 00:09:47,561
+¿No puedes hablar o qué?
+
+158
+00:09:50,841 --> 00:09:52,321
+Así que no.
+
+159
+00:09:54,521 --> 00:09:55,841
+Déjame adivinar.
+
+160
+00:09:57,121 --> 00:09:59,737
+Eres de los tipos que piensan
+que la vida es injusta con ellos.
+
+161
+00:09:59,761 --> 00:10:02,777
+Que sienten que son ignorados todo el
+tiempo. Los desechos de la sociedad.
+
+162
+00:10:02,801 --> 00:10:05,924
+En la escuela, ni siquiera te
+golpeaban, porque ningún bastardo...
+
+163
+00:10:05,949 --> 00:10:08,185
+se interesaba en ti.
+Realmente todo muy triste.
+
+164
+00:10:08,881 --> 00:10:10,361
+¿Sabes qué pienso?
+
+165
+00:10:10,921 --> 00:10:13,241
+Que eres una gran mentira de mierda.
+
+166
+00:10:16,201 --> 00:10:18,361
+Relativo a la informática.
+
+167
+00:10:21,641 --> 00:10:23,441
+¿Y tú?
+
+168
+00:10:27,641 --> 00:10:29,761
+Esto y aquello.
+
+169
+00:10:30,481 --> 00:10:31,881
+¿Y qué es lo tuyo?
+
+170
+00:10:32,041 --> 00:10:35,401
+¿Ataques DDoS? ¿Bot-Nets? ¿Phishing?
+
+171
+00:10:37,121 --> 00:10:38,481
+¿O sólo eres un robacódigo?
+
+172
+00:10:39,121 --> 00:10:40,774
+Saboteé un servidor de la universidad.
+
+173
+00:10:41,281 --> 00:10:43,641
+¿Y cómo conseguiste atravesar
+el control de acceso?
+
+174
+00:10:43,801 --> 00:10:45,361
+Por medio de una ataque Zero-Day.
+
+175
+00:10:45,521 --> 00:10:47,081
+¿Puedes leer código de bajo nivel?
+
+176
+00:10:47,641 --> 00:10:49,361
+¿Así de simple?
+
+177
+00:10:54,521 --> 00:10:56,321
+Me llamo Max.
+
+178
+00:10:58,241 --> 00:10:59,921
+Benjamin.
+
+179
+00:11:00,161 --> 00:11:01,961
+¿Tienes planes para hoy?
+
+180
+00:11:02,401 --> 00:11:04,801
+<i>Me sigo preguntando
+si hubo un instante,</i>
+
+181
+00:11:04,961 --> 00:11:07,361
+<i>en el que todos los hilos
+convergieron.</i>
+
+182
+00:11:07,521 --> 00:11:09,961
+<i>El instante en el que todo cambió.</i>
+
+183
+00:11:11,401 --> 00:11:13,481
+¡Soy el rey del mundo!
+
+184
+00:11:55,721 --> 00:11:58,337
+Cuanto más tarde se hace,
+más enfermos se ponen los invitados.
+
+185
+00:11:58,361 --> 00:12:00,401
+¿Te gusta mi modesto templo
+de la decadencia?
+
+186
+00:12:08,881 --> 00:12:11,521
+No conozco ni siquiera
+a la mitad de estas personas.
+
+187
+00:12:11,841 --> 00:12:13,601
+Todos son parásitos de mierda.
+
+188
+00:12:14,081 --> 00:12:16,361
+<i>Max era totalmente opuesto a mí.</i>
+
+189
+00:12:16,681 --> 00:12:19,601
+Alta autoestima, carismático.
+
+190
+00:12:19,761 --> 00:12:21,601
+Un ganador.
+
+191
+00:12:24,321 --> 00:12:26,001
+¡Cierra la puerta!
+
+192
+00:12:28,521 --> 00:12:29,921
+¡Impresionante!
+
+193
+00:12:30,081 --> 00:12:31,761
+- ¡Linda oficina!
+- Sí, sí.
+
+194
+00:12:31,921 --> 00:12:33,601
+Déjame presentarte. Él es Benjamin.
+
+195
+00:12:43,081 --> 00:12:44,721
+Stephan.
+
+196
+00:12:44,881 --> 00:12:46,201
+Benjamin.
+
+197
+00:12:46,361 --> 00:12:48,041
+Benjamin Engel.
+
+198
+00:12:48,201 --> 00:12:50,161
+<i>Stephan era el especialista
+en software.</i>
+
+199
+00:12:50,321 --> 00:12:52,417
+<i>Siempre hallaaba cómo entrar
+en cualquier sistema.</i>
+
+200
+00:12:52,441 --> 00:12:54,041
+<i>Siempre fue un loco de la guerra.</i>
+
+201
+00:12:54,201 --> 00:12:55,521
+<i>Amaba la adrenalina.</i>
+
+202
+00:12:55,681 --> 00:12:57,641
+Cuanta más locura, tanto mejor.
+
+203
+00:13:00,041 --> 00:13:01,361
+Sin apellidos.
+
+204
+00:13:01,521 --> 00:13:03,401
+<i>Paul era el loco del hardware.</i>
+
+205
+00:13:03,561 --> 00:13:05,601
+<i>Si le dabas un clip y
+una placa madre,</i>
+
+206
+00:13:05,761 --> 00:13:07,161
+<i>te construía lo que quisieras.</i>
+
+207
+00:13:07,321 --> 00:13:09,257
+<i>Él, como yo, perdió a
+su madre de muy niño.</i>
+
+208
+00:13:09,281 --> 00:13:11,609
+<i>Su padre rico lo había metido
+en un internado escolar,</i>
+
+209
+00:13:11,634 --> 00:13:13,937
+<i>para tener tiempo y dedicarse
+a cosas más importantes.</i>
+
+210
+00:13:13,961 --> 00:13:16,788
+No te preocupes. Al nacer, le quitaron
+los músculos de la sonrisa.
+
+211
+00:13:17,276 --> 00:13:19,728
+Max nos dijo que sabes leer
+código de bajo nivel.
+
+212
+00:13:19,961 --> 00:13:22,361
+Código de bajo nivel.
+Es lo que dicen todos.
+
+213
+00:13:22,521 --> 00:13:24,441
+No es tan fácil sacarlo de la galera.
+
+214
+00:13:25,921 --> 00:13:27,641
+¡Haznos algún truco ya!
+
+215
+00:13:28,761 --> 00:13:32,441
+O no te irás de aquí vivo,
+Engel (Ángel).
+
+216
+00:14:08,681 --> 00:14:10,441
+¡Lotería!
+
+217
+00:14:11,641 --> 00:14:13,201
+Paul.
+
+218
+00:14:13,921 --> 00:14:15,241
+Benjamin.
+
+219
+00:14:15,401 --> 00:14:16,721
+Sólo Benjamin.
+
+220
+00:14:17,481 --> 00:14:19,041
+¡Sí, ya comienza la diversión!
+
+221
+00:14:21,361 --> 00:14:23,681
+¡Mierda!
+
+222
+00:14:26,561 --> 00:14:30,121
+¡No te preocupes!
+No están aquí por lo que pasó.
+
+223
+00:14:33,841 --> 00:14:36,761
+¿Qué? ¿Pensaste que vivía aquí?
+
+224
+00:14:36,921 --> 00:14:38,481
+¡Vamos!
+
+225
+00:14:41,001 --> 00:14:43,521
+¿Quién es la persona responsable
+de esta mega-fiesta?
+
+226
+00:14:43,681 --> 00:14:46,401
+- Ni idea. No lo sé.
+- ¡Abran camino!
+
+227
+00:14:57,921 --> 00:14:59,487
+¡Pero si eres el pájaro de la pizza!
+
+228
+00:15:00,841 --> 00:15:02,761
+¿Se conocen?
+
+229
+00:15:03,521 --> 00:15:05,281
+- ¡Déjenme pasar!
+- ¡La fiesta es de él!
+
+230
+00:15:08,532 --> 00:15:09,760
+¡Marie!
+
+231
+00:15:10,601 --> 00:15:12,201
+¿Pero qué mierda?
+
+232
+00:15:14,241 --> 00:15:16,561
+¡Putos!
+
+233
+00:15:22,761 --> 00:15:24,321
+¡Vamos!
+
+234
+00:15:25,401 --> 00:15:27,041
+¡Separémonos!
+
+235
+00:15:32,521 --> 00:15:34,601
+¿Y los apellidos?
+
+236
+00:15:36,761 --> 00:15:39,441
+Siempre mantuve el acuerdo.
+
+237
+00:15:39,601 --> 00:15:41,641
+Nunca más pregunté.
+
+238
+00:15:44,041 --> 00:15:45,961
+¡Paren! No puedo más.
+
+239
+00:15:46,801 --> 00:15:48,241
+No puedo dar un paso más.
+
+240
+00:15:50,441 --> 00:15:52,121
+Bien, mejor separémonos. ¡Vamos!
+
+241
+00:15:52,281 --> 00:15:53,961
+¿Qué?
+
+242
+00:15:58,161 --> 00:16:00,001
+¡Ahora me acuerdo!
+
+243
+00:16:00,161 --> 00:16:02,241
+¡Benjamin! ¡Benjamin Engel!
+
+244
+00:16:03,521 --> 00:16:05,391
+Se olvidaron de ti
+en una excursión escolar.
+
+245
+00:16:06,081 --> 00:16:08,001
+Y después tuviste que volver
+sólo en el tren.
+
+246
+00:16:14,161 --> 00:16:17,001
+Fue interesante... La noche.
+
+247
+00:16:18,841 --> 00:16:20,521
+¡Adiós!
+
+248
+00:16:23,001 --> 00:16:24,321
+¡Adiós!
+
+249
+00:17:21,481 --> 00:17:24,441
+<i>Todos sabíamos que ese día llegaría.</i>
+
+250
+00:17:24,601 --> 00:17:27,281
+<i>Tu abuela necesita ayuda profesional.</i>
+
+251
+00:17:28,081 --> 00:17:29,921
+<i>¡Tienes que soltarla!</i>
+
+252
+00:17:36,521 --> 00:17:38,561
+Con nosotros, estará realmente
+en buenas manos.
+
+253
+00:17:40,961 --> 00:17:45,001
+<i>A mi abuela le habían diagnosticado
+Alzheimer hacía 4 años.</i>
+
+254
+00:17:45,481 --> 00:17:48,721
+<i>Desde entonces, cada día,
+un borrador invisible...</i>
+
+255
+00:17:48,881 --> 00:17:50,401
+<i>iba desdibujándola.</i>
+
+256
+00:18:12,321 --> 00:18:14,841
+¡Boletos, por favor!
+
+257
+00:18:15,961 --> 00:18:17,841
+Pensé que te había atrapado la policía.
+
+258
+00:18:20,441 --> 00:18:23,080
+No es una buena idea destrozar,
+ya en la primera semana,
+
+259
+00:18:23,081 --> 00:18:24,481
+la “probation” impuesta.
+
+260
+00:18:30,601 --> 00:18:32,281
+¿Qué pasa?
+
+261
+00:18:41,161 --> 00:18:44,401
+Lamentarse no ayuda en nada.
+¡Ven, te mostraré algo!
+
+262
+00:18:47,281 --> 00:18:50,241
+- Bien, <i>¡ven ya!
+- Tendría que haberme quedado sentado.</i>
+
+263
+00:18:50,401 --> 00:18:52,081
+<i>Pero era como si hubiera entre...</i>
+
+264
+00:18:52,241 --> 00:18:53,841
+<i>nosotros una cuerda invisible.</i>
+
+265
+00:18:54,001 --> 00:18:56,436
+<i>Me contó como se había
+metido en el mundo de los hackers.</i>
+
+266
+00:18:56,561 --> 00:18:58,161
+<i>Absorbí cada palabra.</i>
+
+267
+00:18:58,321 --> 00:19:00,001
+Ya sabes que la gente común...
+
+268
+00:19:00,161 --> 00:19:02,161
+sólo se quiere ir a la cama.
+
+269
+00:19:02,321 --> 00:19:04,241
+No tienen idea de lo que sucede.
+
+270
+00:19:04,401 --> 00:19:06,641
+Seguridad. ¡Todos quieren seguridad!
+
+271
+00:19:06,801 --> 00:19:08,481
+¡La seguridad no existe!
+
+272
+00:19:08,641 --> 00:19:11,441
+Cuando lo hayas entendido,
+
+273
+00:19:11,881 --> 00:19:14,201
+tendrás al mundo servido en bandeja.
+
+274
+00:19:15,041 --> 00:19:16,361
+¡Solo tienes que tomarlo!
+
+275
+00:19:16,521 --> 00:19:18,001
+<i>A pesar de nuestra diferencias,</i>
+
+276
+00:19:18,161 --> 00:19:19,481
+<i>teníamos algo en común.</i>
+
+277
+00:19:19,641 --> 00:19:22,321
+1º: No te diviertas
+sólo en el mundo virtual.
+
+278
+00:19:22,481 --> 00:19:24,161
+2º: La audacia da sus frutos.
+
+279
+00:19:24,321 --> 00:19:26,377
+- Y 3º: Ningún sistema es seguro.
+- Ningún sistema es seguro.
+
+280
+00:19:26,401 --> 00:19:28,401
+- MRX.
+- MRX.
+
+281
+00:19:29,921 --> 00:19:31,497
+Nunca te escondas tras
+tu computadora.
+
+282
+00:19:31,521 --> 00:19:32,977
+MRX lo entendió perfectamente.
+
+283
+00:19:33,001 --> 00:19:36,081
+La mayor vulnerabilidad no está
+en los programas o en los servidores.
+
+284
+00:19:36,241 --> 00:19:38,097
+La mayor vulnerabilidad
+está en las personas.
+
+285
+00:19:38,121 --> 00:19:40,441
+- ¿Saboteas a las personas?
+- ¡Exacto!
+
+286
+00:19:40,601 --> 00:19:43,841
+El más efectivo de todos los métodos,
+el gran arte del engaño:
+
+287
+00:19:44,001 --> 00:19:46,241
+Ingeniería social.
+
+288
+00:19:48,201 --> 00:19:51,241
+Por naturaleza, las personas
+son crédulas y evitan el conflicto.
+
+289
+00:19:51,242 --> 00:19:53,151
+En ingeniería social,
+simplemente apuestas...
+
+290
+00:19:53,176 --> 00:19:55,600
+a estos dos componentes. Así
+obtienes todo lo que quieres.
+
+291
+00:19:55,601 --> 00:19:59,401
+Contraseñas. Información secreta.
+Datos de acceso.
+
+292
+00:20:01,321 --> 00:20:03,201
+¿Hambre?
+
+293
+00:20:10,041 --> 00:20:11,721
+¡Ten! ¡Sostenla!
+
+294
+00:20:14,481 --> 00:20:17,441
+¡Observa y aprende!
+
+295
+00:20:24,641 --> 00:20:26,537
+Perdón hermosura,
+pero no voy a tardar mucho.
+
+296
+00:20:26,561 --> 00:20:28,081
+Me faltan dos donas de chocolate.
+
+297
+00:20:28,241 --> 00:20:30,361
+No pagué por esta mierda
+para recibir de menos.
+
+298
+00:20:33,041 --> 00:20:35,521
+¿Es una nueva oferta?
+¡Pagas diez, te llevas ocho!
+
+299
+00:20:35,681 --> 00:20:38,638
+- ¿Las de chocolate no estaban?
+- No estaría aquí si hubieran estado.
+
+300
+00:20:40,281 --> 00:20:42,241
+Bien, ¿quién te atendió?
+
+301
+00:20:43,601 --> 00:20:45,681
+¡La rubia de allí!
+
+302
+00:20:47,921 --> 00:20:50,574
+¡Vamos! Tal vez, tengamos que
+tener una charla con el gerente.
+
+303
+00:20:58,161 --> 00:21:00,241
+¡Bien, ahora está mejor!
+¡Buenas tardes!
+
+304
+00:21:03,801 --> 00:21:05,561
+- ¡Buen provecho!
+- ¡Muchas gracias!
+
+305
+00:21:05,721 --> 00:21:09,401
+Sólo tienes que ser bastante audaz.
+Y tendrás el mundo a tus pies.
+
+306
+00:21:10,881 --> 00:21:13,841
+¡Qué tarde! ¿Estás listo?
+
+307
+00:21:14,001 --> 00:21:15,861
+- ¡Vamos!
+- Pero...
+
+308
+00:21:28,521 --> 00:21:30,401
+¿A dónde vamos?
+
+309
+00:21:41,681 --> 00:21:43,161
+¡Entren!
+
+310
+00:21:43,881 --> 00:21:45,561
+¡Vamos!
+
+311
+00:21:58,161 --> 00:21:59,601
+¿Por qué lo trajiste?
+
+312
+00:21:59,761 --> 00:22:01,805
+Pero si no tienes idea
+si podemos confiar en él.
+
+313
+00:22:01,961 --> 00:22:04,601
+¡Cálmate!
+Ya viste lo que puede hacer.
+
+314
+00:22:12,681 --> 00:22:14,521
+La manejas tú.
+
+315
+00:22:16,000 --> 00:22:18,721
+Ahora no te vayas a hacer encima.
+La devolveremos más tarde.
+
+316
+00:22:36,921 --> 00:22:38,241
+¡Nunca te ves bien!
+
+317
+00:22:41,761 --> 00:22:43,401
+¿Para qué va él?
+
+318
+00:22:43,561 --> 00:22:45,537
+- Sí, porque te quedarás aquí.
+- Pensé que iría.
+
+319
+00:22:45,561 --> 00:22:47,881
+- ¿Qué van a hacer?
+- ¡No "van". Vamos!
+
+320
+00:22:48,041 --> 00:22:49,521
+¡Vamos, deprisa!
+
+321
+00:22:49,961 --> 00:22:52,841
+- ¡Muévanse!
+- ¡No era parte del plan!
+
+322
+00:22:57,201 --> 00:23:00,001
+- ¡Vamos! ¡Vámonos!
+- ¡Andando!
+
+323
+00:23:03,121 --> 00:23:04,801
+- ¡Buena suerte!
+- ¿No vienes?
+
+324
+00:23:04,961 --> 00:23:07,161
+¡No soy suicida!
+
+325
+00:23:08,241 --> 00:23:11,001
+¡Ya vamos, muchacho!
+
+326
+00:23:20,361 --> 00:23:22,521
+<i>La identificación era un simple
+pedazo de cartón.</i>
+
+327
+00:23:22,681 --> 00:23:25,401
+<i>Cinco minutos de PhotoShop,
+dos minutos en la fotocopiadora.</i>
+
+328
+00:23:25,561 --> 00:23:27,321
+<i>Cualquier tarado podría hacerlo.</i>
+
+329
+00:23:27,881 --> 00:23:29,521
+¿Identificación?
+
+330
+00:23:32,321 --> 00:23:35,161
+Es Ole Thurgen. ¡Ole Thurgen!
+
+331
+00:23:35,321 --> 00:23:37,801
+¿Camarada del Frente Popular Danés?
+
+332
+00:23:37,961 --> 00:23:40,001
+Ole... Ole Thurgen.
+
+333
+00:23:40,361 --> 00:23:42,321
+¡Es uno de los expositores!
+
+334
+00:23:42,481 --> 00:23:44,041
+De Copenhague.
+
+335
+00:23:44,201 --> 00:23:46,081
+Del Frente Popular Danés.
+
+336
+00:23:59,521 --> 00:24:02,000
+¿Qué tiene que ver todo esto
+con la piratería informática?
+
+337
+00:24:03,281 --> 00:24:06,201
+La computadora de la presentación
+está conectada a otra red Wi-Fi.
+
+338
+00:24:06,202 --> 00:24:08,080
+NBD: POR UNA ALEMANIA MEJOR
+
+339
+00:24:09,081 --> 00:24:10,801
+- ¡Y ésa es tu tarea!
+- ¡No!
+
+340
+00:24:10,961 --> 00:24:14,481
+No lo olvides.
+¡La audacia da sus frutos!
+
+341
+00:24:17,681 --> 00:24:19,881
+¡Mierda...! ¡Mierda...! ¿Qué...?
+
+342
+00:24:20,041 --> 00:24:21,601
+¿Qué otra red?
+
+343
+00:24:27,441 --> 00:24:28,761
+No confío en el muchachito.
+
+344
+00:24:29,121 --> 00:24:31,035
+No confías en nadie.
+Ni siquiera en ti mismo.
+
+345
+00:24:32,361 --> 00:24:34,121
+¡Escucha! Lo dicen en los foros.
+
+346
+00:24:34,281 --> 00:24:37,880
+La BND tiene espías en todas partes.
+Están entre nosotros, ¿entiendes?
+
+347
+00:24:37,881 --> 00:24:40,461
+Creo que te pusieron algo
+en la Crème Brûlée de niño.
+
+348
+00:24:46,843 --> 00:24:48,674
+NBD: POR UNA ALEMANIA MEJOR
+
+349
+00:25:10,000 --> 00:25:12,833
+NBD: ALIANZA NACIONAL
+
+350
+00:25:26,801 --> 00:25:28,881
+Soy invisible.
+
+351
+00:25:29,641 --> 00:25:31,881
+Soy invisible.
+
+352
+00:25:32,401 --> 00:25:34,561
+Soy invisible.
+
+353
+00:25:52,876 --> 00:25:54,810
+REDES WI-FI:
+ADOLF HITLER SE MONTÓ A MI PERRA
+
+354
+00:25:54,811 --> 00:25:55,971
+CONSULTANDO DIRECCIÓN IP
+
+355
+00:26:20,881 --> 00:26:22,521
+¡Bien, hijos de puta!
+
+356
+00:26:22,681 --> 00:26:24,160
+Es hora para un poco de blasfemia.
+
+357
+00:26:32,121 --> 00:26:33,441
+<i>Queridos camaradas...</i>
+
+358
+00:26:34,161 --> 00:26:37,041
+Ahora les presentaremos
+nuestro nuevo anuncio de campaña.
+
+359
+00:26:39,681 --> 00:26:41,281
+¡Gracias, gracias!
+
+360
+00:26:41,441 --> 00:26:44,081
+Una flamita que se extenderá
+como fuego salvaje...
+
+361
+00:26:44,241 --> 00:26:46,801
+en todos lo corazones alemanes.
+
+362
+00:26:53,521 --> 00:26:54,961
+¡Veamos!
+
+363
+00:26:59,081 --> 00:27:00,401
+¡No lo puedo creer!
+
+364
+00:27:09,841 --> 00:27:11,281
+¡Calma amigos, calma!
+
+365
+00:27:13,681 --> 00:27:16,201
+- ¡Corta! ¡Corta!
+- ¡Sí, por supuesto!
+
+366
+00:27:24,201 --> 00:27:25,681
+¡Ahí vienen los trogloditas!
+
+367
+00:27:25,841 --> 00:27:28,081
+- ¡La puta madre! ¡Mierda!
+- Stephan, ¿y las llaves?
+
+368
+00:27:28,241 --> 00:27:30,328
+- No las tengo.
+- ¿Quién tiene las llaves? ¡Paul!
+
+369
+00:27:30,481 --> 00:27:32,857
+- ¡Yo no tengo las llaves!
+- ¿Quién mierda tiene las llaves?
+
+370
+00:27:32,881 --> 00:27:36,041
+¡Yo no tengo las llaves!
+Yo... No tengo...
+
+371
+00:27:37,241 --> 00:27:38,881
+¡Te voy a romper el culo!
+
+372
+00:27:40,641 --> 00:27:42,041
+¡Vamos, arranca! ¡Hazlo ya!
+
+373
+00:27:42,201 --> 00:27:43,641
+¡El motor de mierda no arranca!
+
+374
+00:27:52,028 --> 00:27:53,996
+¡Ustedes ya están muertos!
+
+375
+00:27:55,561 --> 00:27:58,161
+<i>Así fue nuestro primer
+trabajo juntos.</i>
+
+376
+00:27:58,321 --> 00:27:59,961
+<i>El nacimiento de algo grande.</i>
+
+377
+00:28:01,401 --> 00:28:03,561
+<i>Y de lo que yo, ya era una parte.</i>
+
+378
+00:28:03,562 --> 00:28:05,440
+PERDÓN
+
+379
+00:28:05,441 --> 00:28:08,081
+¿Y cómo podría saber
+que lo que me estás contando...
+
+380
+00:28:08,241 --> 00:28:09,761
+es verdad?
+
+381
+00:28:13,921 --> 00:28:16,841
+1704736212.
+
+382
+00:28:17,001 --> 00:28:18,321
+¿Perdón?
+
+383
+00:28:18,481 --> 00:28:20,361
+Tu número danés de seguridad social.
+
+384
+00:28:20,961 --> 00:28:22,521
+Nacida en Frederikssund.
+
+385
+00:28:22,681 --> 00:28:25,721
+Estudiaste en Alemania.
+Te graduaste como la mejor del año.
+
+386
+00:28:25,881 --> 00:28:29,161
+Investigadora en jefe del Centro
+Europeo de Cyber-crímenes en La Haya.
+
+387
+00:28:29,321 --> 00:28:31,137
+Dos cuentas bancarias.
+Una en el Banco Danés.
+
+388
+00:28:31,161 --> 00:28:33,561
+Otra en el Banco Holandés Direkt.
+
+389
+00:28:33,721 --> 00:28:36,161
+En tus tiempos de estudiante,
+tuviste un aborto.
+
+390
+00:28:37,201 --> 00:28:39,841
+Desde entonces,
+no pudiste tener más hijos.
+
+391
+00:28:40,001 --> 00:28:43,521
+Debido a una rara enfermedad
+del útero.
+
+392
+00:28:44,961 --> 00:28:46,681
+Tus colegas te consideran fría.
+
+393
+00:28:48,081 --> 00:28:50,321
+Yo te considero solitaria.
+
+394
+00:28:55,841 --> 00:28:57,407
+<i>Necesitábamos una oficina central...</i>
+
+395
+00:28:57,521 --> 00:28:59,601
+<i>y la casa de mi abuela era
+el lugar perfecto.</i>
+
+396
+00:28:59,961 --> 00:29:02,239
+Me recuerda a los viejos tiempos.
+
+397
+00:29:02,240 --> 00:29:04,281
+Chaos Computer Club... ¡Glorioso!
+
+398
+00:29:05,881 --> 00:29:08,001
+Sí... Un millón de reproducciones.
+
+399
+00:29:08,921 --> 00:29:10,241
+¡Sí. Sí!
+
+400
+00:29:11,921 --> 00:29:13,361
+Necesitamos un nombre.
+
+401
+00:29:13,521 --> 00:29:16,241
+Tenemos que crear una marca.
+Tenemos que ser famosos.
+
+402
+00:29:16,401 --> 00:29:19,041
+Generar exceso de atención
+es contraproducente.
+
+403
+00:29:19,401 --> 00:29:21,737
+- Mejor quedar fuera del radar.
+- ¡A la mierda con el radar!
+
+404
+00:29:21,761 --> 00:29:24,321
+Las marcas son importantes,
+como Anonymous o LulzSec.
+
+405
+00:29:24,801 --> 00:29:26,121
+- Como MRX.
+- Como MRX.
+
+406
+00:29:26,801 --> 00:29:28,521
+¿Están mal de la cabeza?
+
+407
+00:29:31,361 --> 00:29:33,681
+<i>Max tuvo una idea.</i>
+
+408
+00:29:33,682 --> 00:29:36,457
+<i>Y cuando Max tenía una idea,
+no había nada que pudiera detenerlo.</i>
+
+409
+00:29:36,481 --> 00:29:37,801
+¡Bingo!
+
+410
+00:29:38,281 --> 00:29:39,601
+¿Listo?
+
+411
+00:29:40,241 --> 00:29:42,721
+<i>Este payasito es feliz y gordo.</i>
+
+412
+00:29:42,881 --> 00:29:44,921
+Este payasito lleva puesta
+una gran gorra roja.
+
+413
+00:29:45,081 --> 00:29:47,481
+Este payasito es grande y fuerte.
+
+414
+00:29:47,641 --> 00:29:49,761
+Este payasito es pequeño y débil.
+
+415
+00:29:49,921 --> 00:29:53,641
+Pero éste de aquí,
+hace los trucos más divertidos.
+
+416
+00:29:53,801 --> 00:29:56,841
+¡Oigan! ¡Perdonen, pero no voy
+a participar más de esta mierda!
+
+417
+00:29:57,001 --> 00:29:59,306
+- ¡Sácate el palo del culo de una vez!
+- ¡Sácatelo tú!
+
+418
+00:29:59,441 --> 00:30:01,441
+- Sí, no hay problema.
+- ¡Demando un votación!
+
+419
+00:30:01,601 --> 00:30:03,401
+De acuerdo, ¿quién está a favor?
+
+420
+00:30:08,601 --> 00:30:10,441
+Bien, todavía necesitamos un nombre.
+
+421
+00:30:10,601 --> 00:30:13,361
+¿Qué tal CLAY?
+
+422
+00:30:13,521 --> 00:30:15,577
+Los payasos se ríen de ti.
+<i>(Clowns Laughing At You)</i>
+
+423
+00:30:15,601 --> 00:30:18,521
+Porque se trata de diversión y
+debido a las máscaras.
+
+424
+00:30:20,001 --> 00:30:21,441
+¿CLAY?
+
+425
+00:30:24,241 --> 00:30:26,281
+Se podría reinterpretar
+de muchas maneras.
+
+426
+00:30:26,601 --> 00:30:28,281
+¡Por CLAY!
+
+427
+00:30:31,761 --> 00:30:33,321
+¡Paul!
+
+428
+00:30:35,281 --> 00:30:36,921
+¡Por CLAY!
+
+429
+00:30:42,801 --> 00:30:46,881
+<i>El siguiente trabajo de CLAY
+fue un saludito al mundo financiero.</i>
+
+430
+00:31:06,281 --> 00:31:07,601
+¡Ta-chán!
+
+431
+00:31:15,961 --> 00:31:17,601
+¡Hazlo!
+
+432
+00:31:22,761 --> 00:31:24,361
+<i>La evolución económica en Asia...</i>
+
+433
+00:31:24,362 --> 00:31:27,681
+<i>provocó, en Wall Street,
+un mal comienzo de semana.</i>
+
+434
+00:31:27,682 --> 00:31:30,361
+<i>El impacto en la Bolsa Alemana
+es significativamente menor.</i>
+
+435
+00:31:30,362 --> 00:31:34,441
+<i>Inversores y empresas alemanes
+aprovechan la coyuntura robusta.</i>
+
+436
+00:31:34,442 --> 00:31:35,921
+<i>Y...</i>
+
+437
+00:31:36,081 --> 00:31:38,401
+<i>Y también hoy el índice DAX...</i>
+
+438
+00:31:38,561 --> 00:31:40,441
+<i>sigue manteniendo picos elevados.</i>
+
+439
+00:31:40,881 --> 00:31:43,521
+¡Sí!
+
+440
+00:31:43,681 --> 00:31:45,986
+Habíamos probado sangre.
+Nuestro siguiente objetivo...
+
+441
+00:31:46,121 --> 00:31:47,681
+fue una gran farmacéutica.
+
+442
+00:32:01,681 --> 00:32:05,440
+ESTAMOS MATANDO ANIMALES
+
+443
+00:32:05,441 --> 00:32:06,921
+¡Hermoso!
+
+444
+00:32:09,281 --> 00:32:10,721
+¡Sí!
+
+445
+00:32:10,881 --> 00:32:13,761
+<i>Max tenía razón. Cuanto más audaz
+eras, más podías lograr.</i>
+
+446
+00:32:13,921 --> 00:32:16,139
+<i>Saboteábamos todo lo que
+teníamos a nuestro alcance.</i>
+
+447
+00:32:16,201 --> 00:32:18,000
+<i>El Ritalin nos mantenía despiertos.</i>
+
+448
+00:32:18,001 --> 00:32:20,000
+<i>No tomábamos en serio
+a nada ni a nadie.</i>
+
+449
+00:32:20,001 --> 00:32:21,507
+SPIEGEL: CLAY DENUNCIA
+EXPERIMENTOS EN ANIMALES
+
+450
+00:32:21,508 --> 00:32:22,892
+BILD: HACKERS SABOTEAN
+CONFERENCIA DE LA NBD
+
+451
+00:32:22,893 --> 00:32:25,225
+- CLAY, EL NUEVO FENÓMENO
+- ¡Ey, hay un vídeo nuevo de CLAY!
+
+452
+00:32:25,226 --> 00:32:29,200
+GRUPO DE HACKERS SABOTEA
+SISTEMA DE PEDIDOS EN LÍNEA
+
+453
+00:32:29,800 --> 00:32:32,930
+CLAY SABOTEA PLATAFORMA PORNO
+
+454
+00:32:34,406 --> 00:32:35,606
+¡Oye, Oskar, ése eres tú!
+
+455
+00:32:35,607 --> 00:32:39,000
+CLAY MANIPULA DIARIO EN LÍNEA
+¿ZOMBIS EN ALEMANIA?
+
+456
+00:32:39,001 --> 00:32:43,000
+CLAY SABOTEA AL GIGANTE DE LOS MUEBLES
+
+457
+00:32:43,001 --> 00:32:46,108
+CLAY GANA POPULARIDAD
+
+458
+00:32:46,109 --> 00:32:47,735
+HACK3D: CLAY LO HIZO POSIBLE
+
+459
+00:32:48,000 --> 00:32:51,085
+CLAY SABOTEA SU PROPIO CAMINO A LA FAMA
+
+460
+00:32:51,086 --> 00:32:54,281
+<i>Una vez más y a la vista,
+nos muestran cuán insegura es la red.</i>
+
+461
+00:32:54,441 --> 00:32:55,897
+<i>¿Quién se esconde tras
+esa mascara?</i>
+
+462
+00:32:55,921 --> 00:32:58,041
+<i>¿Se trata de una organización
+criminal?</i>
+
+463
+00:32:58,201 --> 00:33:00,761
+<i>¿O simplemente de un grupo
+de adolescentes púberes?</i>
+
+464
+00:33:14,121 --> 00:33:16,441
+¡Oye, Marie!
+
+465
+00:33:19,561 --> 00:33:21,041
+¡Benjamin!
+
+466
+00:33:21,921 --> 00:33:23,521
+¡Hola!
+
+467
+00:33:23,841 --> 00:33:25,161
+¿Ahora trabajas aquí?
+
+468
+00:33:25,641 --> 00:33:27,241
+¿Yo? ¡No!
+
+469
+00:33:28,681 --> 00:33:30,441
+¿Y tú?
+
+470
+00:33:32,721 --> 00:33:34,982
+Estoy en la búsqueda de la
+punta final del arco iris.
+
+471
+00:33:35,961 --> 00:33:37,681
+<i>¿Marie? ¿Vienes?</i>
+
+472
+00:33:41,401 --> 00:33:43,961
+Nuestros encuentros secretos
+tienen que terminar.
+
+473
+00:33:44,121 --> 00:33:47,201
+Nuestro secreto podría ser descubierto.
+
+474
+00:33:51,701 --> 00:33:54,721
+¡Oye, eres realmente patético!
+
+475
+00:33:54,881 --> 00:33:57,881
+¡Oye, para ti es fácil! Eres...
+
+476
+00:33:58,041 --> 00:33:59,921
+¡Eres diferente!
+¡La gente te escucha!
+
+477
+00:34:00,481 --> 00:34:02,441
+¡Eres genial!
+
+478
+00:34:04,201 --> 00:34:06,161
+Tal vez, tengas razón.
+
+479
+00:34:08,881 --> 00:34:11,761
+¡Observa y aprende!
+
+480
+00:34:16,961 --> 00:34:18,361
+¡Hola, chicas!
+
+481
+00:34:25,481 --> 00:34:27,401
+Cuando la vida te da limones,
+
+482
+00:34:27,561 --> 00:34:29,921
+pide sal y tequila.
+
+483
+00:34:35,001 --> 00:34:36,801
+<i>Max tenía altísima autoestima.</i>
+
+484
+00:34:36,961 --> 00:34:40,481
+<i>Pero su humor podía cambiar
+en segundos.</i>
+
+485
+00:34:40,641 --> 00:34:43,401
+<i>Durante semanas, esperó que MRX
+tuviera alguna...</i>
+
+486
+00:34:43,561 --> 00:34:45,001
+<i>reacción sobre CLAY.</i>
+
+487
+00:34:45,161 --> 00:34:48,201
+<i>Quería el reconocimiento
+de su gran ídolo.</i>
+
+488
+00:34:48,945 --> 00:34:52,280
+<i>Si quieres estar entre los grandes,
+necesitas tener más huevos.</i>
+
+489
+00:34:52,281 --> 00:34:54,112
+<i>- ¿Y qué hay con CLAY?
+- ¿Quién es CLAY?</i>
+
+490
+00:34:58,961 --> 00:35:00,657
+¡Somos todos unos fracasados de mierda!
+
+491
+00:35:00,681 --> 00:35:03,241
+¡Somos unos fracasados de mierda!
+
+492
+00:35:03,401 --> 00:35:06,561
+<i>Pero a MRX no le importábamos
+una mierda en absoluto.</i>
+
+493
+00:35:06,721 --> 00:35:09,841
+<i>Ahí afuera eran otros los grandes.</i>
+
+494
+00:35:10,441 --> 00:35:13,681
+<i>Aproximadamente en ese momento,
+es cuando entras en escena.</i>
+
+495
+00:35:15,481 --> 00:35:17,617
+<i>Y ahora le estoy dando
+la palabra a Hanne Lindberg,</i>
+
+496
+00:35:17,641 --> 00:35:19,685
+<i>investigadora en jefe de la
+Comisión Especial...</i>
+
+497
+00:35:19,841 --> 00:35:21,481
+<i>de Cyber-crimen de la Europol.</i>
+
+498
+00:35:21,641 --> 00:35:24,081
+<i>Ayer a la noche,
+hackers atacaron los servidores...</i>
+
+499
+00:35:24,241 --> 00:35:27,241
+<i>del Banco Central Europeo
+de Frankfurt.</i>
+
+500
+00:35:27,401 --> 00:35:30,521
+<i>Se presume que son
+los mismos hackers...</i>
+
+501
+00:35:30,681 --> 00:35:34,601
+<i>que están detrás del ataque a los
+servidores de la Fuerzas Armadas.</i>
+
+502
+00:35:34,761 --> 00:35:36,081
+<i>Se autodenominan Fr13nds.</i>
+
+503
+00:35:36,241 --> 00:35:38,201
+<i>Estamos hablando de
+de crímenes organizados.</i>
+
+504
+00:35:38,361 --> 00:35:39,817
+<i>No son sólo algunos mocosos Nerds.</i>
+
+505
+00:35:39,841 --> 00:35:42,161
+Fr13nds es parte de la Cyber-mafia rusa.
+
+506
+00:35:42,321 --> 00:35:46,121
+<i>Han saboteado, en los últimos años,
+un montón de objetivos internacionales.</i>
+
+507
+00:35:46,281 --> 00:35:49,041
+El grupo tiene cuatro seudónimos.
+Tres de los cuales son:
+
+508
+00:35:49,201 --> 00:35:51,361
+<i>SecDet, Towboat y Krypton.</i>
+
+509
+00:35:51,521 --> 00:35:53,161
+El último aún es desconocido.
+
+510
+00:35:53,321 --> 00:35:56,441
+Los datos robados se venden
+en las así llamadas "Darknets".
+
+511
+00:35:56,601 --> 00:35:59,621
+El negocio es controlado
+por la Cyber-mafia rusa.
+
+512
+00:35:59,622 --> 00:36:00,979
+Según investigaciones,
+al menos...
+
+513
+00:36:01,004 --> 00:36:02,840
+un componente de Fr13nds
+operaría desde Berlín.
+
+514
+00:36:02,841 --> 00:36:04,721
+Nuestra Comisión Especial
+aquí coordina...
+
+515
+00:36:04,722 --> 00:36:08,521
+<i>las investigaciones con Europol. Nadie
+conoce a Fr13nds, sus procedimientos...</i>
+
+516
+00:36:08,522 --> 00:36:11,841
+<i>y estilo organizacional,</i>
+mejor que Hanne Lindberg.
+
+517
+00:36:12,001 --> 00:36:14,521
+¿Es cierto que estás tras los
+Fr13nds desde hace 3 años?
+
+518
+00:36:14,681 --> 00:36:17,641
+- ¿Hasta el momento sin éxito?
+- Sí.
+
+519
+00:36:19,161 --> 00:36:21,281
+Bien. ¿Alguna pregunta más?
+
+520
+00:36:21,561 --> 00:36:22,881
+Bien.
+
+521
+00:36:25,321 --> 00:36:26,921
+¡Hanne!
+
+522
+00:36:30,081 --> 00:36:34,321
+Solo quería decir...
+Bien... Me alegra volverte a ver.
+
+523
+00:36:34,761 --> 00:36:37,761
+- Ya hace mucho tiempo.
+- Espero que no haya problemas.
+
+524
+00:36:39,561 --> 00:36:41,081
+No.
+
+525
+00:36:41,641 --> 00:36:44,721
+No, me alegra que trabajemos juntos.
+
+526
+00:36:45,801 --> 00:36:47,361
+¡Bien!
+
+527
+00:36:49,481 --> 00:36:51,481
+Una cosa más...
+
+528
+00:36:52,601 --> 00:36:55,641
+Nadie tiene que saber
+que tuvimos una relación.
+
+529
+00:36:55,801 --> 00:36:59,001
+La gente empieza a hablar y
+pierde el foco.
+
+530
+00:37:03,521 --> 00:37:05,601
+<i>Mientras ibas tras Fr13nds,</i>
+
+531
+00:37:05,761 --> 00:37:08,370
+<i>Max trataba de deshacerse de la
+frustración que le causó MRX.</i>
+
+532
+00:37:19,521 --> 00:37:22,481
+¡Sí! ¡Sí!
+
+533
+00:37:23,241 --> 00:37:25,321
+¡Sí!
+
+534
+00:37:30,441 --> 00:37:32,081
+¿Quieren dar una vueltita?
+
+535
+00:37:32,241 --> 00:37:35,121
+<i>Max y Stephan tomaron prestado
+uno de los juguetes de Paul y...</i>
+
+536
+00:37:35,681 --> 00:37:38,961
+<i>manipularon las líneas telefónicas
+de un concurso de radio.</i>
+
+537
+00:37:39,561 --> 00:37:41,761
+<i>Interrumpieron todas las
+líneas menos una.</i>
+
+538
+00:37:41,921 --> 00:37:44,321
+<i>Para que Max pudiera comunicarse.</i>
+
+539
+00:37:44,481 --> 00:37:46,401
+¡Hola! Me llamo Benjamin Engel.
+
+540
+00:37:46,561 --> 00:37:50,001
+La respuesta correcta es B,
+Ottmar Hitzfeld.
+
+541
+00:37:55,801 --> 00:37:59,001
+¿Estás loco?
+¿Qué tiene que ver con CLAY?
+
+542
+00:37:59,161 --> 00:38:02,041
+¿Qué mensaje de mierda están dejando
+si roban un Porsche?
+
+543
+00:38:02,201 --> 00:38:04,636
+¡No te sorprendas!
+¡No existen más los Renault de mierda!
+
+544
+00:38:06,561 --> 00:38:08,681
+Los superhéroes necesitan
+autos de superhéroes.
+
+545
+00:38:08,841 --> 00:38:10,361
+- ¡Exacto!
+- Además, no lo...
+
+546
+00:38:10,521 --> 00:38:12,441
+robamos, lo ganamos.
+
+547
+00:38:12,601 --> 00:38:14,961
+- ¡Por favor!
+- ¡Olvídalo!
+
+548
+00:38:43,761 --> 00:38:46,481
+¡Jean-Paul, te amo!
+
+549
+00:38:46,641 --> 00:38:47,961
+¡Aquí!
+
+550
+00:38:49,000 --> 00:38:50,881
+PATÉAME EL CULO
+
+551
+00:38:53,241 --> 00:38:55,081
+¡Sí!
+
+552
+00:38:55,241 --> 00:38:56,561
+¡Sí!
+
+553
+00:38:57,081 --> 00:38:59,001
+- ¡Sí!
+- ¡Sí!
+
+554
+00:39:03,281 --> 00:39:04,601
+- ¡Sí!
+- ¡Sí!
+
+555
+00:39:04,761 --> 00:39:07,281
+¡Sí! ¡Sí!
+
+556
+00:39:15,121 --> 00:39:16,921
+¡Max, mira!
+
+557
+00:39:19,281 --> 00:39:21,201
+¡Disculpen, chicas!
+
+558
+00:39:21,361 --> 00:39:23,721
+¡Llegamos un poco tarde!
+
+559
+00:39:43,001 --> 00:39:46,461
+Los chicos son como el Windows.
+Tardan en arrancar.
+
+560
+00:39:49,721 --> 00:39:51,720
+- Bien, vamos. No sean tímidos.
+- ¡Por una noche loca!
+
+561
+00:39:51,721 --> 00:39:53,161
+- ¡Salud!
+- ¡Salud!
+
+562
+00:40:51,761 --> 00:40:53,441
+Puedes ser quién quieras...
+
+563
+00:40:54,441 --> 00:40:56,001
+Y cuando lo entiendas,
+
+564
+00:40:56,361 --> 00:40:58,681
+el mundo estará a tus pies.
+
+565
+00:41:08,121 --> 00:41:10,360
+Realmente no habrás hecho nada,
+
+566
+00:41:10,361 --> 00:41:12,921
+hasta que no encuentres
+tu desafío final.
+
+567
+00:41:13,081 --> 00:41:16,415
+Nuestro pequeño Benjamin,
+aquí presente, por ejemplo...
+
+568
+00:41:16,440 --> 00:41:18,225
+tiene un potencial increíble.
+
+569
+00:41:18,361 --> 00:41:20,041
+Pero no lo usa.
+
+570
+00:41:20,521 --> 00:41:21,841
+Se esconde detrás de otros.
+
+571
+00:41:22,521 --> 00:41:24,361
+No abre la boca para nada.
+
+572
+00:41:24,841 --> 00:41:29,281
+Pero si siempre esperas que alguien te
+de una mano, nunca llegarás muy lejos.
+
+573
+00:41:29,441 --> 00:41:32,050
+La mayoría de la gente sólo
+sigue las reglas hasta el límite.
+
+574
+00:41:44,641 --> 00:41:46,921
+Pero para mí no es suficiente.
+
+575
+00:41:50,601 --> 00:41:52,281
+<i>Max tenía razón.</i>
+
+576
+00:41:52,441 --> 00:41:54,094
+<i>Tenía que cambiar algo
+definitivamente.</i>
+
+577
+00:42:24,521 --> 00:42:26,521
+- ¿Benjamin?
+- ¡Hola!
+
+578
+00:42:44,961 --> 00:42:46,801
+Aprobé el examen.
+
+579
+00:42:46,961 --> 00:42:48,401
+¡Genial!
+
+580
+00:42:50,041 --> 00:42:52,041
+¿Y ahora qué vas a hacer?
+
+581
+00:42:53,201 --> 00:42:56,201
+¿Y sabes por qué reprobé
+los exámenes anteriores?
+
+582
+00:42:56,761 --> 00:42:58,241
+No.
+
+583
+00:42:58,961 --> 00:43:01,121
+Contesté las preguntas mal
+a propósito.
+
+584
+00:43:04,401 --> 00:43:06,081
+¿Por qué?
+
+585
+00:43:06,361 --> 00:43:08,281
+Hay muchas posibilidades ahí afuera.
+
+586
+00:43:08,841 --> 00:43:11,320
+Tenía la sensación de que todo
+quedaría tallado en piedra,
+
+587
+00:43:11,361 --> 00:43:13,401
+si aprobaba los exámenes.
+
+588
+00:43:13,561 --> 00:43:16,641
+Como si todas las puertas
+se cerraran para siempre.
+
+589
+00:43:17,521 --> 00:43:20,721
+Pero ahora me decidí por una puerta.
+
+590
+00:43:25,441 --> 00:43:27,007
+¿Por qué estás manejando un Porsche?
+
+591
+00:43:30,361 --> 00:43:31,721
+Soy el empleado del mes.
+
+592
+00:43:38,001 --> 00:43:39,921
+Tal vez, sea también un superhéroe...
+
+593
+00:43:40,081 --> 00:43:42,881
+y éste sea mi auto de superhéroe.
+
+594
+00:43:43,161 --> 00:43:44,481
+Sí.
+
+595
+00:43:44,641 --> 00:43:46,321
+Tal vez.
+
+596
+00:43:48,841 --> 00:43:50,161
+<i>Vamos.</i>
+
+597
+00:43:50,641 --> 00:43:52,721
+<i>Cree en ti.</i>
+
+598
+00:43:53,161 --> 00:43:54,961
+<i>Sé como Max.</i>
+
+599
+00:43:55,121 --> 00:43:57,161
+<i>La audacia da sus frutos.</i>
+
+600
+00:44:01,041 --> 00:44:02,641
+<i>¡Mierda!</i>
+
+601
+00:44:08,121 --> 00:44:10,161
+Creo que es mejor que vuelva.
+
+602
+00:44:19,281 --> 00:44:21,521
+Le queda bien a un Porsche.
+
+603
+00:44:30,281 --> 00:44:33,241
+¡Mierda! ¡Mierda! ¡Mierda! ¡Mierda!
+
+604
+00:44:42,041 --> 00:44:44,121
+¡Pero, miren a quién tenemos aquí!
+
+605
+00:44:44,281 --> 00:44:46,281
+El pájaro de la pizza.
+
+606
+00:44:51,881 --> 00:44:54,241
+¡Aleja tus manos de Marie!
+
+607
+00:44:58,121 --> 00:45:00,721
+<i>Nada había cambiado.</i>
+
+608
+00:45:08,281 --> 00:45:11,321
+- ¿Todo bien?
+- No preguntes.
+
+609
+00:45:13,101 --> 00:45:14,193
+MENSAJE DE MRX
+
+610
+00:45:14,401 --> 00:45:16,681
+¡Escribió MRX!
+
+611
+00:45:17,081 --> 00:45:19,921
+<i>MRX nunca había dicho
+una sola palabra sobre CLAY.</i>
+
+612
+00:45:20,081 --> 00:45:21,401
+<i>Hasta este momento.</i>
+
+613
+00:45:22,945 --> 00:45:25,236
+Tengo un regalo para ustedes.
+
+614
+00:45:25,521 --> 00:45:28,681
+<i>Delante, teníamos el archivo
+confidencial de la Comisión Especial...</i>
+
+615
+00:45:28,841 --> 00:45:31,441
+<i>de Cyber-crimen.
+El que le habías enviado a Europol.</i>
+
+616
+00:45:33,721 --> 00:45:35,801
+<i>Había un párrafo marcado sobre CLAY.</i>
+
+617
+00:45:35,961 --> 00:45:37,401
+"Este grupo inofensivo,"
+
+618
+00:45:37,561 --> 00:45:40,401
+"CLAY, no juega en las grandes ligas."
+
+619
+00:45:40,841 --> 00:45:42,921
+<i>El paquete tenía sólo un propósito.</i>
+
+620
+00:45:43,081 --> 00:45:46,321
+<i>Quería dejarnos en claro que
+CLAY, a sus ojos, no era más...</i>
+
+621
+00:45:46,481 --> 00:45:48,361
+<i>que un montón de bebés.</i>
+
+622
+00:45:49,361 --> 00:45:50,921
+¡La puta madre!
+
+623
+00:45:55,801 --> 00:45:58,761
+¡Acabaremos con el tarado!
+¡Haremos el mejor ataque de todos!
+
+624
+00:46:02,521 --> 00:46:04,241
+Podríamos sabotear un gran banco.
+
+625
+00:46:04,401 --> 00:46:07,137
+¡Exacto! Podríamos mover dinero a las
+cuentas de organizaciones humanitarias.
+
+626
+00:46:07,161 --> 00:46:10,001
+¡Basura! Necesitamos un
+trabajo, pero que sea muy grande.
+
+627
+00:46:10,161 --> 00:46:12,041
+Algo que eleve a CLAY hasta el Olimpo.
+
+628
+00:46:13,001 --> 00:46:15,601
+- La BND.
+- ¿Qué?
+
+629
+00:46:15,761 --> 00:46:17,321
+La BND.
+
+630
+00:46:19,881 --> 00:46:23,441
+El gran rey...
+El Servicio Secreto Alemán.
+
+631
+00:46:24,041 --> 00:46:26,001
+¿Tienes el culo abierto o qué?
+
+632
+00:46:26,321 --> 00:46:29,061
+- ¡Basura! Es imposible de sabotear.
+- Ningún sistema es seguro.
+
+633
+00:46:29,361 --> 00:46:31,601
+La audacia da sus frutos.
+
+634
+00:46:44,361 --> 00:46:46,801
+<i>El ataque a la BND
+sería el más complejo...</i>
+
+635
+00:46:46,961 --> 00:46:49,241
+<i>de todos los que habíamos hecho.</i>
+
+636
+00:47:26,281 --> 00:47:27,761
+¡Bingo!
+
+637
+00:47:35,644 --> 00:47:37,475
+QUERIDA GERDI: ¡FELIZ CUMPLEAÑOS!
+
+638
+00:47:38,241 --> 00:47:39,681
+<i>¡Sí!</i>
+
+639
+00:47:42,881 --> 00:47:45,601
+Para: Gerdi.
+De: Sabine.
+
+640
+00:47:46,321 --> 00:47:48,881
+- Bien, aquí vamos, gatito.
+<i>- Con el cebo correcto,</i>
+
+641
+00:47:50,841 --> 00:47:52,281
+<i>puedes pescar cualquier pez.</i>
+
+642
+00:47:56,331 --> 00:47:57,923
+¡GERDI, TIENES QUE VERLOS!
+
+643
+00:47:59,081 --> 00:48:01,561
+<i>Sin saberlo,
+Gerdi nos había dado acceso.</i>
+
+644
+00:48:06,041 --> 00:48:07,681
+¡Sí!
+
+645
+00:48:09,441 --> 00:48:11,721
+<i>Pero desde su computadora
+no teníamos acceso...</i>
+
+646
+00:48:11,881 --> 00:48:13,201
+<i>al servidor principal.</i>
+
+647
+00:48:13,361 --> 00:48:15,841
+<i>Sin embargo,
+Gerdi fue de gran ayuda.</i>
+
+648
+00:48:16,001 --> 00:48:19,121
+<i>Gerdi era la responsable
+del personal de limpieza.</i>
+
+649
+00:48:19,281 --> 00:48:21,673
+<i>Y de la distribución de las
+tarjetas de acceso a la BND.</i>
+
+650
+00:48:21,801 --> 00:48:23,297
+¿Y aceptan una dirección
+de correo postal?
+
+651
+00:48:23,321 --> 00:48:25,801
+<i>Es el truco más viejo
+de todos los tiempos.</i>
+
+652
+00:48:25,961 --> 00:48:27,561
+¡Qué idiotas!
+
+653
+00:48:32,321 --> 00:48:34,601
+<i>Ya muchos trataron de
+sabotear la BND.</i>
+
+654
+00:48:34,761 --> 00:48:38,281
+<i>Pues no lo harás si sólo te quedas
+sentado delante de la computadora.</i>
+
+655
+00:48:41,801 --> 00:48:43,401
+¿Están listos?
+
+656
+00:49:10,000 --> 00:49:12,000
+DEPARTAMENTO DE CYBER-CRIMEN
+
+657
+00:49:40,300 --> 00:49:42,300
+SÓLO PERSONAL AUTORIZADO
+
+658
+00:50:00,481 --> 00:50:02,161
+¡Bingo!
+
+659
+00:50:06,481 --> 00:50:10,961
+2, 0, 4, 3, 8, 1, 7, 6, 3, 3.
+
+660
+00:50:28,850 --> 00:50:30,350
+VÍDEOS DE MONITOREO
+
+661
+00:50:32,053 --> 00:50:33,353
+¿REEMPLAZAR ARCHIVO?
+
+662
+00:50:58,601 --> 00:51:01,481
+- ¿Dónde está Benjamin?
+- ¡No tengo idea!
+
+663
+00:51:02,241 --> 00:51:04,281
+¿Pero dónde estuviste?
+
+664
+00:51:06,721 --> 00:51:08,641
+<i>Realmente lo habíamos hecho.</i>
+
+665
+00:51:13,921 --> 00:51:15,401
+<i>Fue como estar en el Olimpo.</i>
+
+666
+00:51:16,001 --> 00:51:17,521
+<i>No sólo lo habíamos escalado,</i>
+
+667
+00:51:17,681 --> 00:51:20,377
+<i>sino que también habíamos clavado
+nuestra bandera en la cumbre.</i>
+
+668
+00:51:22,921 --> 00:51:24,721
+<i>Y en cuanto a la BND...</i>
+
+669
+00:51:24,881 --> 00:51:28,161
+<i>Los empleados, a la mañana siguiente,
+experimentarían el shock de sus vidas.</i>
+
+670
+00:51:33,121 --> 00:51:34,801
+<i>¡Sí!</i>
+
+671
+00:51:36,201 --> 00:51:40,201
+¡LOS CLAY ESTUVIERON AQUÍ!
+¡NINGÚN SISTEMA ES SEGURO!
+
+672
+00:52:27,601 --> 00:52:29,721
+<i>Fue mi gran noche.</i>
+
+673
+00:53:26,401 --> 00:53:27,761
+¡Benjamin!
+
+674
+00:53:27,921 --> 00:53:29,361
+¡Abre!
+
+675
+00:53:29,521 --> 00:53:31,921
+- ¡Déjenme en paz!
+- ¡Mierda, déjanos entrar!
+
+676
+00:53:32,241 --> 00:53:34,681
+- Déjenlo en paz.
+- ¡No actúes como niño!
+
+677
+00:53:34,841 --> 00:53:36,281
+¡Y tú como un hijo de puta!
+
+678
+00:53:36,441 --> 00:53:38,841
+¡No eres nada sin nosotros!
+¡Un Don Nadie!
+
+679
+00:53:39,001 --> 00:53:40,881
+¡Oye Max! ¡Ya basta!
+
+680
+00:53:41,921 --> 00:53:43,801
+¡Perdámonos, vamos!
+
+681
+00:53:46,041 --> 00:53:47,921
+Un Don Nadie.
+
+682
+00:53:49,041 --> 00:53:51,001
+Un Don Nadie.
+
+683
+00:54:06,401 --> 00:54:08,161
+<i>Sin que los otros lo supieran,</i>
+
+684
+00:54:08,321 --> 00:54:11,241
+<i>había robado datos codificados
+del servidor de la BND.</i>
+
+685
+00:54:23,351 --> 00:54:24,551
+ENVIANDO ARCHIVOS
+
+686
+00:54:24,552 --> 00:54:26,649
+<i>Tengo un regalo para ti.</i>
+
+687
+00:54:30,859 --> 00:54:31,917
+ENVÍO COMPLETO
+
+688
+00:54:46,121 --> 00:54:47,521
+<i>Primero manipuló las impresoras,</i>
+
+689
+00:54:47,681 --> 00:54:50,481
+<i>por medio de un protocolo
+de comunicación central.</i>
+
+690
+00:54:50,641 --> 00:54:54,121
+<i>Después atravesó el Firewall y entró
+en nuestra red de máxima seguridad.</i>
+
+691
+00:54:54,281 --> 00:54:56,041
+Y robó información de nuestros archivos.
+
+692
+00:54:56,201 --> 00:55:01,721
+Nuestro sistema, imposible de sabotear,
+sólo resistió 2 minutos y 23 segundos.
+
+693
+00:55:01,881 --> 00:55:04,142
+Lo dices como si estuvieras
+contento por lo que pasó.
+
+694
+00:55:04,441 --> 00:55:06,881
+Quienquiera que lo haya hecho,
+es un genio.
+
+695
+00:55:07,041 --> 00:55:09,085
+<i>A las 3:08 de la madrugada
+entraron al edificio.</i>
+
+696
+00:55:09,241 --> 00:55:12,921
+<i>Borraron todos los vídeos y
+dejaron lo siguiente...</i>
+
+697
+00:55:17,161 --> 00:55:18,761
+NINGÚN SISTEMA ES SEGURO
+
+698
+00:55:20,401 --> 00:55:23,041
+<i>Pero todo tiene consecuencias.</i>
+
+699
+00:55:23,561 --> 00:55:25,841
+<i>Incluso un batir de alas.</i>
+
+700
+00:55:26,961 --> 00:55:28,841
+Estaba engrampado a su cuerpo.
+
+701
+00:55:30,281 --> 00:55:32,201
+Lo encontraron en el bosque.
+
+702
+00:55:32,561 --> 00:55:34,161
+<i>Moritz Lauer.</i>
+
+703
+00:55:34,321 --> 00:55:36,561
+<i>Mejor conocido como Krypton.</i>
+
+704
+00:55:47,481 --> 00:55:49,321
+¡Buenos días!
+
+705
+00:55:50,241 --> 00:55:52,801
+¡Afuera! ¡Salgan! ¡Todos! ¡Vamos!
+
+706
+00:55:52,961 --> 00:55:55,841
+¡Afuera!
+
+707
+00:55:56,001 --> 00:55:58,761
+- ¡Desaparezcan!
+- ¿Pero qué mierda? ¡Nos necesitas!
+
+708
+00:55:58,921 --> 00:56:00,361
+¿Qué? ¿Los necesito?
+
+709
+00:56:00,521 --> 00:56:02,641
+- ¿O tal vez tú me necesitas?
+- ¿Pero qué dices?
+
+710
+00:56:02,801 --> 00:56:05,881
+¿Sabes qué? ¡No eres nada!
+¡No eres más que un farsante de mierda!
+
+711
+00:56:06,361 --> 00:56:09,121
+¡Todo lo que sabes hacer,
+es usar y manipular a la gente!
+
+712
+00:56:18,481 --> 00:56:21,001
+¡Paren! ¡Paren!
+¡Paren! ¡Ya paren!
+
+713
+00:56:21,521 --> 00:56:22,921
+- ¡Paren!
+- ¡Cálmense de una vez!
+
+714
+00:56:23,081 --> 00:56:25,041
+- ¡Ya paren!
+- ¡Silencio!
+
+715
+00:56:25,881 --> 00:56:28,081
+<i>Hoy muy temprano,
+encontraron el cuerpo de un...</i>
+
+716
+00:56:28,241 --> 00:56:31,121
+<i>hacker, que actuaba con
+el seudónimo de Krypton.</i>
+
+717
+00:56:31,601 --> 00:56:33,521
+<i>Su muerte parece estar
+relacionada con el...</i>
+
+718
+00:56:33,681 --> 00:56:36,721
+<i>Cyber-ataque a la Agencia
+de Inteligencia Alemana de anoche.</i>
+
+719
+00:56:36,881 --> 00:56:39,321
+<i>Probablemente el escándalo de la BND</i>
+
+720
+00:56:39,481 --> 00:56:41,401
+<i>más grande de su historia.</i>
+
+721
+00:56:41,561 --> 00:56:45,841
+<i>Al lado de su cuerpo, encontraron la
+información que le robaron a la BND.</i>
+
+722
+00:56:46,001 --> 00:56:49,201
+<i>Se encontró una lista
+estrictamente confidencial,</i>
+
+723
+00:56:49,361 --> 00:56:52,321
+<i>que revela que Krypton era
+informante de la BND.</i>
+
+724
+00:56:52,481 --> 00:56:55,041
+<i>Lo que es realmente explosivo,
+ya que Krypton...</i>
+
+725
+00:56:55,201 --> 00:56:58,081
+<i>era parte del Cyber-grupo
+criminal Fr13nds.</i>
+
+726
+00:56:58,441 --> 00:57:02,401
+<i>¿Financiaba la BND y, por lo tanto,
+los ciudadanos al hacker criminal?</i>
+
+727
+00:57:02,561 --> 00:57:05,361
+<i>También hay que decir claramente...</i>
+
+728
+00:57:05,521 --> 00:57:08,261
+<i>que el grupo de hackers CLAY
+parece haberse hecho responsable...</i>
+
+729
+00:57:08,361 --> 00:57:10,601
+<i>por el sabotaje al sistema de la BND.</i>
+
+730
+00:57:12,361 --> 00:57:15,361
+Fuiste el único que entró en la
+sala de servidores. ¿Qué hiciste allí?
+
+731
+00:57:15,561 --> 00:57:17,777
+Dijimos que no tocaríamos nada.
+Que no nos llevaríamos nada.
+
+732
+00:57:17,801 --> 00:57:19,257
+Nuestro objetivo eran las impresoras.
+
+733
+00:57:19,281 --> 00:57:21,201
+¿Sacaste información del sistema?
+
+734
+00:57:21,361 --> 00:57:26,281
+Encon... Encontré una partición
+escondida en el servidor de la BND.
+
+735
+00:57:26,441 --> 00:57:30,041
+Logré... logré averiguar
+la contraseña... y...
+
+736
+00:57:30,201 --> 00:57:32,721
+descargué una lista de empleados.
+No sé...
+
+737
+00:57:33,921 --> 00:57:35,361
+Y se la envíe a MRX.
+
+738
+00:57:35,521 --> 00:57:37,161
+- ¿Eres tarado?
+- Sí, ¿estás loco?
+
+739
+00:57:37,321 --> 00:57:39,977
+¡Quería demostrarle a MRX que puedo!
+¡Quería demostrarles a Uds que puedo!
+
+740
+00:57:40,001 --> 00:57:41,654
+¡Ustedes piensan que soy un Don Nadie!
+
+741
+00:57:44,281 --> 00:57:48,161
+<i>A veces no aferramos tanto a la
+imagen que tenemos de alguien,</i>
+
+742
+00:57:48,321 --> 00:57:50,800
+<i>que no reconocemos a la
+verdadera persona que hay detrás..</i>
+
+743
+00:57:52,481 --> 00:57:55,041
+<i>Todos ven lo que quieren ver.</i>
+
+744
+00:57:59,500 --> 00:58:01,825
+Tenemos que encargarnos de Krypton.
+
+745
+00:58:02,161 --> 00:58:03,937
+<i>De repente, todo estaba
+claro como el agua.</i>
+
+746
+00:58:03,961 --> 00:58:06,881
+<i>MRX le había vendido la
+información a la Cyber-mafia rusa.</i>
+
+747
+00:58:08,921 --> 00:58:10,601
+MRX era de Fr13nds.
+
+748
+00:58:11,401 --> 00:58:13,488
+Descubrieron que Krypton
+trabajaba para la BND...
+
+749
+00:58:13,641 --> 00:58:15,097
+y, por eso, lo sacaron del camino.
+
+750
+00:58:15,121 --> 00:58:17,481
+Y ahora, todos creen que fuimos nosotros.
+
+751
+00:58:17,641 --> 00:58:19,361
+¡Toda la culpa es tuya!
+
+752
+00:58:20,521 --> 00:58:21,841
+Toda la culpa es mía.
+
+753
+00:58:23,881 --> 00:58:25,201
+¡La puta madre!
+
+754
+00:58:26,161 --> 00:58:28,481
+¡Mierda! ¡Mierda!
+
+755
+00:58:29,361 --> 00:58:31,041
+<i>Fabricado en Rusia.</i>
+
+756
+00:58:31,201 --> 00:58:34,761
+Krypton estaba con las autoridades y,
+por lo tanto, fue eliminado.
+
+757
+00:58:34,921 --> 00:58:37,313
+Bien, ¿pero que tiene que
+ver CLAY con todo este asunto?
+
+758
+00:58:37,401 --> 00:58:39,121
+No lo sé.
+
+759
+00:58:43,641 --> 00:58:45,601
+Podrías haber dicho algo.
+
+760
+00:58:47,001 --> 00:58:49,561
+Hoy a la mañana, recibí una llamada.
+De La Haya.
+
+761
+00:58:49,721 --> 00:58:51,801
+Quieren que haga una evaluación.
+
+762
+00:58:51,961 --> 00:58:54,201
+Sobre ti. Tu trabajo.
+
+763
+00:58:58,481 --> 00:59:00,841
+No sabía que estabas
+en una situación tan inestable.
+
+764
+00:59:01,001 --> 00:59:03,121
+¿Por qué no me lo dijiste?
+
+765
+00:59:06,641 --> 00:59:09,033
+<i>Ascenso y caída de un colectivo
+de piratas informáticos,</i>
+
+766
+00:59:09,121 --> 00:59:12,241
+<i>celebrados como estrellas Pop y
+Robin Hoods del mundo de los hackers...</i>
+
+767
+00:59:12,401 --> 00:59:15,001
+<i>y ahora vinculados con la
+Cyber-mafia rusa...</i>
+
+768
+00:59:15,161 --> 00:59:16,553
+<i>y con el asesinato de un hacker.</i>
+
+769
+00:59:16,921 --> 00:59:20,441
+<i>Y nos hacemos la siguiente pregunta:
+¿Quién es CLAY realmente?</i>
+
+770
+00:59:22,761 --> 00:59:24,281
+¿Y ahora qué estás haciendo?
+
+771
+00:59:24,441 --> 00:59:27,017
+Lo de las impresoras fue divertido.
+¡Esta situación ya no lo es!
+
+772
+00:59:27,041 --> 00:59:28,761
+¡Krypton está muerto, Max! ¡Muerto!
+
+773
+00:59:28,921 --> 00:59:31,748
+¡Y nosotros dejamos un lío terrible
+en la Agencia de Inteligencia!
+
+774
+00:59:31,881 --> 00:59:33,441
+Benjamin podría ir con la policía.
+
+775
+00:59:33,601 --> 00:59:36,097
+Podría decirles que él solito es
+CLAY y que armó toda la mierda.
+
+776
+00:59:36,121 --> 00:59:39,643
+- ¿Quieres que uno de nosotros se sacrifique?
+- ¡Pero si querías deshacerte de él!
+
+777
+00:59:40,121 --> 00:59:43,441
+- Me da igual lo que hagan. Yo me pierdo.
+- ¡Stephan, espera!
+
+778
+00:59:43,601 --> 00:59:45,481
+Todo el asunto es mi culpa. Tengo...
+
+779
+00:59:45,641 --> 00:59:47,301
+Tengo que encontrar a MRX.
+
+780
+00:59:48,401 --> 00:59:49,721
+¿Y después? ¿Después qué?
+
+781
+00:59:49,722 --> 00:59:51,440
+No es con nosotros.
+El problema es con MRX.
+
+782
+00:59:51,441 --> 00:59:52,920
+Con Fr13nds.
+¡Son los objetivos reales!
+
+783
+00:59:52,921 --> 00:59:54,737
+Benjamin tiene razón.
+Huir no tiene sentido.
+
+784
+00:59:54,761 --> 00:59:56,301
+Seguro hay cientos de
+oficiales civiles,
+
+785
+00:59:56,325 --> 00:59:58,177
+buscando los rastros de
+red que habremos dejamos.
+
+786
+00:59:58,201 --> 01:00:00,115
+Es sólo cuestión de tiempo.
+¡Nos encontrarán!
+
+787
+01:00:00,361 --> 01:00:03,057
+Les entregamos a MRX y a Fr13nds y
+volveremos a ser invisibles.
+
+788
+01:00:03,081 --> 01:00:04,441
+¡Exacto!
+
+789
+01:00:04,601 --> 01:00:06,041
+Me refiero a "nosotros", no a ti.
+
+790
+01:00:23,161 --> 01:00:25,561
+¡Mierda! ¡Mierda! ¡Mierda!
+
+791
+01:00:29,801 --> 01:00:32,841
+¡Huy! ¡Por Dios!
+¿Qué pasó contigo?
+
+792
+01:00:33,001 --> 01:00:35,241
+¡Estoy bien! ¿Qué quieres?
+
+793
+01:00:35,401 --> 01:00:39,721
+Bueno, bien, sobre lo de anoche...
+
+794
+01:00:39,881 --> 01:00:42,121
+Te fuiste repentinamente y pensé que...
+
+795
+01:00:42,281 --> 01:00:44,195
+- Pensé que nosotros...
+- ¿Quieres ver a Max?
+
+796
+01:00:44,561 --> 01:00:46,641
+¿Max? ¡No!
+
+797
+01:00:47,641 --> 01:00:49,841
+¡Escucha! Es mejor que te vayas.
+
+798
+01:00:50,001 --> 01:00:52,481
+¿Está construyendo una bomba
+ahí dentro o qué?
+
+799
+01:00:53,561 --> 01:00:55,601
+¿Alguna otra cosa?
+
+800
+01:00:56,721 --> 01:00:59,401
+¿Qué te pasa entonces?
+¡Estás muy raro!
+
+801
+01:01:00,921 --> 01:01:05,001
+¡Exacto! Es todo lo que ves, ¿no?
+Al aparato. Al rarito.
+
+802
+01:01:05,321 --> 01:01:08,161
+¿Sabes qué?
+¡Desearía no haberte conocido!
+
+803
+01:01:14,361 --> 01:01:16,641
+<i>Teníamos que encontrar a MRX.</i>
+
+804
+01:01:16,801 --> 01:01:18,561
+<i>Y yo sería la carnada...</i>
+
+805
+01:01:19,801 --> 01:01:21,521
+<i>Entre tanto, estábamos
+tan paranoicos...</i>
+
+806
+01:01:21,681 --> 01:01:24,001
+<i>que sólo usábamos los accesos
+públicos a la red.</i>
+
+807
+01:01:25,921 --> 01:01:27,801
+¡No te mandes ninguna cagada!
+
+808
+01:01:40,721 --> 01:01:42,561
+¡Oh, aquí estás!
+
+809
+01:01:42,721 --> 01:01:45,361
+¡Ven rápido, tenemos algo!
+
+810
+01:01:45,641 --> 01:01:47,481
+<i>Lo encontré de casualidad.</i>
+
+811
+01:01:47,641 --> 01:01:50,001
+WHOAMI intenta contactarse con MRX.
+
+812
+01:02:00,001 --> 01:02:02,817
+Su dirección IP está enmascarada.
+Utiliza varios sistemas intermedios.
+
+813
+01:02:02,841 --> 01:02:05,561
+De centenares de servidores
+diferentes de Europa.
+
+814
+01:02:05,721 --> 01:02:07,417
+Cambia de ubicación cada tres segundos.
+
+815
+01:02:07,521 --> 01:02:08,841
+<i>Pero creo que tengo algo.</i>
+
+816
+01:02:10,161 --> 01:02:13,321
+Los servidores, que usa WHOAMI,
+responden siempre a esta dirección IP.
+
+817
+01:02:13,481 --> 01:02:16,161
+Es como el punto nodal... En Berlín.
+
+818
+01:02:16,521 --> 01:02:19,721
+Bien, avísame en seguida cuando puedas
+localizar el lugar, ¿de acuerdo?
+
+819
+01:02:20,921 --> 01:02:24,001
+<i>Me envió un llave de acceso
+a un canal privado.</i>
+
+820
+01:02:24,521 --> 01:02:26,081
+¿Y qué estás esperando?
+
+821
+01:02:26,241 --> 01:02:28,001
+¡Ya estuvimos demasiado
+tiempo en línea!
+
+822
+01:02:34,561 --> 01:02:36,441
+¡La biblioteca pública!
+
+823
+01:02:52,293 --> 01:02:53,624
+¿Quién eres?
+
+824
+01:02:53,995 --> 01:02:55,360
+¿Quién eres?
+
+825
+01:02:56,650 --> 01:03:00,729
+Tú perteneces a Fr13nds.
+Queremos ser parte de Fr13nds.
+
+826
+01:03:01,369 --> 01:03:03,633
+En la BND, lo hicieron bien.
+
+827
+01:03:04,405 --> 01:03:06,100
+Veremos si lo pueden hacer
+una vez más.
+
+828
+01:03:17,681 --> 01:03:19,161
+¡Ya se nos acabó el tiempo!
+
+829
+01:03:19,321 --> 01:03:20,641
+Casi lo tengo.
+
+830
+01:03:21,121 --> 01:03:22,441
+¡Mierda!
+
+831
+01:03:26,050 --> 01:03:28,350
+[MRX] TENGO UN TRABAJO PARA TI.
+
+832
+01:03:30,700 --> 01:03:33,179
+TRANSFERENCIA DE DATOS:
+¿ACEPTAS EL ARCHIVO MRX729384.DAT?
+
+833
+01:03:36,650 --> 01:03:39,750
+¡BIENVENIDOS AL MUNDO SUBTERRÁNEO!
+
+834
+01:03:43,041 --> 01:03:44,841
+¡La puta madre! ¡Mierda!
+¡Ya están aquí!
+
+835
+01:03:45,841 --> 01:03:47,921
+- ¿Tienes todo?
+- ¡Vamos! ¡Salgamos de aquí!
+
+836
+01:03:48,115 --> 01:03:49,360
+TRANSFIRIENDO MRX729384.DAT...
+
+837
+01:03:49,361 --> 01:03:51,041
+- ¡Ya!
+- ¡Separémonos! ¿De acuerdo?
+
+838
+01:03:51,201 --> 01:03:52,521
+¡Nos encontramos abajo!
+
+839
+01:05:12,641 --> 01:05:14,961
+¡Nada!
+¡Como tragado por la tierra!
+
+840
+01:05:15,721 --> 01:05:17,121
+¡Vamos!
+
+841
+01:05:29,300 --> 01:05:30,700
+ESCALERAS, PISO CUARTO
+
+842
+01:05:31,401 --> 01:05:33,521
+¿Viejo, en dónde estabas?
+
+843
+01:05:40,281 --> 01:05:42,601
+<i>Me suspendieron.</i>
+
+844
+01:05:44,321 --> 01:05:47,041
+Están enviando a alguien más
+desde La Haya.
+
+845
+01:05:48,121 --> 01:05:49,961
+Lo lamento.
+
+846
+01:06:15,761 --> 01:06:17,561
+<i>¿Qué quería MRX?</i>
+
+847
+01:06:18,161 --> 01:06:22,001
+<i>Que instalásemos un Troyano
+en el sistema de la Europol.</i>
+
+848
+01:06:24,081 --> 01:06:28,201
+<i>Quien tenga acceso a Europol,
+puede monitorear las investigaciones...</i>
+
+849
+01:06:28,361 --> 01:06:29,801
+<i>y manipularlas.</i>
+
+850
+01:06:30,201 --> 01:06:31,681
+¿Y cuál era el plan?
+
+851
+01:06:32,121 --> 01:06:34,041
+Queríamos saber quién era MRX.
+
+852
+01:06:34,481 --> 01:06:36,841
+Su identidad por nuestra libertad.
+
+853
+01:06:37,001 --> 01:06:40,121
+Queríamos probar que estaba
+detrás de la muerte de Krypton.
+
+854
+01:06:40,281 --> 01:06:43,121
+Queríamos dejar de ser el tope
+de las lista de los más buscados.
+
+855
+01:06:43,281 --> 01:06:45,641
+Queríamos ser invisibles de nuevo.
+
+856
+01:06:46,521 --> 01:06:48,481
+<i>Para tener acceso a la
+computadora de MRX,</i>
+
+857
+01:06:48,641 --> 01:06:51,017
+<i>tuvimos que buscar profundamente
+en nuestro baúl de trucos.</i>
+
+858
+01:06:51,041 --> 01:06:54,041
+<i>Stephan llamó al programa
+"Caballo Embarazado".</i>
+
+859
+01:06:54,201 --> 01:06:56,121
+<i>Era un Troyano dentro
+de otro Troyano.</i>
+
+860
+01:06:56,281 --> 01:06:58,561
+<i>Apenas MRX,
+a través de nuestro programa,</i>
+
+861
+01:06:58,721 --> 01:07:00,481
+<i>accediera al servidor
+de la Europol,</i>
+
+862
+01:07:00,641 --> 01:07:02,761
+<i>podríamos tener acceso
+a su computadora.</i>
+
+863
+01:07:02,921 --> 01:07:05,681
+<i>Y la máscara de MRX se caería.</i>
+
+864
+01:07:06,041 --> 01:07:09,201
+<i>Pero antes, teníamos que
+eliminar todos nuestros rastros.</i>
+
+865
+01:07:26,161 --> 01:07:29,001
+Quería pedirte disculpas por...
+
+866
+01:07:29,721 --> 01:07:32,041
+Por el ojo rojo y...
+
+867
+01:07:32,801 --> 01:07:34,481
+Y por Marie.
+
+868
+01:07:39,521 --> 01:07:43,521
+Supiste todo el tiempo lo que significaba
+para mí. Y te importó un carajo.
+
+869
+01:07:44,281 --> 01:07:46,601
+Yo... ¡Mierda!
+
+870
+01:07:48,281 --> 01:07:51,801
+¿Qué podría decir? Soy un tarado.
+
+871
+01:07:53,041 --> 01:07:55,561
+Por primera vez, tienes razón.
+
+872
+01:07:58,241 --> 01:08:00,361
+Y sí, yo...
+
+873
+01:08:02,001 --> 01:08:05,361
+¡Soy un farsante!
+Nunca podría hacer lo que tú haces.
+
+874
+01:08:05,521 --> 01:08:07,881
+Solo soy un robacódigo de mierda.
+
+875
+01:08:08,041 --> 01:08:10,921
+Aparte de copiar y pegar, no sé nada.
+No puedo programa nada.
+
+876
+01:08:13,401 --> 01:08:15,121
+¿Y crees que no lo sabía?
+
+877
+01:08:19,241 --> 01:08:22,721
+¿Quieren postre?
+¿Son pareja o qué?
+
+878
+01:08:49,121 --> 01:08:50,961
+¡Oye, vamos!
+
+879
+01:08:53,121 --> 01:08:56,201
+<i>Nos pusimos en camino hacia
+La Haya. Hacia Europol.</i>
+
+880
+01:08:56,561 --> 01:08:58,721
+<i>Teníamos que meternos
+en la boca del lobo.</i>
+
+881
+01:08:58,881 --> 01:09:01,281
+<i>Pero el terreno era tan difícil
+como el de Fort Knox.</i>
+
+882
+01:09:02,601 --> 01:09:05,561
+<i>Intentamos bucear en la basura.</i>
+
+883
+01:09:05,841 --> 01:09:09,961
+<i>Sin resultado. Tampoco resultó nuestro
+bien probado método de Phishing.</i>
+
+884
+01:09:10,481 --> 01:09:13,761
+<i>Incluso tratamos a través
+de las alcantarillas.</i>
+
+885
+01:09:17,161 --> 01:09:19,121
+- ¡Mierda!
+- Es la única entrada.
+
+886
+01:09:19,601 --> 01:09:20,921
+¡Mierda!
+
+887
+01:09:23,801 --> 01:09:25,481
+¿Qué estás haciendo?
+
+888
+01:09:26,681 --> 01:09:28,241
+¡La puta madre!
+
+889
+01:09:28,401 --> 01:09:30,521
+- ¿Qué pasó?
+- ¡Una clavo de mierda!
+
+890
+01:09:30,681 --> 01:09:33,361
+- ¡La puta madre!
+- ¡No lo saques, no lo saques!
+
+891
+01:09:34,481 --> 01:09:35,841
+<i>Teníamos que aceptar...</i>
+
+892
+01:09:36,001 --> 01:09:39,681
+<i>que era imposible entrar en las
+instalaciones de la Europol.</i>
+
+893
+01:09:53,041 --> 01:09:54,481
+¿Qué miran?
+
+894
+01:10:02,361 --> 01:10:04,121
+<i>Era toda mi culpa.</i>
+
+895
+01:10:13,067 --> 01:10:14,067
+VISITANTE
+
+896
+01:10:14,521 --> 01:10:17,841
+<i>Yo los había metido en el lío, así que
+yo tenía que solucionar el problema.</i>
+
+897
+01:10:32,921 --> 01:10:35,761
+<i>Por naturaleza, las personas
+son crédulas y evitan el conflicto.</i>
+
+898
+01:10:36,521 --> 01:10:38,481
+<i>Ingeniería Social.</i>
+
+899
+01:10:39,721 --> 01:10:41,961
+VISITANTE
+
+900
+01:10:43,282 --> 01:10:46,316
+<i>¡Vamos! Cree en ti.</i>
+
+901
+01:10:53,350 --> 01:10:55,230
+¡Hola!
+
+902
+01:10:55,231 --> 01:10:58,230
+¡Perdón!
+
+903
+01:11:00,250 --> 01:11:05,069
+Estuve hoy aquí con mi clase y
+olvidé mi billetera en la cantina.
+
+904
+01:11:05,070 --> 01:11:08,590
+¿Me podría dejar pasar?
+Voy por ella y salgo en seguida.
+
+905
+01:11:08,910 --> 01:11:11,309
+La cantina está cerrada.
+Vuelve mañana.
+
+906
+01:11:11,310 --> 01:11:14,989
+Mi papá... Ya perdí
+la billetera una vez y,
+
+907
+01:11:14,990 --> 01:11:18,929
+ya sabes, me sugirió claramente
+que no podía sucederme de nuevo.
+
+908
+01:11:18,930 --> 01:11:20,809
+Perdón, pero no te puedo dejar pasar.
+
+909
+01:11:20,810 --> 01:11:23,590
+¡Por favor! ¡Por favor!
+
+910
+01:11:25,770 --> 01:11:29,069
+No puedes imaginar lo que es
+tener un papá como el mío.
+
+911
+01:11:29,070 --> 01:11:30,350
+¡Lo lamento!
+
+912
+01:11:38,700 --> 01:11:40,370
+¡Mierda!
+
+913
+01:11:42,000 --> 01:11:43,390
+¡Espera!
+
+914
+01:11:50,001 --> 01:11:51,321
+Gracias.
+
+915
+01:12:06,950 --> 01:12:08,450
+Dos minutos.
+
+916
+01:12:31,530 --> 01:12:33,130
+¡La puta madre!
+
+917
+01:12:42,190 --> 01:12:43,350
+¡La encontré!
+
+918
+01:12:52,881 --> 01:12:55,401
+<i>Con la caja de Paul,
+pude engañar a la red Wi-Fi.</i>
+
+919
+01:12:55,402 --> 01:12:59,681
+<i>Conecté en paralelo una segunda
+red con señal idéntica.</i>
+
+920
+01:12:59,682 --> 01:13:02,801
+<i>Un "Gemelo Malvado",
+como suele llamarse.</i>
+
+921
+01:13:06,321 --> 01:13:08,521
+<i>Si alguien, desde
+las oficinas adyacentes,</i>
+
+922
+01:13:08,681 --> 01:13:10,241
+<i>se conectara a esta red,</i>
+
+923
+01:13:10,401 --> 01:13:12,201
+<i>podría acceder a su computadora.</i>
+
+924
+01:13:13,041 --> 01:13:15,161
+<i>y desde su computadora
+al servidor.</i>
+
+925
+01:13:15,321 --> 01:13:16,761
+¡Bingo!
+
+926
+01:13:17,149 --> 01:13:20,648
+<i>MRX nos había dado una llave
+de acceso a una Darknet.</i>
+
+927
+01:13:20,649 --> 01:13:23,041
+<i>El lugar de transferencia.</i>
+
+928
+01:13:24,321 --> 01:13:28,841
+<i>Sólo tenía que transferirle
+a MRX el Troyano manipulado.</i>
+
+929
+01:13:29,001 --> 01:13:32,481
+<i>Tan pronto se conectara
+al servidor de la Europol,</i>
+
+930
+01:13:32,641 --> 01:13:34,081
+<i>su máscara caería.</i>
+
+931
+01:13:34,471 --> 01:13:36,000
+¿Amigos?
+
+932
+01:13:48,761 --> 01:13:51,641
+<i>Pero MRX había previsto
+nuestro engaño.</i>
+
+933
+01:13:51,700 --> 01:13:53,000
+MÍRAME, PUTITA
+
+934
+01:13:55,281 --> 01:13:56,601
+¡La puta madre!
+
+935
+01:13:57,270 --> 01:14:00,829
+¡No deberías haber usado la llave!
+
+936
+01:14:00,830 --> 01:14:03,529
+¡Un transmisor de IP’s!
+
+937
+01:14:03,530 --> 01:14:06,070
+¡Ahora sabemos quién eres!
+
+938
+01:14:07,110 --> 01:14:09,870
+¡Y en dónde estás!
+
+939
+01:14:29,556 --> 01:14:30,856
+HOMBRES TRABAJANDO
+
+940
+01:15:18,201 --> 01:15:20,441
+¡Ven, ya vámonos!
+
+941
+01:15:39,441 --> 01:15:41,841
+<i>MRX había ganado el juego.</i>
+
+942
+01:15:43,761 --> 01:15:45,281
+<i>Y yo había perdido todo.</i>
+
+943
+01:16:12,321 --> 01:16:15,281
+<i>Max, Paul, Stephan.</i>
+
+944
+01:16:17,081 --> 01:16:18,921
+<i>Todos están muertos.</i>
+
+945
+01:16:27,281 --> 01:16:29,761
+Quiero ser Benjamin de nuevo.
+
+946
+01:16:33,321 --> 01:16:35,201
+Quiero ser invisible de nuevo.
+
+947
+01:16:37,921 --> 01:16:41,761
+¡Martin, soy Hanne!
+¡Llámame en cuanto despiertes!
+
+948
+01:16:41,921 --> 01:16:44,241
+Tienes que venir para aquí
+inmediatamente.
+
+949
+01:17:03,401 --> 01:17:05,201
+<i>¿Realmente no vive nadie aquí?</i>
+
+950
+01:17:10,681 --> 01:17:12,641
+Viniste.
+
+951
+01:17:13,041 --> 01:17:15,121
+Si, vine.
+
+952
+01:17:18,721 --> 01:17:20,561
+Oskar me contó que,
+hace un par de meses,
+
+953
+01:17:20,721 --> 01:17:23,361
+alguien saboteó el servidor
+de la universidad,
+
+954
+01:17:23,521 --> 01:17:26,401
+robó las preguntas para
+el examen de jurisprudencia...
+
+955
+01:17:26,561 --> 01:17:27,961
+y lo detuvieron.
+
+956
+01:17:34,801 --> 01:17:37,481
+Alguna vez, me dijiste... que...
+
+957
+01:17:39,321 --> 01:17:41,930
+que la personas tienen que descubrir
+quiénes son en realidad.
+
+958
+01:17:42,961 --> 01:17:46,681
+Y que ahí fuera hay un montón
+de posibilidades.
+
+959
+01:17:46,841 --> 01:17:51,201
+Pero que puedes ser quién quieras.
+Cualquiera que se te ocurra.
+
+960
+01:17:52,081 --> 01:17:55,841
+¿Entiendes? Puedo ser de colores.
+
+961
+01:17:56,081 --> 01:17:57,401
+Eres un bicho raro.
+
+962
+01:18:20,961 --> 01:18:22,721
+¿Te vienes conmigo?
+
+963
+01:18:23,481 --> 01:18:26,001
+Sí, como dije, estás loco.
+
+964
+01:18:27,961 --> 01:18:30,561
+- ¿A dónde?
+- A donde quieras.
+
+965
+01:18:30,721 --> 01:18:32,217
+- ¿A Copenhague?
+- ¿Puedes elegir...
+
+966
+01:18:32,241 --> 01:18:33,601
+y quieres ir a Copenhague?
+
+967
+01:18:34,081 --> 01:18:35,921
+¿Por qué no?
+
+968
+01:18:36,081 --> 01:18:39,601
+Sí, ¿por qué no...?
+
+969
+01:18:49,481 --> 01:18:51,001
+¿Pero qué más sabes sobre mi?
+
+970
+01:18:52,761 --> 01:18:54,641
+¿Sabes que me suspendieron?
+
+971
+01:18:57,921 --> 01:19:00,561
+Quieres ser invisible de nuevo.
+
+972
+01:19:00,721 --> 01:19:03,481
+Pero los de Fr13nds saben quién eres.
+
+973
+01:19:03,641 --> 01:19:05,961
+Quieres una nueva identidad.
+
+974
+01:19:06,121 --> 01:19:07,817
+Estar en el Programa
+de Testigos Protegidos.
+
+975
+01:19:07,841 --> 01:19:09,321
+Es lo que siempre quisiste.
+
+976
+01:19:11,681 --> 01:19:13,481
+A cambio, les doy a MRX.
+
+977
+01:19:14,361 --> 01:19:16,721
+- Y a Fr13nds.
+- ¡No es tan fácil!
+
+978
+01:19:16,881 --> 01:19:18,281
+Sí.
+
+979
+01:19:18,441 --> 01:19:20,361
+La Comisión Especial tendría éxito.
+
+980
+01:19:20,521 --> 01:19:23,801
+Políticos y Medios satisfechos.
+Y tú serías reincorporada.
+
+981
+01:19:44,201 --> 01:19:45,801
+Bien.
+
+982
+01:19:46,201 --> 01:19:48,961
+Digamos que logro arreglarlo.
+
+983
+01:19:50,481 --> 01:19:52,481
+¿Cómo piensas llegar a MRX?
+
+984
+01:19:56,121 --> 01:19:57,441
+Con un truco mágico.
+
+985
+01:19:58,521 --> 01:20:01,177
+Pero hay agujeros en su historia, tan
+grandes como la estrella de la muerte.
+
+986
+01:20:01,201 --> 01:20:04,081
+No es nadie. Un Don Nadie.
+
+987
+01:20:04,241 --> 01:20:07,321
+Jugó con fuego y se quemó.
+
+988
+01:20:07,481 --> 01:20:09,001
+Pero nos puede guiar a MRX.
+
+989
+01:20:09,243 --> 01:20:10,920
+Y si lo atrapamos, también
+tendremos a Fr13nds.
+
+990
+01:20:10,921 --> 01:20:12,801
+¡Hanne! Te suspendieron.
+
+991
+01:20:15,321 --> 01:20:19,241
+El Programa de Testigos Protegidos
+es diferente en cada país.
+
+992
+01:20:20,561 --> 01:20:22,081
+Te necesito ahora más que nunca.
+
+993
+01:20:26,081 --> 01:20:28,041
+Sí, y ¿cómo sería ese truco mágico?
+
+994
+01:20:29,481 --> 01:20:33,441
+Pegarle a MRX en su punto más débil.
+
+995
+01:20:33,681 --> 01:20:35,801
+En su orgullo.
+
+996
+01:20:42,920 --> 01:20:45,489
+- ¡Aquí está MRX!
+- ¡Es un traidor!
+
+997
+01:20:45,490 --> 01:20:48,229
+- ¡Vendió identidades!
+- ¡Trabaja para el gobierno!
+
+998
+01:20:48,230 --> 01:20:51,630
+- ¡Le paga la policía!
+- ¡Participa y opina en otro foro!
+
+999
+01:20:51,631 --> 01:20:54,550
+¡MRX mató a Krypton!
+
+1000
+01:20:54,551 --> 01:20:57,290
+¿En serio? ¡No puedo creerlo!
+
+1001
+01:20:59,590 --> 01:21:01,790
+- ¡Hijo de puta!
+- ¡Lo sabía!
+
+1002
+01:21:01,791 --> 01:21:05,390
+- ¡Es parte de Fr13nds.
+- ¡Qué hijo de puta!
+
+1003
+01:21:09,390 --> 01:21:12,790
+¡Vendí identidades!
+¡Espié a hackers!
+
+1004
+01:21:13,610 --> 01:21:15,810
+¿Pero qué mierda?
+
+1005
+01:21:16,190 --> 01:21:21,190
+- ¡Trabajé con las autoridades!
+- ¡Abre la puta puerta! ¡Pero qué mierda!
+
+1006
+01:21:21,191 --> 01:21:24,770
+¡Ése no es MRX. Yo soy MRX!
+¡Déjenme entrar!
+
+1007
+01:21:24,771 --> 01:21:26,790
+¿Pensaban que yo era uno de ustedes?
+
+1008
+01:21:27,750 --> 01:21:29,150
+¡Váyanse a la mierda!
+
+1009
+01:21:34,230 --> 01:21:36,430
+¿Quién eres? ¿Quién mierda eres?
+
+1010
+01:21:36,431 --> 01:21:40,710
+¡Éste no es MRX! ¡Yo soy MRX!
+¡Nunca trabajé para el gobierno!
+
+1011
+01:21:41,790 --> 01:21:43,590
+¿Quién mierda eres?
+
+1012
+01:21:44,390 --> 01:21:45,390
+¿Pero qué mierda...?
+
+1013
+01:21:46,570 --> 01:21:47,970
+¿Quién mierda eres?
+
+1014
+01:21:51,830 --> 01:21:53,630
+¡Ahora ya sé quién eres!
+
+1015
+01:21:54,090 --> 01:21:56,590
+Nunca debiste haber usado el martillo.
+
+1016
+01:21:56,591 --> 01:21:58,550
+Un transmisor de IP’s.
+
+1017
+01:21:58,551 --> 01:22:01,170
+Me lo enseñaste tú.
+
+1018
+01:22:12,241 --> 01:22:14,081
+¡Vamos! ¡Vamos! ¡Vamos!
+
+1019
+01:22:22,790 --> 01:22:24,790
+Ahora estamos a mano.
+
+1020
+01:22:45,641 --> 01:22:47,041
+Lo tenemos.
+
+1021
+01:22:49,401 --> 01:22:51,121
+¿Cuál es su nombre real?
+
+1022
+01:22:51,281 --> 01:22:52,601
+Sean Dunham.
+
+1023
+01:22:52,761 --> 01:22:55,441
+19 años. De Nueva York.
+
+1024
+01:22:55,601 --> 01:22:57,281
+Y tú también deberías ser el último.
+
+1025
+01:22:57,721 --> 01:22:59,521
+No estás solo.
+
+1026
+01:23:00,321 --> 01:23:01,641
+Es de Superman.
+
+1027
+01:23:04,241 --> 01:23:06,201
+En un par de horas, serás hombre libre.
+
+1028
+01:23:07,561 --> 01:23:10,641
+Nombre nuevo, ciudad nueva.
+
+1029
+01:23:29,281 --> 01:23:32,325
+<i>Hay agujeros en su historia, tan
+grandes como la estrella de la muerte.</i>
+
+1030
+01:24:41,241 --> 01:24:43,441
+¿Señorita Sturm?
+
+1031
+01:24:43,601 --> 01:24:46,561
+- ¿Sí?
+- Hanne Lindberg. Europol.
+
+1032
+01:24:46,721 --> 01:24:48,601
+Me gustaría hacerte un par de preguntas.
+
+1033
+01:24:49,321 --> 01:24:51,041
+Bien.
+
+1034
+01:24:53,441 --> 01:24:54,961
+¿Conoces a esta persona?
+
+1035
+01:24:56,001 --> 01:24:57,561
+No.
+
+1036
+01:24:58,921 --> 01:25:00,241
+Benjamin Engel.
+
+1037
+01:25:00,401 --> 01:25:02,801
+Dijo que fueron compañeros
+en la escuela.
+
+1038
+01:25:02,961 --> 01:25:05,561
+Benjamin Engel.
+¡Claro! ¡El rarito!
+
+1039
+01:25:05,721 --> 01:25:07,617
+En el aula, siempre se
+sentaba en la última fila.
+
+1040
+01:25:07,641 --> 01:25:09,511
+¿Has vuelto a ver a Benjamin
+desde entonces?
+
+1041
+01:25:09,561 --> 01:25:10,921
+No.
+
+1042
+01:25:12,841 --> 01:25:14,921
+Perdón, pero ¿cuál es el problema?
+
+1043
+01:25:15,081 --> 01:25:17,621
+Benjamin está custodiado en la
+Agencia de Investigaciones Criminales.
+
+1044
+01:25:17,622 --> 01:25:19,721
+En su declaración dijo que,
+
+1045
+01:25:19,722 --> 01:25:21,761
+en los últimos meses,
+se vieron frecuentemente.
+
+1046
+01:25:21,921 --> 01:25:24,001
+¿Que nosotros qué?
+
+1047
+01:25:24,881 --> 01:25:26,441
+¡Qué tipo raro!
+
+1048
+01:25:27,721 --> 01:25:31,401
+Perdón, pero nunca me vería con
+personajes así voluntariamente.
+
+1049
+01:25:37,561 --> 01:25:39,481
+Gracias por darme algo de tu tiempo.
+
+1050
+01:25:39,641 --> 01:25:41,081
+Se trata de Hilde Engel.
+
+1051
+01:25:41,241 --> 01:25:43,721
+- O mejor dicho, de su nieto.
+- Benjamin.
+
+1052
+01:25:43,881 --> 01:25:46,001
+- ¿Lo conoces?
+- Desde que era un chiquillo.
+
+1053
+01:25:46,161 --> 01:25:47,481
+Trataba a su madre.
+
+1054
+01:25:47,641 --> 01:25:49,081
+¿Qué me puedes decir sobre él?
+
+1055
+01:25:50,241 --> 01:25:53,161
+Muy cerrado... Ajeno a todo.
+
+1056
+01:25:53,162 --> 01:25:55,120
+No es de extrañar,
+teniendo en cuenta su historia.
+
+1057
+01:25:55,121 --> 01:25:57,161
+Su madre se suicidó.
+
+1058
+01:25:57,321 --> 01:26:00,641
+Benjamin creció en un
+laberinto de poca claridad.
+
+1059
+01:26:01,201 --> 01:26:03,881
+Su madre sufría de
+Trastorno de Identidad Disociativo.
+
+1060
+01:26:04,041 --> 01:26:05,641
+¿Esquizofrenia?
+
+1061
+01:26:05,801 --> 01:26:07,241
+Personalidades múltiples.
+
+1062
+01:26:08,561 --> 01:26:11,121
+Tenía cuatro personalidades.
+Todas facetas de sí misma.
+
+1063
+01:26:12,161 --> 01:26:14,641
+La medicación la mantenía
+temporalmente en jaque.
+
+1064
+01:26:14,801 --> 01:26:16,161
+Al final, no lo soportó más.
+
+1065
+01:26:17,361 --> 01:26:19,801
+- ¿Es hereditario?
+- Posiblemente.
+
+1066
+01:26:19,961 --> 01:26:21,361
+¿Y cuál es el disparador?
+
+1067
+01:26:21,521 --> 01:26:24,601
+Podría ser una predisposición
+o también una tendencia natural.
+
+1068
+01:26:24,761 --> 01:26:26,921
+Desencadenada por un evento traumático.
+
+1069
+01:26:27,081 --> 01:26:30,041
+Determinados medicamentos pueden
+exacerbar los síntomas.
+
+1070
+01:26:30,361 --> 01:26:31,927
+Hay varios factores desencadenantes.
+
+1071
+01:26:32,081 --> 01:26:33,601
+¿Ritalin?
+
+1072
+01:26:34,561 --> 01:26:35,881
+Ritalin es uno de ellos.
+
+1073
+01:26:38,241 --> 01:26:40,001
+Pero ¿por qué tantas preguntas?
+
+1074
+01:26:40,921 --> 01:26:43,281
+¿Benjamin está bien?
+
+1075
+01:27:05,481 --> 01:27:07,777
+- Ya está el informe del laboratorio.
+- ¡Déjame adivinar!
+
+1076
+01:27:07,801 --> 01:27:09,801
+Los cartuchos son de la
+Segunda Guerra Mundial.
+
+1077
+01:27:10,081 --> 01:27:11,401
+Sí.
+
+1078
+01:27:16,441 --> 01:27:17,921
+¿Cómo te hiciste esta herida?
+
+1079
+01:27:18,081 --> 01:27:19,401
+Max tenía lastimada la mano.
+
+1080
+01:27:20,121 --> 01:27:21,721
+¿Por qué tenías las llaves del auto?
+
+1081
+01:27:21,881 --> 01:27:24,241
+Si fue Stephan el que te
+llevó hasta la NBD.
+
+1082
+01:27:24,561 --> 01:27:27,761
+¿Por qué me contaste lo de Paul?
+¿Lo de su madre?
+
+1083
+01:27:27,921 --> 01:27:30,321
+- Murió cuando Paul era un chiquillo.
+- ¡Paul eres tú!
+
+1084
+01:27:32,761 --> 01:27:34,401
+¡Tú eres todos ellos!
+
+1085
+01:27:34,561 --> 01:27:36,241
+No.
+
+1086
+01:27:36,801 --> 01:27:38,161
+¡Están muertos!
+
+1087
+01:27:38,321 --> 01:27:40,241
+¡No hay cuerpos!
+¡No hay rastros!
+
+1088
+01:27:40,401 --> 01:27:43,721
+¡En ningún puto hotel de La Haya!
+
+1089
+01:27:47,961 --> 01:27:50,721
+¿Qué viste realmente en
+la habitación del hotel?
+
+1090
+01:28:05,961 --> 01:28:08,121
+<i>¡No existen!</i>
+
+1091
+01:28:09,801 --> 01:28:11,961
+<i>¡Son sólo producto
+de tu imaginación!</i>
+
+1092
+01:28:15,121 --> 01:28:18,481
+<i>¡En CLAY, solamente estás tú!</i>
+
+1093
+01:28:21,001 --> 01:28:22,681
+¡Tú eres Max!
+
+1094
+01:28:23,841 --> 01:28:25,641
+¿Qué? ¿Pensaste que vivía aquí?
+
+1095
+01:28:26,041 --> 01:28:27,361
+¡Tú eres Stephan!
+
+1096
+01:28:27,561 --> 01:28:30,161
+Ole Thurgen.
+Del Frente Popular Danés.
+
+1097
+01:28:30,681 --> 01:28:32,001
+¡Tú eres Paul!
+
+1098
+01:28:35,721 --> 01:28:39,361
+¡Todos los ataques los hiciste tú...!
+¡Tú solo!
+
+1099
+01:28:39,521 --> 01:28:42,577
+No conozco ni a la mitad de estas
+personas. Todos son parásitos de mierda.
+
+1100
+01:28:42,601 --> 01:28:44,841
+Necesitamos un nombre.
+Tenemos que crear una marca.
+
+1101
+01:28:45,001 --> 01:28:46,321
+<i>Tenemos que ser famosos.</i>
+
+1102
+01:28:46,481 --> 01:28:48,601
+<i>Generar exceso de atención
+es contraproducente.</i>
+
+1103
+01:28:48,761 --> 01:28:52,000
+- Mejor nos quedamos fuera del radar.
+<i>- ¡A la mierda con el radar!</i>
+
+1104
+01:28:52,001 --> 01:28:55,042
+Las marcas son importantes.
+<i>Así como Anonymous o LulzSec.</i>
+
+1105
+01:28:56,721 --> 01:29:00,201
+¡Como MRX!
+¡La puta madre! <i>¡Clavo de mierda!</i>
+
+1106
+01:29:02,041 --> 01:29:03,561
+¡Bingo!
+
+1107
+01:29:10,481 --> 01:29:12,281
+No soy como mi madre.
+
+1108
+01:29:23,001 --> 01:29:24,441
+<i>Sé quién soy.</i>
+
+1109
+01:29:25,761 --> 01:29:27,761
+Sé quién...
+
+1110
+01:29:28,401 --> 01:29:30,441
+Significa que nuestro acuerdo...
+
+1111
+01:29:32,441 --> 01:29:35,561
+No calificas para el Programa
+de Testigos Protegidos.
+
+1112
+01:29:35,721 --> 01:29:38,361
+¡No, no, no!
+¡Dijiste que teníamos un acuerdo!
+
+1113
+01:29:38,521 --> 01:29:41,435
+Tenemos un acuerdo. Voy a entrar al
+Programa de Testigos Protegidos.
+
+1114
+01:29:41,561 --> 01:29:43,361
+- Lo dijiste.
+- Lo lamento.
+
+1115
+01:29:43,521 --> 01:29:45,801
+¡Mataron a Krypton!
+
+1116
+01:29:46,041 --> 01:29:49,201
+¡Traicioné a MRX! ¡Me encontrarán!
+¿Lo entiendes?
+
+1117
+01:29:49,361 --> 01:29:51,777
+Teníamos un trato. Entraría al
+Programa de Testigos Protegidos.
+
+1118
+01:29:51,801 --> 01:29:53,161
+¡Fue lo que me prometiste!
+
+1119
+01:29:54,041 --> 01:29:57,041
+Lo siento. Estás enfermo.
+
+1120
+01:29:57,201 --> 01:29:59,601
+¡No, no soy como mi madre!
+
+1121
+01:29:59,921 --> 01:30:03,521
+¡No soy como mi madre!
+
+1122
+01:30:08,761 --> 01:30:10,961
+¡No soy como mi madre!
+
+1123
+01:30:14,401 --> 01:30:16,361
+Lo lamento.
+
+1124
+01:30:20,481 --> 01:30:23,561
+¡Los de Fr13nds me matarán,
+como mataron a Krypton!
+
+1125
+01:30:25,401 --> 01:30:28,201
+Quiero entrar al Programa de
+Protección de Testigos.
+
+1126
+01:30:28,521 --> 01:30:30,921
+¡Me lo prometiste!
+
+1127
+01:30:43,841 --> 01:30:45,601
+¡Felicitaciones!
+
+1128
+01:30:50,921 --> 01:30:54,112
+<i>La colaboración entre Europol y la Agencia
+de Investigaciones Criminales fue,</i>
+
+1129
+01:30:54,137 --> 01:30:56,345
+<i>desde el primer minuto, muy
+profesional, eficiente...</i>
+
+1130
+01:30:56,481 --> 01:30:57,961
+y productiva.
+
+1131
+01:30:58,121 --> 01:31:01,121
+Y la responsable es, ante todo,
+Hanne Lindberg,
+
+1132
+01:31:01,481 --> 01:31:04,801
+<i>quien tuvo un éxito excepcional
+en contra de la Cyber-mafia.</i>
+
+1133
+01:31:04,961 --> 01:31:07,537
+- MIEMBROS DE FR13NDS PRESOS.
+- La red no es un lugar sin leyes.
+
+1134
+01:31:07,561 --> 01:31:11,841
+<i>Nadie es invisible.
+Todo el mundo deja huellas.</i>
+
+1135
+01:31:13,201 --> 01:31:17,441
+Pedí permiso para que yo pudiera
+llevarte al juzgado.
+
+1136
+01:31:28,841 --> 01:31:31,081
+¿Y qué dijo mami?
+
+1137
+01:31:44,801 --> 01:31:47,681
+Lamento haberte investigado.
+
+1138
+01:31:48,961 --> 01:31:50,641
+No fue justo de mi parte.
+
+1139
+01:32:12,001 --> 01:32:14,081
+El Programa de Protección de Testigos.
+
+1140
+01:32:14,241 --> 01:32:17,041
+Es realmente un programa informático.
+
+1141
+01:32:19,441 --> 01:32:21,521
+Tienes 5 minutos.
+
+1142
+01:32:31,441 --> 01:32:33,201
+<i>¿Y qué les vas a decir?</i>
+
+1143
+01:32:33,361 --> 01:32:35,401
+<i>Que te escapaste de
+camino a la corte.</i>
+
+1144
+01:32:36,001 --> 01:32:37,561
+<i>¿No te despedirán de nuevo?</i>
+
+1145
+01:32:38,681 --> 01:32:40,961
+<i>Quieren a MRX, a Fr13nds.</i>
+
+1146
+01:32:41,681 --> 01:32:43,361
+<i>Para ellos, eres un Don Nadie.</i>
+
+1147
+01:32:43,521 --> 01:32:46,121
+<i>Para ellos, eres invisible.</i>
+
+1148
+01:32:47,361 --> 01:32:49,841
+<i>Prométeme que terminarás
+con la piratería informática.</i>
+
+1149
+01:32:51,681 --> 01:32:53,441
+¡Prometido!
+
+1150
+01:32:56,041 --> 01:32:58,481
+Basta de trucos mágicos.
+
+1151
+01:33:04,001 --> 01:33:05,561
+¡Espera!
+
+1152
+01:33:06,441 --> 01:33:08,001
+Una cosa más.
+
+1153
+01:33:14,201 --> 01:33:15,801
+¿Cómo funciona ese truco?
+
+1154
+01:33:22,681 --> 01:33:25,481
+Cuando te das cuenta cómo funciona,
+
+1155
+01:33:25,761 --> 01:33:28,161
+te decepcionas.
+
+1156
+01:33:34,481 --> 01:33:36,201
+Todos ven sólo lo que quieren ver.
+
+1157
+01:33:41,321 --> 01:33:42,961
+¡Cuídate!
+
+1158
+01:35:10,196 --> 01:35:11,993
+CERTIFICADO DE NACIMIENTO
+
+1159
+01:35:22,641 --> 01:35:24,121
+Así que se lo tragó.
+
+1160
+01:35:26,281 --> 01:35:29,481
+El truco más grande de ingeniería
+social de todos los tiempos.
+
+1161
+01:35:29,641 --> 01:35:31,417
+Ni siquiera Europol sabe
+quién eres ahora.
+
+1162
+01:35:31,441 --> 01:35:33,001
+¿Qué nombre elegiste?
+
+1163
+01:35:33,161 --> 01:35:34,961
+Nada de nombres.
+
+1164
+01:35:41,401 --> 01:35:43,761
+<i>Bien. ¿Quién soy?</i>
+
+1165
+01:35:43,921 --> 01:35:46,521
+<i>Me llamo Benjamin.
+Soy pirata informático...</i>
+
+1166
+01:35:46,921 --> 01:35:48,641
+<i>y ésta es mi historia.</i>
+
+1167
+01:35:52,761 --> 01:35:57,561
+<i>Ser hacker es como ser mago.
+Ambos engañan a los demás.</i>
+
+1168
+01:36:02,081 --> 01:36:04,161
+- ¿Dónde estuviste?
+- Tienen mi computadora.
+
+1169
+01:36:04,321 --> 01:36:06,297
+Saben quién soy.
+Tienen que desaparecer. ¡Todos!
+
+1170
+01:36:06,321 --> 01:36:08,321
+- ¿Qué pasó?
+- Estuve dentro de la Europol.
+
+1171
+01:36:08,481 --> 01:36:10,257
+- ¿Y cómo?
+- Fingí ser un estudiante...
+
+1172
+01:36:10,281 --> 01:36:12,057
+del grupo escolar.
+¡Ya no importa una mierda!
+
+1173
+01:36:12,081 --> 01:36:14,201
+La transferencia era una trampa.
+
+1174
+01:36:14,361 --> 01:36:16,001
+Tienen todos mis datos. Todo.
+
+1175
+01:36:16,161 --> 01:36:17,601
+¿Me entienden?
+
+1176
+01:36:17,761 --> 01:36:20,521
+¡Tienen que desaparecer... Rápido!
+
+1177
+01:36:24,321 --> 01:36:25,961
+¡Vamos! ¿Qué están esperando?
+
+1178
+01:36:26,841 --> 01:36:28,321
+¡Eres uno de nosotros!
+
+1179
+01:36:29,441 --> 01:36:31,801
+¡No te dejaremos!
+
+1180
+01:36:35,121 --> 01:36:36,961
+¿Y qué vamos a hacer ahora?
+
+1181
+01:36:45,721 --> 01:36:47,601
+Ningún sistema es seguro.
+
+1182
+01:36:49,041 --> 01:36:50,005
+Bien, como ya dije,
+
+1183
+01:36:50,030 --> 01:36:52,897
+del Programa de Protección de
+Testigos, se excluyen todas...
+
+1184
+01:36:52,921 --> 01:36:54,661
+las personas con enfermedades psíquicas.
+
+1185
+01:36:56,841 --> 01:36:58,668
+Entonces, una vez más
+desde el principio...
+
+1186
+01:36:59,001 --> 01:37:01,001
+Dale la información poco a poco.
+
+1187
+01:37:01,161 --> 01:37:03,961
+Funcionará sólo si ella misma se
+encarga de todo el asunto.
+
+1188
+01:37:04,921 --> 01:37:07,561
+Y no tiene que sentirse manipulada.
+
+1189
+01:37:10,841 --> 01:37:12,841
+Lo vas a lograr.
+
+1190
+01:37:14,401 --> 01:37:15,721
+Es lo único que falta.
+
+1191
+01:37:27,321 --> 01:37:28,961
+¿Listo?
+
+1192
+01:37:32,441 --> 01:37:33,801
+¡La puta madre!
+
+1193
+01:37:35,761 --> 01:37:38,161
+¡Somos todos invisibles!
+
+1194
+01:37:38,681 --> 01:37:40,241
+Pero ¿y si lo averigua?
+
+1195
+01:37:42,561 --> 01:37:44,281
+¡No te preocupes!
+
+1196
+01:37:44,441 --> 01:37:46,401
+<i>¡Ya lo averiguó!</i>
+
+1197
+01:37:46,561 --> 01:37:48,721
+<i>Pero ya tiene lo que quiere.</i>
+
+1198
+01:37:51,401 --> 01:37:53,681
+Basta de trucos mágicos.
+
