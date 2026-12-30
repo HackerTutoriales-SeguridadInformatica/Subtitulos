@@ -1,25 +1,25 @@
 ﻿1
 00:01:46,708 --> 00:01:49,332
-<i>Españoles, habla Radio Nacional</i>
+<i>Españoles, habla Radio Nacional 
 
 2
 00:01:49,333 --> 00:01:51,124
-<i>desde zona liberada.</i>
+<i>desde zona liberada. 
 
 3
 00:01:51,125 --> 00:01:54,290
 <i>Nos dirigimos
-a todos los pueblos del norte de España</i>
+a todos los pueblos del norte de España 
 
 4
 00:01:54,291 --> 00:01:58,624
 <i>que, con valentía y fe, se han alzado
-contra el desorden republicano.</i>
+contra el desorden republicano. 
 
 5
 00:01:58,625 --> 00:02:02,082
 <i>Sabemos que las fuerzas rojas
-se acercan y tratan de…</i>
+se acercan y tratan de… 
 
 6
 00:02:02,083 --> 00:02:03,541
@@ -32,7 +32,7 @@ se acercan y tratan de…</i>
 8
 00:02:09,500 --> 00:02:13,833
 {\an8}<i>…hacia el nuevo amanecer
-que espera a nuestra patria.</i>
+que espera a nuestra patria. 
 
 9
 00:02:39,416 --> 00:02:40,875
@@ -44,22 +44,22 @@ No escuchamos.
 
 11
 00:02:43,666 --> 00:02:46,415
-<i>…el porvenir de un pueblo entero.</i>
+<i>…el porvenir de un pueblo entero. 
 
 12
 00:02:46,416 --> 00:02:50,290
 <i>Por el cielo se prepara
-la llegada de nuestros aliados italianos,</i>
+la llegada de nuestros aliados italianos, 
 
 13
 00:02:50,291 --> 00:02:53,165
 <i>que acudirán
-en misión de auxilio y liberación.</i>
+en misión de auxilio y liberación. 
 
 14
 00:02:53,166 --> 00:02:58,082
 <i>Nuestros camaradas italianos se hallan ya
-en vuelo hacia España, respondiendo a…</i>
+en vuelo hacia España, respondiendo a… 
 
 15
 00:02:58,083 --> 00:02:59,458
@@ -141,7 +141,7 @@ Así.
 
 33
 00:06:06,166 --> 00:06:07,957
-<i>Soldadito español…</i>
+<i>Soldadito español… 
 
 34
 00:06:07,958 --> 00:06:09,957
@@ -149,12 +149,12 @@ Así.
 
 35
 00:06:09,958 --> 00:06:13,500
-<i>…soldadito valiente.</i>
+<i>…soldadito valiente. 
 
 36
 00:06:14,375 --> 00:06:20,249
 <i>El orgullo del sol
-es besarte la frente.</i>
+es besarte la frente. 
 
 37
 00:06:20,250 --> 00:06:22,207
@@ -166,23 +166,23 @@ es besarte la frente.</i>
 
 39
 00:06:24,333 --> 00:06:26,625
-<i>La victoria fue tuya</i>
+<i>La victoria fue tuya 
 
 40
 00:06:27,166 --> 00:06:30,625
-<i>porque así lo esperaba</i>
+<i>porque así lo esperaba 
 
 41
 00:06:31,750 --> 00:06:34,332
-<i>cuando muerta de pena…</i>
+<i>cuando muerta de pena… 
 
 42
 00:06:34,333 --> 00:06:37,208
-…<i>a la Virgen rezaba</i>
+…<i>a la Virgen rezaba 
 
 43
 00:06:38,250 --> 00:06:41,916
-<i>tu novia morena.</i>
+<i>tu novia morena. 
 
 44
 00:06:44,000 --> 00:06:46,791
@@ -238,47 +238,47 @@ Soy de los vuestros.
 
 57
 00:08:11,208 --> 00:08:16,165
-<i>Soldadito español, soldadito valiente.</i>
+<i>Soldadito español, soldadito valiente. 
 
 58
 00:08:16,166 --> 00:08:20,000
-<i>El orgullo del sol</i>
+<i>El orgullo del sol 
 
 59
 00:08:20,500 --> 00:08:24,291
-<i>es besarte la frente.</i>
+<i>es besarte la frente. 
 
 60
 00:08:24,791 --> 00:08:28,541
-<i>La victoria fue tuya</i>
+<i>La victoria fue tuya 
 
 61
 00:08:29,125 --> 00:08:32,833
-<i>porque así lo esperaba</i>
+<i>porque así lo esperaba 
 
 62
 00:08:33,416 --> 00:08:35,624
-<i>cuando muerta de pena</i>
+<i>cuando muerta de pena 
 
 63
 00:08:35,625 --> 00:08:37,790
-<i>a la Virgen rezaba</i>
+<i>a la Virgen rezaba 
 
 64
 00:08:37,791 --> 00:08:41,416
-<i>tu novia morena.</i>
+<i>tu novia morena. 
 
 65
 00:08:42,000 --> 00:08:44,207
-<i>Cuando muerta de pena</i>
+<i>Cuando muerta de pena 
 
 66
 00:08:44,208 --> 00:08:46,582
-<i>a la Virgen rezaba</i>
+<i>a la Virgen rezaba 
 
 67
 00:08:46,583 --> 00:08:50,833
-<i>tu novia morena.</i>
+<i>tu novia morena. 
 
 68
 00:09:29,125 --> 00:09:30,624
@@ -379,7 +379,7 @@ Perdona.
 90
 00:13:48,250 --> 00:13:53,415
 <i>Busco discos antiguos
-de antes del incendio de Esmirna.</i>
+de antes del incendio de Esmirna. 
 
 91
 00:13:53,416 --> 00:13:56,208
@@ -441,7 +441,7 @@ Un momento.
 104
 00:14:37,250 --> 00:14:40,457
 - ¿La oyes?
-- <i>Sí. ¿Qué dice?</i>
+- <i>Sí. ¿Qué dice? 
 
 105
 00:14:40,458 --> 00:14:42,665
@@ -454,7 +454,7 @@ ahora quiere ser hombre.
 
 107
 00:14:46,250 --> 00:14:47,875
-<i>Ah, guau. ¿Trans?</i>
+<i>Ah, guau. ¿Trans? 
 
 108
 00:14:48,750 --> 00:14:51,374
@@ -483,7 +483,7 @@ con pistola y con navaja".
 
 114
 00:15:06,041 --> 00:15:07,666
-<i>¿Y qué vas a hacer con eso?</i>
+<i>¿Y qué vas a hacer con eso? 
 
 115
 00:15:08,333 --> 00:15:12,083
@@ -511,11 +511,11 @@ Interesantísimo.
 
 120
 00:15:26,958 --> 00:15:27,875
-<i>Guau.</i>
+<i>Guau. 
 
 121
 00:15:29,958 --> 00:15:31,624
-<i>Oye, qué bien te oyes.</i>
+<i>Oye, qué bien te oyes. 
 
 122
 00:15:31,625 --> 00:15:32,624
@@ -524,12 +524,12 @@ Interesantísimo.
 123
 00:15:32,625 --> 00:15:35,916
 <i>Te escuchas muy ilusionado.
-Es bonito oírte así.</i>
+Es bonito oírte así. 
 
 124
 00:15:37,875 --> 00:15:41,499
 <i>¿Cuándo vienes? Se suponía
-que estabas aquí hace dos semanas.</i>
+que estabas aquí hace dos semanas. 
 
 125
 00:15:41,500 --> 00:15:43,333
@@ -537,26 +537,26 @@ Eh…
 
 126
 00:15:44,583 --> 00:15:45,791
-<i>¿Quién te llama?</i>
+<i>¿Quién te llama? 
 
 127
 00:15:46,291 --> 00:15:48,124
 - ¿Sí?
-- <i>Hola, buenas.</i>
+- <i>Hola, buenas. 
 
 128
 00:15:48,125 --> 00:15:52,124
-<i>¿Hablo con Alberto López Azcuna?</i>
+<i>¿Hablo con Alberto López Azcuna? 
 
 129
 00:15:52,125 --> 00:15:56,124
 - Sí, soy yo, pero estoy fuera de España.
-<i>- Ay, perdón.</i>
+<i>- Ay, perdón. 
 
 130
 00:15:56,125 --> 00:15:58,749
 <i>Mire, le llamo
-del despacho de Pedro Iguña.</i>
+del despacho de Pedro Iguña. 
 
 131
 00:15:58,750 --> 00:15:59,708
@@ -564,11 +564,11 @@ del despacho de Pedro Iguña.</i>
 
 132
 00:16:00,208 --> 00:16:02,333
-<i>Del… del albacea de su abuelo.</i>
+<i>Del… del albacea de su abuelo. 
 
 133
 00:16:03,000 --> 00:16:05,041
-<i>Su abuelo acaba de fallecer.</i>
+<i>Su abuelo acaba de fallecer. 
 
 134
 00:16:06,125 --> 00:16:09,040
@@ -576,7 +576,7 @@ Mi abuelo falleció hace cinco años.
 
 135
 00:16:09,041 --> 00:16:11,915
-<i>No, el señor López Azcuna faltó ayer.</i>
+<i>No, el señor López Azcuna faltó ayer. 
 
 136
 00:16:11,916 --> 00:16:13,916
@@ -584,11 +584,11 @@ Mi abuelo falleció hace cinco años.
 
 137
 00:16:14,416 --> 00:16:15,999
-<i>Sí. Sí, sí.</i>
+<i>Sí. Sí, sí. 
 
 138
 00:16:16,000 --> 00:16:18,707
-<i>Bueno, le… le acompaño en el sentimiento.</i>
+<i>Bueno, le… le acompaño en el sentimiento. 
 
 139
 00:16:18,708 --> 00:16:20,125
@@ -608,15 +608,15 @@ Bola negra.
 
 143
 00:16:41,583 --> 00:16:42,833
-<i>Bola negra.</i>
+<i>Bola negra. 
 
 144
 00:16:47,333 --> 00:16:48,666
-{\an8}<i>Bola blanca.</i>
+{\an8}<i>Bola blanca. 
 
 145
 00:16:59,041 --> 00:16:59,958
-<i>Bola negra.</i>
+<i>Bola negra. 
 
 146
 00:17:10,791 --> 00:17:12,332
@@ -624,19 +624,19 @@ Me corro.
 
 147
 00:17:12,333 --> 00:17:13,583
-<i>Bola negra.</i>
+<i>Bola negra. 
 
 148
 00:17:19,083 --> 00:17:20,333
-<i>Bola negra.</i>
+<i>Bola negra. 
 
 149
 00:17:36,750 --> 00:17:37,875
-<i>Bola negra.</i>
+<i>Bola negra. 
 
 150
 00:17:43,458 --> 00:17:44,291
-<i>Bola negra.</i>
+<i>Bola negra. 
 
 151
 00:17:48,000 --> 00:17:48,916
@@ -657,8 +657,8 @@ Gracias.
 
 155
 00:18:18,416 --> 00:18:20,665
-- <i>¡Derecha!</i>
-- <i>¡Más!</i>
+- <i>¡Derecha! 
+- <i>¡Más! 
 
 156
 00:18:20,666 --> 00:18:24,250
@@ -1224,12 +1224,12 @@ No, no quiero.
 
 280
 00:25:00,833 --> 00:25:03,832
-<i>Algo pasa y no nos queremos dar cuenta.</i>
+<i>Algo pasa y no nos queremos dar cuenta. 
 
 281
 00:25:03,833 --> 00:25:07,249
 <i>Todos hablan de esa pobre mujer
-asesinada en el Campillo.</i>
+asesinada en el Campillo. 
 
 282
 00:25:07,250 --> 00:25:10,749
@@ -1801,12 +1801,12 @@ Rocío. Rocío.
 
 412
 00:36:36,583 --> 00:36:41,540
-<i>- Nos podíamos haber puesto en la terraza.</i>
-- <i>No hay, mamá. Ya vinimos.</i>
+<i>- Nos podíamos haber puesto en la terraza. 
+- <i>No hay, mamá. Ya vinimos. 
 
 413
 00:36:41,541 --> 00:36:42,749
-<i>Pues no me acuerdo.</i>
+<i>Pues no me acuerdo. 
 
 414
 00:36:42,750 --> 00:36:46,291
@@ -1824,11 +1824,11 @@ Lo abrieron en el 59.
 417
 00:36:51,958 --> 00:36:54,165
 - ¿A qué juegas?
-- Al <i>Candy.</i>
+- Al <i>Candy. 
 
 418
 00:36:54,166 --> 00:36:55,291
-¿Al <i>Candy?</i>
+¿Al <i>Candy? 
 
 419
 00:37:05,541 --> 00:37:08,416
@@ -2253,127 +2253,127 @@ Voy a hacer la cena.
 
 512
 00:42:55,583 --> 00:42:59,875
-<i>¿De dónde vienes, amor, mi niño?</i>
+<i>¿De dónde vienes, amor, mi niño? 
 
 513
 00:43:00,916 --> 00:43:03,166
-<i>De la cresta del duro frío.</i>
+<i>De la cresta del duro frío. 
 
 514
 00:43:05,125 --> 00:43:09,790
-<i>¿Qué necesitas, amor, mi niño?</i>
+<i>¿Qué necesitas, amor, mi niño? 
 
 515
 00:43:09,791 --> 00:43:12,957
-<i>La tibia tela de tu vestido.</i>
+<i>La tibia tela de tu vestido. 
 
 516
 00:43:12,958 --> 00:43:16,165
-<i>¡Que se agiten las ramas al sol</i>
+<i>¡Que se agiten las ramas al sol 
 
 517
 00:43:16,166 --> 00:43:19,708
-<i>y salten las fuentes alrededor!</i>
+<i>y salten las fuentes alrededor! 
 
 518
 00:43:21,041 --> 00:43:24,040
-<i>En el patio, ladra el perro.</i>
+<i>En el patio, ladra el perro. 
 
 519
 00:43:24,041 --> 00:43:26,708
-<i>En los árboles, canta el viento.</i>
+<i>En los árboles, canta el viento. 
 
 520
 00:43:27,208 --> 00:43:30,082
-<i>Los bueyes mugen al boyero</i>
+<i>Los bueyes mugen al boyero 
 
 521
 00:43:30,083 --> 00:43:33,416
-<i>y la luna me riza los cabellos.</i>
+<i>y la luna me riza los cabellos. 
 
 522
 00:43:35,625 --> 00:43:39,916
-<i>¿Qué pides, niño, desde tan lejos?</i>
+<i>¿Qué pides, niño, desde tan lejos? 
 
 523
 00:43:41,375 --> 00:43:44,875
-<i>Los blancos montes que hay en tu pecho.</i>
+<i>Los blancos montes que hay en tu pecho. 
 
 524
 00:43:45,458 --> 00:43:48,665
-<i>¡Que se agiten las ramas al sol</i>
+<i>¡Que se agiten las ramas al sol 
 
 525
 00:43:48,666 --> 00:43:52,208
-<i>y salten las fuentes alrededor!</i>
+<i>y salten las fuentes alrededor! 
 
 526
 00:43:53,083 --> 00:43:56,916
-<i>¿Cuándo, mi niño, vas a venir?</i>
+<i>¿Cuándo, mi niño, vas a venir? 
 
 527
 00:44:00,750 --> 00:44:04,208
-<i>Cuando tu carne huela a jazmín.</i>
+<i>Cuando tu carne huela a jazmín. 
 
 528
 00:44:09,875 --> 00:44:13,875
-<i>Ay.</i>
+<i>Ay. 
 
 529
 00:44:15,625 --> 00:44:22,665
-<i>Ay.</i>
+<i>Ay. 
 
 530
 00:44:22,666 --> 00:44:26,832
-<i>Si algún día yo a ti</i>
+<i>Si algún día yo a ti 
 
 531
 00:44:26,833 --> 00:44:31,957
-<i>te llamara</i>
+<i>te llamara 
 
 532
 00:44:31,958 --> 00:44:36,707
-<i>y tú no vinieras,</i>
+<i>y tú no vinieras, 
 
 533
 00:44:36,708 --> 00:44:40,540
-<i>si algún día yo a ti</i>
+<i>si algún día yo a ti 
 
 534
 00:44:40,541 --> 00:44:46,707
-<i>te llamara</i>
+<i>te llamara 
 
 535
 00:44:46,708 --> 00:44:52,791
-<i>y tú no vinieras,</i>
+<i>y tú no vinieras, 
 
 536
 00:44:53,291 --> 00:44:58,541
-<i>la muerte amarga,</i>
+<i>la muerte amarga, 
 
 537
 00:45:00,083 --> 00:45:03,249
-<i>la muerte,</i>
+<i>la muerte, 
 
 538
 00:45:03,250 --> 00:45:10,250
-<i>amarga compañera,</i>
+<i>amarga compañera, 
 
 539
 00:45:12,750 --> 00:45:16,290
-<i>a mí me apeteciera,</i>
+<i>a mí me apeteciera, 
 
 540
 00:45:16,291 --> 00:45:19,915
-<i>si algún día yo a ti</i>
+<i>si algún día yo a ti 
 
 541
 00:45:19,916 --> 00:45:24,832
-<i>te llamara</i>
+<i>te llamara 
 
 542
 00:45:24,833 --> 00:45:31,625
-<i>y tú no vinieras.</i>
+<i>y tú no vinieras. 
 
 543
 00:45:42,791 --> 00:45:44,875
@@ -2872,11 +2872,11 @@ Un cigarro y te lo cuento.
 
 660
 00:55:08,750 --> 00:55:12,666
-<i>En 70 metros, gira a la izquierda…</i>
+<i>En 70 metros, gira a la izquierda… 
 
 661
 00:55:18,625 --> 00:55:22,166
-<i>En la rotonda, toma la segunda salida.</i>
+<i>En la rotonda, toma la segunda salida. 
 
 662
 00:55:45,833 --> 00:55:46,875
@@ -2996,7 +2996,7 @@ Una chavalina.
 
 687
 00:56:54,166 --> 00:56:55,582
-<i>Ya no ejerce.</i>
+<i>Ya no ejerce. 
 
 688
 00:56:55,583 --> 00:56:58,832
@@ -3216,11 +3216,11 @@ Que solo me estaba escuchando a mí.
 
 735
 01:00:21,166 --> 01:00:23,208
-<i>Tenía un recorte mío.</i>
+<i>Tenía un recorte mío. 
 
 736
 01:00:23,916 --> 01:00:25,708
-<i>¿Un recorte tuyo?</i>
+<i>¿Un recorte tuyo? 
 
 737
 01:00:26,541 --> 01:00:28,708
@@ -3232,12 +3232,12 @@ De la obra que hice después de la RESAD.
 
 739
 01:00:32,041 --> 01:00:34,499
-- <i>¿De la última que escribiste?</i>
+- <i>¿De la última que escribiste? 
 - ¿Sabes?
 
 740
 01:00:34,500 --> 01:00:35,791
-<i>¿Y dónde lo tenía?</i>
+<i>¿Y dónde lo tenía? 
 
 741
 01:00:36,666 --> 01:00:38,166
@@ -3245,20 +3245,20 @@ Pues en un álbum.
 
 742
 01:00:39,125 --> 01:00:40,708
-<i>Pues qué lindo, ¿no?</i>
+<i>Pues qué lindo, ¿no? 
 
 743
 01:00:41,500 --> 01:00:43,208
-<i>No te conocía, pero era fan.</i>
+<i>No te conocía, pero era fan. 
 
 744
 01:00:43,708 --> 01:00:48,333
-- <i>A lo mejor estaba orgulloso de ti.</i>
+- <i>A lo mejor estaba orgulloso de ti. 
 - Un poco raro, ¿no? Pienso yo, no sé.
 
 745
 01:00:48,833 --> 01:00:51,499
-<i>No, ¿raro por qué? A mí me parece bonito.</i>
+<i>No, ¿raro por qué? A mí me parece bonito. 
 
 746
 01:00:51,500 --> 01:00:54,083
@@ -3271,16 +3271,16 @@ Es raro, Juan Pablo.
 
 748
 01:00:57,208 --> 01:00:59,124
-<i>Juan Pablo, ¿qué haces?</i>
+<i>Juan Pablo, ¿qué haces? 
 
 749
 01:00:59,125 --> 01:01:01,375
 - Era muy guapo.
-- <i>Ya voy.</i>
+- <i>Ya voy. 
 
 750
 01:01:02,625 --> 01:01:03,666
-<i>¿Tu abuelo?</i>
+<i>¿Tu abuelo? 
 
 751
 01:01:04,166 --> 01:01:06,333
@@ -3301,17 +3301,17 @@ Escúchame.
 
 755
 01:01:21,250 --> 01:01:23,874
-- <i>Estoy muerto.</i>
-- <i>¿Es una noche?</i>
+- <i>Estoy muerto. 
+- <i>¿Es una noche? 
 
 756
 01:01:23,875 --> 01:01:27,415
-- <i>Sí, mañana voy a Madrid.</i>
-- <i>Okey. Te dejo.</i>
+- <i>Sí, mañana voy a Madrid. 
+- <i>Okey. Te dejo. 
 
 757
 01:01:27,416 --> 01:01:29,540
-<i>Te quiero.</i>
+<i>Te quiero. 
 
 758
 01:01:29,541 --> 01:01:31,833
@@ -3319,7 +3319,7 @@ Guapo.
 
 759
 01:01:33,291 --> 01:01:35,250
-- <i>Te quiero. Chao.</i>
+- <i>Te quiero. Chao. 
 - Guapo, adiós.
 
 760
@@ -3426,17 +3426,17 @@ Atento.
 783
 01:03:50,583 --> 01:03:53,707
 <i>¡Por favor, no! ¡Tengo familia!
-¡Que tengo un niño!</i>
+¡Que tengo un niño! 
 
 784
 01:03:53,708 --> 01:03:56,165
-<i>- ¡No, por favor!</i>
-- <i>¡Apunten!</i>
+<i>- ¡No, por favor! 
+- <i>¡Apunten! 
 
 785
 01:03:56,166 --> 01:03:58,250
-<i>- ¡No!</i>
-- <i>¡Fuego!</i>
+<i>- ¡No! 
+- <i>¡Fuego! 
 
 786
 01:04:21,500 --> 01:04:22,708
@@ -3565,7 +3565,7 @@ Ya estoy.
 815
 01:07:24,208 --> 01:07:28,707
 <i>"Tú nunca entenderás lo que te quiero
-porque duermes en mí y estás dormido".</i>
+porque duermes en mí y estás dormido". 
 
 816
 01:07:28,708 --> 01:07:30,499
@@ -3573,7 +3573,7 @@ porque duermes en mí y estás dormido".</i>
 
 817
 01:07:30,500 --> 01:07:34,166
-<i>- "Y yo te oculto llorando…".</i>
+<i>- "Y yo te oculto llorando…". 
 - ¡Eh, dámelo! Es mío.
 
 818
@@ -3874,35 +3874,35 @@ No exactamente.
 
 891
 01:12:08,583 --> 01:12:11,291
-<i>"Tú nunca entenderás lo que te quiero</i>
+<i>"Tú nunca entenderás lo que te quiero 
 
 892
 01:12:12,333 --> 01:12:15,666
-<i>porque duermes en mí y estás dormido.</i>
+<i>porque duermes en mí y estás dormido. 
 
 893
 01:12:16,916 --> 01:12:20,166
-<i>Yo te oculto llorando, perseguido</i>
+<i>Yo te oculto llorando, perseguido 
 
 894
 01:12:21,083 --> 01:12:24,416
-<i>por una voz de penetrante acero.</i>
+<i>por una voz de penetrante acero. 
 
 895
 01:12:29,083 --> 01:12:33,041
-<i>Norma que agita igual carne y lucero</i>
+<i>Norma que agita igual carne y lucero 
 
 896
 01:12:34,250 --> 01:12:37,125
-<i>traspasa ya mi pecho dolorido.</i>
+<i>traspasa ya mi pecho dolorido. 
 
 897
 01:12:38,625 --> 01:12:41,499
-<i>Y las turbias palabras han mordido</i>
+<i>Y las turbias palabras han mordido 
 
 898
 01:12:41,500 --> 01:12:43,750
-<i>las alas de tu espíritu severo".</i>
+<i>las alas de tu espíritu severo". 
 
 899
 01:12:48,208 --> 01:12:49,250
@@ -3918,12 +3918,12 @@ Que no entiendo nada.
 
 902
 01:13:20,500 --> 01:13:23,582
-<i>"Testamento del señor Azcuna García.</i>
+<i>"Testamento del señor Azcuna García. 
 
 903
 01:13:23,583 --> 01:13:28,082
 <i>Apertura delante de su nieto,
-Alberto López Azcuna.</i>
+Alberto López Azcuna. 
 
 904
 01:13:28,083 --> 01:13:30,332
@@ -4066,21 +4066,21 @@ Perdona, ¿me lo dejas? ¿Has terminado?
 935
 01:16:03,083 --> 01:16:06,915
 <i>Ha fracasado el golpe de Estado
-contra la República.</i>
+contra la República. 
 
 936
 01:16:06,916 --> 01:16:10,749
 <i>El pueblo enfurecido se agolpa
-buscando a los traidores.</i>
+buscando a los traidores. 
 
 937
 01:16:10,750 --> 01:16:12,790
-<i>Las autoridades llaman a la calma</i>
+<i>Las autoridades llaman a la calma 
 
 938
 01:16:12,791 --> 01:16:16,416
 <i>mientras se detiene a los militares
-y a sus cómplices civiles.</i>
+y a sus cómplices civiles. 
 
 939
 01:16:18,208 --> 01:16:19,333
@@ -4098,11 +4098,11 @@ y a sus cómplices civiles.</i>
 942
 01:16:34,250 --> 01:16:37,500
 <i>A veces se me figura
-que estás hecho de nieve.</i>
+que estás hecho de nieve. 
 
 943
 01:16:38,458 --> 01:16:40,875
-<i>Si te hablo muy cerca, te vas a derretir.</i>
+<i>Si te hablo muy cerca, te vas a derretir. 
 
 944
 01:16:44,041 --> 01:16:46,375
@@ -4139,11 +4139,11 @@ Quisiera.
 
 952
 01:17:19,208 --> 01:17:21,208
-<i>¿Vas a volver al casino?</i>
+<i>¿Vas a volver al casino? 
 
 953
 01:17:22,750 --> 01:17:23,958
-<i>Debo.</i>
+<i>Debo. 
 
 954
 01:17:26,000 --> 01:17:27,000
@@ -4156,37 +4156,37 @@ Hoy mismo.
 956
 01:17:30,875 --> 01:17:33,999
 <i>No vuelvas a ese casino
-aunque lo quiera tu padre.</i>
+aunque lo quiera tu padre. 
 
 957
 01:17:34,000 --> 01:17:36,707
 <i>Ahí se esconden seguro
-traidores y militares.</i>
+traidores y militares. 
 
 958
 01:17:36,708 --> 01:17:39,916
 <i>Ven a las plazas conmigo,
-donde no puedan ahogarte.</i>
+donde no puedan ahogarte. 
 
 959
 01:17:42,791 --> 01:17:45,915
 <i>Hay una Granada nueva
-que despierta en cada calle</i>
+que despierta en cada calle 
 
 960
 01:17:45,916 --> 01:17:49,208
 <i>y abre sus mil balcones
-a una libertad más grande.</i>
+a una libertad más grande. 
 
 961
 01:17:49,750 --> 01:17:53,375
 <i>Y hay otra Granada antigua
-que quiere helarnos la sangre.</i>
+que quiere helarnos la sangre. 
 
 962
 01:17:54,000 --> 01:17:56,540
 <i>Tu vida está
-con la gente decidida a levantarse.</i>
+con la gente decidida a levantarse. 
 
 963
 01:17:56,541 --> 01:17:57,957
@@ -4207,12 +4207,12 @@ Se me han olvidado todas las palabras.
 967
 01:18:13,500 --> 01:18:17,749
 <i>Un golpe de Estado
-que no podemos pasar por alto.</i>
+que no podemos pasar por alto. 
 
 968
 01:18:17,750 --> 01:18:21,999
 <i>A tan indignada provocación
-solo cabe responder con una huelga…</i>
+solo cabe responder con una huelga… 
 
 969
 01:18:22,000 --> 01:18:23,040
@@ -4246,8 +4246,8 @@ No te volverán a echar la bola negra.
 
 976
 01:18:46,958 --> 01:18:49,165
-<i>- ¿Vas a salir?</i>
-- <i>Sí, madre.</i>
+<i>- ¿Vas a salir? 
+- <i>Sí, madre. 
 
 977
 01:18:49,166 --> 01:18:53,999
@@ -4326,7 +4326,7 @@ Venta a bordo. ¿Café?
 
 993
 01:19:35,208 --> 01:19:36,416
-<i>¿Qué ocurre?</i>
+<i>¿Qué ocurre? 
 
 994
 01:19:37,000 --> 01:19:37,958
@@ -4454,8 +4454,8 @@ Ah, es cantante.
 
 1023
 01:21:28,500 --> 01:21:31,041
-- Cantante, pero <i>puttana.</i>
-- <i>¿Puttana?</i>
+- Cantante, pero <i>puttana. 
+- <i>¿Puttana? 
 
 1024
 01:21:45,458 --> 01:21:50,250
@@ -4675,27 +4675,27 @@ No toca otra cosa, pero el manubrio…
 1074
 01:24:22,708 --> 01:24:27,915
 <i>Yo me voy todas las tardes
-a merendar al hotel Ritz,</i>
+a merendar al hotel Ritz, 
 
 1075
 01:24:27,916 --> 01:24:30,874
-<i>y tras el té suelo hacer mil diabluras</i>
+<i>y tras el té suelo hacer mil diabluras 
 
 1076
 01:24:30,875 --> 01:24:33,625
-<i>con un galán que está loco por mí.</i>
+<i>con un galán que está loco por mí. 
 
 1077
 01:24:34,333 --> 01:24:36,582
-<i>Juntos a bailar salimos,</i>
+<i>Juntos a bailar salimos, 
 
 1078
 01:24:36,583 --> 01:24:39,790
-<i>nos enlazamos con pasión,</i>
+<i>nos enlazamos con pasión, 
 
 1079
 01:24:39,791 --> 01:24:43,332
-<i>y al final tengo yo que decirle…</i>
+<i>y al final tengo yo que decirle… 
 
 1080
 01:24:43,333 --> 01:24:44,624
@@ -4703,7 +4703,7 @@ a merendar al hotel Ritz,</i>
 
 1081
 01:24:44,625 --> 01:24:50,875
-…<i>toda llena de miedo y rubor…</i>
+…<i>toda llena de miedo y rubor… 
 
 1082
 01:24:51,541 --> 01:24:53,207
@@ -4725,24 +4725,24 @@ se corta y dice…
 
 1086
 01:25:08,583 --> 01:25:11,041
-<i>¡Ay, suélteme!</i>
+<i>¡Ay, suélteme! 
 
 1087
 01:25:11,666 --> 01:25:14,250
-<i>¡No me oprima usted más!</i>
+<i>¡No me oprima usted más! 
 
 1088
 01:25:14,958 --> 01:25:16,541
-<i>Pues le diré,</i>
+<i>Pues le diré, 
 
 1089
 01:25:17,583 --> 01:25:20,000
-<i>si me quiere asustar,</i>
+<i>si me quiere asustar, 
 
 1090
 01:25:20,875 --> 01:25:27,541
 <i>que estoy cardiaca y por esa razón
-no puedo llevarme ningún sofocón.</i>
+no puedo llevarme ningún sofocón. 
 
 1091
 01:25:34,125 --> 01:25:36,249
@@ -4808,7 +4808,7 @@ que te tiraba por esa ventana!
 
 1105
 01:26:13,208 --> 01:26:14,915
-- ¿Diez? <i>Tieni.</i>
+- ¿Diez? <i>Tieni. 
 - Las diez.
 
 1106
@@ -4821,7 +4821,7 @@ Toma. Ahí tienes. ¡Eh!
 
 1108
 01:26:21,375 --> 01:26:22,915
-<i>Ciao, amore</i>.
+<i>Ciao, amore .
 
 1109
 01:26:22,916 --> 01:26:24,041
@@ -5002,7 +5002,7 @@ Ay, Edmond…
 1149
 01:28:37,166 --> 01:28:41,000
 Tendrías que haberle visto
-actuando en los <i>music halls</i> de Madrid.
+actuando en los <i>music halls  de Madrid.
 
 1150
 01:28:41,791 --> 01:28:42,915
@@ -5431,57 +5431,57 @@ Con todos ustedes,
 1246
 01:33:58,125 --> 01:34:00,832
 - <i>Se dice que muy pronto…
-- ¡Se dice!</i>
+- ¡Se dice! 
 
 1247
 01:34:00,833 --> 01:34:02,249
-<i>…si Dios no media,</i>
+<i>…si Dios no media, 
 
 1248
 01:34:02,250 --> 01:34:04,874
-- <i>tendremos las mujeres…</i>
-- <i>¿Que qué?</i>
+- <i>tendremos las mujeres… 
+- <i>¿Que qué? 
 
 1249
 01:34:04,875 --> 01:34:06,374
-…<i>que ir a la guerra.</i>
+…<i>que ir a la guerra. 
 
 1250
 01:34:06,375 --> 01:34:09,790
-- <i>¡Sí!</i>
-- <i>Y yo, como medida de precaución,</i>
+- <i>¡Sí! 
+- <i>Y yo, como medida de precaución, 
 
 1251
 01:34:09,791 --> 01:34:13,250
-<i>ya estoy organizando mi batallón.</i>
+<i>ya estoy organizando mi batallón. 
 
 1252
 01:34:14,291 --> 01:34:18,332
 <i>Batallón de modistillas,
-de lo más retebonito,</i>
+de lo más retebonito, 
 
 1253
 01:34:18,333 --> 01:34:22,415
 <i>y lo más jacarandoso
-que pasea por Madrid.</i>
+que pasea por Madrid. 
 
 1254
 01:34:22,416 --> 01:34:26,165
 <i>Estamos aprendiendo
-la instrucción con entusiasmo,</i>
+la instrucción con entusiasmo, 
 
 1255
 01:34:26,166 --> 01:34:29,500
 <i>deseando que se aprecie
-nuestro garbo por ahí.</i>
+nuestro garbo por ahí. 
 
 1256
 01:34:30,291 --> 01:34:32,541
-<i>Un, dos, tres, ahora va bien.</i>
+<i>Un, dos, tres, ahora va bien. 
 
 1257
 01:34:33,250 --> 01:34:36,040
-<i>Un, dos, tres, ahora va bien.</i>
+<i>Un, dos, tres, ahora va bien. 
 
 1258
 01:34:36,041 --> 01:34:39,416
@@ -5489,7 +5489,7 @@ nuestro garbo por ahí.</i>
 
 1259
 01:34:42,541 --> 01:34:44,458
-<i>¡Bella! ¡Bella!</i>
+<i>¡Bella! ¡Bella! 
 
 1260
 01:34:45,833 --> 01:34:48,250
@@ -5498,63 +5498,63 @@ nuestro garbo por ahí.</i>
 
 1261
 01:34:52,458 --> 01:34:55,165
-- <i>El más fiero enemigo…</i>
-- <i>¿Qué?</i>
+- <i>El más fiero enemigo… 
+- <i>¿Qué? 
 
 1262
 01:34:55,166 --> 01:34:56,374
-<i>…caerá deshecho</i>
+<i>…caerá deshecho 
 
 1263
 01:34:56,375 --> 01:34:58,832
-- <i>si estamos decididas…</i>
-- <i>¿A qué?</i>
+- <i>si estamos decididas… 
+- <i>¿A qué? 
 
 1264
 01:34:58,833 --> 01:35:03,707
 <i>…a dar el pecho.
-Y lo mismo un soldado que un general…</i>
+Y lo mismo un soldado que un general… 
 
 1265
 01:35:03,708 --> 01:35:07,958
-- <i>¡Sí!</i>
--…<i>preferirán rendirse a pelear.</i>
+- <i>¡Sí! 
+-…<i>preferirán rendirse a pelear. 
 
 1266
 01:35:08,666 --> 01:35:12,832
 <i>Son los hombres con nosotras
-en la paz muy bravucones,</i>
+en la paz muy bravucones, 
 
 1267
 01:35:12,833 --> 01:35:16,166
 <i>y nos tienen dominadas
-sin dejarnos rechistar,</i>
+sin dejarnos rechistar, 
 
 1268
 01:35:16,750 --> 01:35:20,665
 <i>pero en cuanto que nos vean
-preparadas a la lucha,</i>
+preparadas a la lucha, 
 
 1269
 01:35:20,666 --> 01:35:24,041
 <i>con las suegras en vanguardia,
-de correr no pararán.</i>
+de correr no pararán. 
 
 1270
 01:35:24,958 --> 01:35:26,332
-<i>Un, dos, tres,</i>
+<i>Un, dos, tres, 
 
 1271
 01:35:26,333 --> 01:35:27,874
-<i>ahora va bien.</i>
+<i>ahora va bien. 
 
 1272
 01:35:27,875 --> 01:35:29,082
-<i>Un, dos…</i>
+<i>Un, dos… 
 
 1273
 01:35:29,083 --> 01:35:30,708
-<i>¡Ahora va bien!</i>
+<i>¡Ahora va bien! 
 
 1274
 01:35:31,208 --> 01:35:32,666
@@ -5656,11 +5656,11 @@ Los van a matar.
 1297
 01:39:00,625 --> 01:39:04,708
 <i>Les tienen que interrogar.
-Les tienen que hacer un juicio.</i>
+Les tienen que hacer un juicio. 
 
 1298
 01:39:05,291 --> 01:39:07,208
-<i>Eso ha sido esta mañana.</i>
+<i>Eso ha sido esta mañana. 
 
 1299
 01:39:07,791 --> 01:39:09,375
@@ -5680,11 +5680,11 @@ Igual están ya muertos.
 
 1303
 01:39:45,500 --> 01:39:46,500
-<i>¿Por qué?</i>
+<i>¿Por qué? 
 
 1304
 01:39:49,250 --> 01:39:50,583
-<i>¿Por qué lo preguntas?</i>
+<i>¿Por qué lo preguntas? 
 
 1305
 01:39:57,708 --> 01:39:59,040
@@ -5716,20 +5716,20 @@ Mira, mira.
 
 1312
 01:42:33,333 --> 01:42:36,665
-{\an8}<i>"A juzgar por los trabajos biográficos</i>
+{\an8}<i>"A juzgar por los trabajos biográficos 
 
 1313
 01:42:36,666 --> 01:42:38,291
-{\an8}<i>publicados en España…</i>
+{\an8}<i>publicados en España… 
 
 1314
 01:42:43,000 --> 01:42:47,583
 {\an8}<i>pareciera que ningún español
-ha amado nunca.</i>
+ha amado nunca. 
 
 1315
 01:42:52,291 --> 01:42:55,333
-<i>Que ningún español ha deseado nunca.</i>
+<i>Que ningún español ha deseado nunca. 
 
 1316
 01:42:58,166 --> 01:43:02,957
@@ -5879,11 +5879,11 @@ Sí, sí.
 
 1349
 01:44:57,250 --> 01:44:58,833
-Eso es <i>La bola negra.</i>
+Eso es <i>La bola negra. 
 
 1350
 01:44:59,333 --> 01:45:00,875
-- <i>La bola negra.</i>
+- <i>La bola negra. 
 - Sí.
 
 1351
@@ -5902,7 +5902,7 @@ o si no la pudo terminar.
 
 1354
 01:45:11,000 --> 01:45:13,957
-El resto de páginas de <i>La bola negra.</i>
+El resto de páginas de <i>La bola negra. 
 
 1355
 01:45:13,958 --> 01:45:16,125
@@ -5936,7 +5936,7 @@ Estaré por aquí.
 
 1362
 01:46:29,958 --> 01:46:32,707
-<i>La bola negra</i> es una obra
+<i>La bola negra  es una obra
 
 1363
 01:46:32,708 --> 01:46:34,749
@@ -5949,7 +5949,7 @@ Sí, exacto.
 1365
 01:46:39,125 --> 01:46:44,750
 <i>La primera obra de Federico
-con un protagonista explícitamente gay.</i>
+con un protagonista explícitamente gay. 
 
 1366
 01:46:45,750 --> 01:46:47,875
@@ -5957,7 +5957,7 @@ Carlos, ¿dónde vas? ¡Carlos!
 
 1367
 01:46:49,250 --> 01:46:52,916
-En <i>El público</i> lo hace,
+En <i>El público  lo hace,
 pero de manera mucho más críptica.
 
 1368
@@ -5970,7 +5970,7 @@ quería llegar a todo el mundo.
 
 1370
 01:47:09,416 --> 01:47:12,333
-<i>Hay algo que me llevo años preguntando.</i>
+<i>Hay algo que me llevo años preguntando. 
 
 1371
 01:47:13,875 --> 01:47:15,416
@@ -5999,7 +5999,7 @@ Léelo.
 
 1377
 01:47:54,750 --> 01:47:56,083
-<i>Léelo tú misma.</i>
+<i>Léelo tú misma. 
 
 1378
 01:48:04,708 --> 01:48:07,083
@@ -6305,25 +6305,25 @@ Y lo más importante de todo:
 1449
 01:52:51,583 --> 01:52:56,666
 ¿por qué escondió por toda su vida
-<i>La bola negra?</i>
+<i>La bola negra? 
 
 1450
 01:52:57,875 --> 01:53:01,750
 <i>"Vengan a mí los que están
-fatigados y sobrecargados.</i>
+fatigados y sobrecargados. 
 
 1451
 01:53:03,458 --> 01:53:05,291
-<i>Carguen con mi yugo…</i>
+<i>Carguen con mi yugo… 
 
 1452
 01:53:07,291 --> 01:53:08,291
-<i>y aprendan de mí…</i>
+<i>y aprendan de mí… 
 
 1453
 01:53:10,083 --> 01:53:14,124
 <i>…que soy paciente y humilde de corazón,
-y encontrarán descanso".</i>
+y encontrarán descanso". 
 
 1454
 01:53:14,125 --> 01:53:16,582
@@ -6460,7 +6460,7 @@ Me cago en la mar…
 
 1484
 01:55:01,708 --> 01:55:03,707
-<i>Madonna,</i> él <i>mangia</i> todo.
+<i>Madonna,  él <i>mangia  todo.
 
 1485
 01:55:03,708 --> 01:55:04,583
@@ -6468,7 +6468,7 @@ Ya.
 
 1486
 01:55:05,250 --> 01:55:06,790
-<i>¡Grazie! ¡Grazie!</i>
+<i>¡Grazie! ¡Grazie! 
 
 1487
 01:55:06,791 --> 01:55:08,374
@@ -6476,7 +6476,7 @@ Y a mí. Ponme un poco.
 
 1488
 01:55:08,375 --> 01:55:10,291
-Está <i>finito.</i> Terminado.
+Está <i>finito.  Terminado.
 
 1489
 01:55:12,083 --> 01:55:15,249
@@ -6670,7 +6670,7 @@ en la calle Alcalá, 96, en Madrid.
 
 1532
 01:58:28,500 --> 01:58:30,958
-Es una obra de teatro, <i>La bola negra.</i>
+Es una obra de teatro, <i>La bola negra. 
 
 1533
 01:58:31,583 --> 01:58:35,708
@@ -6709,7 +6709,7 @@ con Tomás Rodríguez Rapún.
 
 1541
 01:59:07,041 --> 01:59:08,415
-<i>Sí, espere.</i>
+<i>Sí, espere. 
 
 1542
 01:59:08,416 --> 01:59:09,540
@@ -6717,7 +6717,7 @@ Vale, gracias.
 
 1543
 01:59:09,541 --> 01:59:11,125
-<i>Señor Tomás, le llaman.</i>
+<i>Señor Tomás, le llaman. 
 
 1544
 01:59:14,250 --> 01:59:17,125
@@ -6742,7 +6742,7 @@ Vale, gracias.
 
 1549
 01:59:34,958 --> 01:59:37,290
-{\an8}<i>Sí, ¿quién es?</i>
+{\an8}<i>Sí, ¿quién es? 
 
 1550
 01:59:37,291 --> 01:59:41,916
@@ -6751,12 +6751,12 @@ tenía relación con su hermano.
 
 1551
 01:59:42,791 --> 01:59:45,250
-{\an8}- <i>¿Con Rafael?</i>
+{\an8}- <i>¿Con Rafael? 
 - Co… con Rafael.
 
 1552
 01:59:45,833 --> 01:59:47,291
-{\an8}- <i>¿Sí?</i>
+{\an8}- <i>¿Sí? 
 - Sí.
 
 1553
@@ -6766,7 +6766,7 @@ Sebastián Azcuna.
 
 1554
 01:59:50,791 --> 01:59:52,082
-<i>¿Azcuna?</i>
+<i>¿Azcuna? 
 
 1555
 01:59:52,083 --> 01:59:54,875
@@ -7067,7 +7067,7 @@ Para que me mires con esa soberbia.
 1620
 02:03:14,958 --> 02:03:18,124
 Yo te recuerdo relajada
-con un <i>gin-tonic</i> en la mano
+con un <i>gin-tonic  en la mano
 
 1621
 02:03:18,125 --> 02:03:19,915
@@ -7144,15 +7144,15 @@ Nadie desaparece del todo.
 
 1638
 02:05:36,125 --> 02:05:38,625
-<i>Promete que harás lo que te dije.</i>
+<i>Promete que harás lo que te dije. 
 
 1639
 02:05:40,125 --> 02:05:41,916
-<i>¿Por qué es tan importante?</i>
+<i>¿Por qué es tan importante? 
 
 1640
 02:05:44,333 --> 02:05:45,874
-<i>Se lo prometí.</i>
+<i>Se lo prometí. 
 
 1641
 02:05:45,875 --> 02:05:48,833
@@ -7193,19 +7193,19 @@ Y yo no me aparté.
 1650
 02:06:24,666 --> 02:06:27,458
 <i>Pasaba una semana sin verle
-y no podía respirar.</i>
+y no podía respirar. 
 
 1651
 02:06:28,708 --> 02:06:30,500
-<i>Pero la gente hablaba mucho.</i>
+<i>Pero la gente hablaba mucho. 
 
 1652
 02:06:31,250 --> 02:06:32,833
-<i>"El amigo de Federico".</i>
+<i>"El amigo de Federico". 
 
 1653
 02:06:33,666 --> 02:06:36,165
-<i>"Rapún, el chico que va con Lorca".</i>
+<i>"Rapún, el chico que va con Lorca". 
 
 1654
 02:06:36,166 --> 02:06:38,791
@@ -7214,15 +7214,15 @@ y no podía respirar.</i>
 
 1655
 02:06:40,458 --> 02:06:41,875
-<i>Y le dejé irse.</i>
+<i>Y le dejé irse. 
 
 1656
 02:06:43,583 --> 02:06:45,333
-<i>Se fue con el corazón roto.</i>
+<i>Se fue con el corazón roto. 
 
 1657
 02:06:46,916 --> 02:06:48,083
-<i>Y le mataron.</i>
+<i>Y le mataron. 
 
 1658
 02:06:50,500 --> 02:06:52,833
@@ -7335,27 +7335,27 @@ Donde la nieve cae y cae más blanca.
 
 1684
 02:10:12,708 --> 02:10:15,833
-<i>Guardo el deseo</i>
+<i>Guardo el deseo 
 
 1685
 02:10:16,333 --> 02:10:19,916
-<i>en un camafeo,</i>
+<i>en un camafeo, 
 
 1686
 02:10:20,416 --> 02:10:27,416
-<i>reliquia de imperio andaluz.</i>
+<i>reliquia de imperio andaluz. 
 
 1687
 02:10:29,333 --> 02:10:32,874
-<i>Espero el instante</i>
+<i>Espero el instante 
 
 1688
 02:10:32,875 --> 02:10:36,791
-<i>de esta tierra gigante.</i>
+<i>de esta tierra gigante. 
 
 1689
 02:10:37,291 --> 02:10:43,958
-<i>Al acecho, un destello de luz.</i>
+<i>Al acecho, un destello de luz. 
 
 1690
 02:10:45,750 --> 02:10:47,540
@@ -7363,7 +7363,7 @@ No podemos seguir así, ¿eh?
 
 1691
 02:10:47,541 --> 02:10:49,457
-<i>No pestañeo.</i>
+<i>No pestañeo. 
 
 1692
 02:10:49,458 --> 02:10:50,707
@@ -7372,20 +7372,20 @@ No podemos.
 1693
 02:10:50,708 --> 02:10:56,416
 - ¡Nos vamos poniendo en fila!
-- <i>Mira qué tontería.</i>
+- <i>Mira qué tontería. 
 
 1694
 02:10:56,916 --> 02:11:02,290
-<i>Arden las turbias palabras</i>
+<i>Arden las turbias palabras 
 
 1695
 02:11:02,291 --> 02:11:05,582
-<i>que nunca prendí.</i>
+<i>que nunca prendí. 
 
 1696
 02:11:05,583 --> 02:11:07,582
 - ¡Rapidito!
-- <i>Y tú…</i>
+- <i>Y tú… 
 
 1697
 02:11:07,583 --> 02:11:09,665
@@ -7430,13 +7430,13 @@ Pues vámonos.
 
 1706
 02:12:01,125 --> 02:12:03,165
-- <i>Llego el primero…</i>
+- <i>Llego el primero… 
 - ¡Arriba!
 
 1707
 02:12:03,166 --> 02:12:07,124
 - ¡Venga, todos mirando al suelo!
--…<i>donde arden mil fuegos.</i>
+-…<i>donde arden mil fuegos. 
 
 1708
 02:12:07,125 --> 02:12:08,082
@@ -7444,7 +7444,7 @@ Pues vámonos.
 
 1709
 02:12:08,083 --> 02:12:13,999
-<i>De carne y lucero es mi cruz.</i>
+<i>De carne y lucero es mi cruz. 
 
 1710
 02:12:14,000 --> 02:12:16,832
@@ -7452,35 +7452,35 @@ Pues vámonos.
 
 1711
 02:12:16,833 --> 02:12:19,165
-<i>Miro de frente,</i>
+<i>Miro de frente, 
 
 1712
 02:12:19,166 --> 02:12:22,957
-<i>como hacía a los 20.</i>
+<i>como hacía a los 20. 
 
 1713
 02:12:22,958 --> 02:12:29,958
-<i>¿Y quién no le teme al sol?</i>
+<i>¿Y quién no le teme al sol? 
 
 1714
 02:12:31,250 --> 02:12:34,833
-<i>Llego a la nieve.</i>
+<i>Llego a la nieve. 
 
 1715
 02:12:35,416 --> 02:12:41,000
-<i>Mira qué tontería.</i>
+<i>Mira qué tontería. 
 
 1716
 02:12:41,500 --> 02:12:46,624
-<i>Arden las turbias palabras</i>
+<i>Arden las turbias palabras 
 
 1717
 02:12:46,625 --> 02:12:50,457
-<i>que nunca prendí.</i>
+<i>que nunca prendí. 
 
 1718
 02:12:50,458 --> 02:12:53,458
-<i>Y tú…</i>
+<i>Y tú… 
 
 1719
 02:13:01,291 --> 02:13:02,625
@@ -7524,7 +7524,7 @@ tengo un poquito de paz.
 1728
 02:13:35,250 --> 02:13:38,790
 <i>Qué guapo Madrid, ¿eh?
-¿Tú habías estado, Ramón?</i>
+¿Tú habías estado, Ramón? 
 
 1729
 02:13:38,791 --> 02:13:41,000
@@ -7904,7 +7904,7 @@ Buena carrera.
 
 1818
 02:19:16,250 --> 02:19:18,625
-<i>Por fin has llegado.</i>
+<i>Por fin has llegado. 
 
 1819
 02:19:31,541 --> 02:19:33,791
@@ -7913,20 +7913,20 @@ Tengo muchísimo frío.
 1820
 02:19:35,958 --> 02:19:40,375
 <i>Ojalá pudiera convertirme
-en una manta de lana.</i>
+en una manta de lana. 
 
 1821
 02:19:41,458 --> 02:19:44,375
-<i>O en una pequeña lumbre para tu pecho.</i>
+<i>O en una pequeña lumbre para tu pecho. 
 
 1822
 02:19:45,541 --> 02:19:49,333
 <i>O en una chocita
-para que te metieras dentro</i>
+para que te metieras dentro 
 
 1823
 02:19:50,083 --> 02:19:51,875
-<i>y dejaras de temblar.</i>
+<i>y dejaras de temblar. 
 
 1824
 02:19:54,041 --> 02:19:55,291
@@ -7935,24 +7935,24 @@ para que te metieras dentro</i>
 1825
 02:19:56,666 --> 02:19:59,458
 <i>La primera vez que nos vimos,
-eras un niño.</i>
+eras un niño. 
 
 1826
 02:20:01,666 --> 02:20:05,958
 <i>Me viste cubrir los techos,
-los álamos y prados.</i>
+los álamos y prados. 
 
 1827
 02:20:07,375 --> 02:20:10,207
-<i>Estiraste la mano para tocarme</i>
+<i>Estiraste la mano para tocarme 
 
 1828
 02:20:10,208 --> 02:20:12,583
-<i>y tu corazón se estremeció.</i>
+<i>y tu corazón se estremeció. 
 
 1829
 02:20:14,625 --> 02:20:16,666
-<i>¿Ahora me recuerdas?</i>
+<i>¿Ahora me recuerdas? 
 
 1830
 02:20:18,375 --> 02:20:21,583
@@ -7960,7 +7960,7 @@ Nunca logré salir del casino, ¿verdad?
 
 1831
 02:20:23,041 --> 02:20:25,791
-<i>Aquí ya no sentirás las quemaduras.</i>
+<i>Aquí ya no sentirás las quemaduras. 
 
 1832
 02:20:28,958 --> 02:20:31,000
@@ -7972,16 +7972,16 @@ Déjame volver, por favor.
 
 1834
 02:20:35,041 --> 02:20:37,166
-<i>Nadie puede regresar.</i>
+<i>Nadie puede regresar. 
 
 1835
 02:20:37,916 --> 02:20:40,416
-<i>Atrás, todo se queda quieto.</i>
+<i>Atrás, todo se queda quieto. 
 
 1836
 02:20:40,958 --> 02:20:46,083
 <i>Aquí solo llega un rumor
-de nostalgia y de sueños.</i>
+de nostalgia y de sueños. 
 
 1837
 02:20:46,625 --> 02:20:50,583
@@ -7998,11 +7998,11 @@ Luego…
 
 1840
 02:20:55,500 --> 02:20:57,833
-<i>Solo hay… ahora.</i>
+<i>Solo hay… ahora. 
 
 1841
 02:20:59,916 --> 02:21:01,166
-<i>Ahora.</i>
+<i>Ahora. 
 
 1842
 02:21:03,125 --> 02:21:04,250
@@ -8010,15 +8010,15 @@ Luego…
 
 1843
 02:21:05,583 --> 02:21:07,833
-<i>Los trajes se rompen…</i>
+<i>Los trajes se rompen… 
 
 1844
 02:21:11,000 --> 02:21:13,166
-<i>las anclas se oxidan…</i>
+<i>las anclas se oxidan… 
 
 1845
 02:21:16,166 --> 02:21:18,125
-<i>y vamos adelante.</i>
+<i>y vamos adelante. 
 
 1846
 02:21:18,708 --> 02:21:21,083
@@ -8030,23 +8030,23 @@ Luego…
 
 1848
 02:21:54,833 --> 02:21:56,833
-<i>Los ojos se apagan…</i>
+<i>Los ojos se apagan… 
 
 1849
 02:21:59,333 --> 02:22:01,375
-<i>…y una hoz muy afilada</i>
+<i>…y una hoz muy afilada 
 
 1850
 02:22:02,916 --> 02:22:06,208
-<i>siega los juncos de las orillas.</i>
+<i>siega los juncos de las orillas. 
 
 1851
 02:22:24,250 --> 02:22:28,000
-<i>Por eso hay que vivir, Carlos.</i>
+<i>Por eso hay que vivir, Carlos. 
 
 1852
 02:22:29,750 --> 02:22:31,416
-<i>Vivir siempre.</i>
+<i>Vivir siempre. 
 
 1853
 02:22:34,250 --> 02:22:36,125
@@ -8054,7 +8054,7 @@ Luego…
 
 1854
 02:22:36,750 --> 02:22:38,625
-<i>Ha llegado el momento.</i>
+<i>Ha llegado el momento. 
 
 1855
 02:22:39,833 --> 02:22:41,999
@@ -8062,15 +8062,15 @@ Luego…
 
 1856
 02:22:42,000 --> 02:22:44,250
-<i>Deja tu cabeza sobre mí.</i>
+<i>Deja tu cabeza sobre mí. 
 
 1857
 02:22:46,333 --> 02:22:47,833
-<i>Tranquilo.</i>
+<i>Tranquilo. 
 
 1858
 02:22:49,666 --> 02:22:51,541
-<i>Deja que te cubra.</i>
+<i>Deja que te cubra. 
 
 1859
 02:22:52,250 --> 02:22:53,833
@@ -8120,7 +8120,7 @@ Vamos, muchachos, al camión.
 
 1870
 02:24:38,500 --> 02:24:40,332
-<i>¿Dónde has dejado a la gitana?</i>
+<i>¿Dónde has dejado a la gitana? 
 
 1871
 02:24:40,333 --> 02:24:43,041
@@ -8386,23 +8386,23 @@ que se enteren los señores.
 
 1934
 02:29:19,583 --> 02:29:22,250
-<i>Tú nunca entenderás lo que te quiero…</i>
+<i>Tú nunca entenderás lo que te quiero… 
 
 1935
 02:29:34,958 --> 02:29:37,916
-<i>porque duermes en mí y estás dormido.</i>
+<i>porque duermes en mí y estás dormido. 
 
 1936
 02:29:42,416 --> 02:29:45,333
-<i>"Tú nunca entenderás lo que te quiero…</i>
+<i>"Tú nunca entenderás lo que te quiero… 
 
 1937
 02:29:48,500 --> 02:29:50,041
-<i>porque duermes en mí…</i>
+<i>porque duermes en mí… 
 
 1938
 02:29:52,583 --> 02:29:53,708
-<i>y estás dormido".</i>
+<i>y estás dormido". 
 
 1939
 02:29:58,208 --> 02:29:59,583
@@ -8410,7 +8410,7 @@ que se enteren los señores.
 
 1940
 02:30:01,083 --> 02:30:02,416
-<i>La bola negra.</i>
+<i>La bola negra. 
 
 1941
 02:30:05,083 --> 02:30:08,041
@@ -8440,12 +8440,12 @@ en verano o algo así.
 
 1947
 02:30:26,791 --> 02:30:29,875
-<i>Yo te oculto llorando…</i>
+<i>Yo te oculto llorando… 
 
 1948
 02:30:30,458 --> 02:30:33,458
 <i>…perseguido
-por una voz de penetrante acero.</i>
+por una voz de penetrante acero. 
 
 1949
 02:30:37,625 --> 02:30:38,915
@@ -8479,7 +8479,7 @@ con tu trabajo y con tu novio.
 
 1956
 02:30:57,291 --> 02:31:00,290
-<i>Norma que agita igual carne y lucero…</i>
+<i>Norma que agita igual carne y lucero… 
 
 1957
 02:31:00,291 --> 02:31:02,250
@@ -8487,27 +8487,27 @@ Qué alegría que sentiría.
 
 1958
 02:31:02,791 --> 02:31:04,791
-<i>…traspasa ya mi pecho dolorido.</i>
+<i>…traspasa ya mi pecho dolorido. 
 
 1959
 02:31:14,625 --> 02:31:16,958
-<i>Y las turbias palabras han mordido…</i>
+<i>Y las turbias palabras han mordido… 
 
 1960
 02:31:20,125 --> 02:31:22,583
-<i>las alas de tu espíritu severo.</i>
+<i>las alas de tu espíritu severo. 
 
 1961
 02:31:44,250 --> 02:31:47,125
-<i>Grupo de gente salta en los jardines</i>
+<i>Grupo de gente salta en los jardines 
 
 1962
 02:31:48,583 --> 02:31:50,791
-<i>esperando tu cuerpo y mi agonía…</i>
+<i>esperando tu cuerpo y mi agonía… 
 
 1963
 02:31:52,500 --> 02:31:55,458
-<i>…en caballos de luz y verdes crines.</i>
+<i>…en caballos de luz y verdes crines. 
 
 1964
 02:32:01,708 --> 02:32:02,541
@@ -8525,12 +8525,12 @@ Solo recogía unas cosas. Ya me iba.
 1967
 02:32:08,541 --> 02:32:12,165
 Llévate lo que quieras.
-Vengo a por <i>La bola negra.</i>
+Vengo a por <i>La bola negra. 
 
 1968
 02:32:12,166 --> 02:32:16,333
 - ¿Cómo sabes…? ¿Quién eres?
-<i>- La bola negra,</i> ¿dónde está? ¡Búscala!
+<i>- La bola negra,  ¿dónde está? ¡Búscala!
 
 1969
 02:32:17,166 --> 02:32:18,166
@@ -8555,33 +8555,33 @@ Sí.
 
 1974
 02:32:46,791 --> 02:32:49,625
-<i>"Grupo de gente salta en los jardines</i>
+<i>"Grupo de gente salta en los jardines 
 
 1975
 02:32:50,750 --> 02:32:53,666
-<i>esperando tu cuerpo y mi agonía…</i>
+<i>esperando tu cuerpo y mi agonía… 
 
 1976
 02:32:58,375 --> 02:33:01,541
-<i>en caballos de luz y verdes crines.</i>
+<i>en caballos de luz y verdes crines. 
 
 1977
 02:33:03,333 --> 02:33:05,374
-<i>Pero sigue durmiendo, vida mía".</i>
+<i>Pero sigue durmiendo, vida mía". 
 
 1978
 02:33:05,375 --> 02:33:07,708
-<i>Pero sigue durmiendo, vida mía.</i>
+<i>Pero sigue durmiendo, vida mía. 
 
 1979
 02:33:16,916 --> 02:33:19,082
-<i>Oye mi sangre rota en los violines.</i>
+<i>Oye mi sangre rota en los violines. 
 
 1980
 02:33:19,083 --> 02:33:21,875
-<i>"Oye mi sangre rota en los violines.</i>
+<i>"Oye mi sangre rota en los violines. 
 
 1981
 02:33:27,458 --> 02:33:29,416
-<i>Mira que nos acechan todavía".</i>
+<i>Mira que nos acechan todavía". 
 
